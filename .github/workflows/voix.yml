@@ -1,0 +1,28 @@
+name: Echantillons de voix
+
+# Lancé à la main : produit un court extrait pour chaque voix française
+# d'edge-tts, à télécharger depuis la page du run (artefact « echantillons »).
+on:
+  workflow_dispatch:
+
+jobs:
+  samples:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install edge-tts==7.4.2
+      - name: Générer un extrait par voix
+        run: |
+          mkdir echantillons
+          edge-tts --list-voices | grep -E '^fr-' | tee echantillons/liste.txt
+          TEXTE="Chez l'adulte avec un syndrome néphrotique dit idiopathique, treize pour cent ont un diagnostic monogénique, surtout sur les gènes du collagène de type quatre. Et le génotype APOL1 à haut risque prédit l'évolution vers l'insuffisance rénale."
+          for v in $(edge-tts --list-voices | awk '/^fr-/{print $1}'); do
+            edge-tts --voice "$v" --text "$TEXTE" --write-media "echantillons/$v.mp3" || true
+            edge-tts --voice "$v" --rate=+8% --text "$TEXTE" --write-media "echantillons/$v-rapide.mp3" || true
+          done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: echantillons
+          path: echantillons
