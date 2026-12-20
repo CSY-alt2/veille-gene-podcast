@@ -1,0 +1,10 @@
+fr-BE-CharlineNeural             Female    General                Friendly, Positive
+fr-BE-GerardNeural               Male      General                Friendly, Positive
+fr-CA-AntoineNeural              Male      General                Friendly, Positive
+fr-CA-JeanNeural                 Male      General                Friendly, Positive
+fr-CA-SylvieNeural               Female    General                Friendly, Positive
+fr-CA-ThierryNeural              Male      General                Friendly, Positive
+fr-CH-ArianeNeural               Female    General                Friendly, Positive
+fr-CH-FabriceNeural              Male      General                Friendly, Positive
+fr-FR-YvesNeural                 Male      General                Friendly, Positive
+fr-FR-YvetteNeural               Female    General                Friendly, Positive
