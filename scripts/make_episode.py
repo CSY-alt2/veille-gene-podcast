@@ -123,39 +123,43 @@ def load_episode(path):
     return data
 
 
-def tone(freq, dur):
-    """Note douce : fondamentale + octave légère, attaque et extinction progressives."""
-    return (f"sin(2*PI*{freq}*t)*0.8+sin(4*PI*{freq}*t)*0.2", dur)
+def brass(freq):
+    """Timbre de trompette approché : harmoniques riches + léger vibrato."""
+    vib = f"(2*PI*{freq}*t+0.6*sin(2*PI*5.5*t)*min(t/0.25\\,1))"
+    amps = [1.0, 0.9, 0.75, 0.6, 0.45, 0.32, 0.22, 0.14, 0.08]
+    return "(" + "+".join(f"{a}*sin({n}*{vib})" for n, a in enumerate(amps, 1)) + f")/{sum(amps):.2f}"
 
 
 def make_jingle(path, notes, chord=None, chord_dur=0):
-    """Jingle généré par le script (aucun droit d'auteur).
+    """Fanfare de trompette générée par le script (aucun droit d'auteur).
     notes : liste de (fréquence, durée) jouées l'une après l'autre ;
     chord : fréquences tenues ensemble à la fin."""
     inputs, labels, filt = [], [], []
     for i, (f, d) in enumerate(notes):
-        expr, _ = tone(f, d)
-        inputs += ["-f", "lavfi", "-i", f"aevalsrc={expr}:s=24000:d={d}"]
-        filt.append(f"[{i}]afade=t=in:d=0.02,afade=t=out:st={d * 0.55:.2f}:d={d * 0.45:.2f}[n{i}]")
+        inputs += ["-f", "lavfi", "-i", f"aevalsrc={brass(f)}:s=24000:d={d}"]
+        filt.append(f"[{i}]afade=t=in:d=0.035,afade=t=out:st={d * 0.7:.2f}:d={d * 0.3:.2f}[n{i}]")
         labels.append(f"[n{i}]")
     if chord:
-        expr = "+".join(f"sin(2*PI*{f}*t)" for f in chord) + f")/{len(chord)}"
-        inputs += ["-f", "lavfi", "-i", f"aevalsrc=({expr}:s=24000:d={chord_dur}"]
+        expr = "(" + "+".join(brass(f) for f in chord) + f")/{len(chord)}"
+        inputs += ["-f", "lavfi", "-i", f"aevalsrc={expr}:s=24000:d={chord_dur}"]
         k = len(notes)
-        filt.append(f"[{k}]afade=t=in:d=0.05,afade=t=out:st=0.3:d={chord_dur - 0.3:.2f}[n{k}]")
+        filt.append(f"[{k}]afade=t=in:d=0.05,afade=t=out:st=0.6:d={chord_dur - 0.6:.2f}[n{k}]")
         labels.append(f"[n{k}]")
-    filt.append("".join(labels) + f"concat=n={len(labels)}:v=0:a=1,volume=0.45")
+    filt.append("".join(labels) + f"concat=n={len(labels)}:v=0:a=1,"
+                "lowpass=f=3500,aecho=0.8:0.6:60:0.25,volume=2.5")
     run(["ffmpeg", "-y", *inputs, "-filter_complex", ";".join(filt),
          "-ac", "1", "-c:a", "libmp3lame", "-b:a", "64k", str(path)])
 
 
 def make_jingles(tmp):
+    # sol-do : appel court entre les parties
     court = tmp / "jingle_court.mp3"
-    make_jingle(court, [(659, 0.18), (880, 0.45)])
+    make_jingle(court, [(392, 0.14), (523, 0.42)])
+    # fanfare : sol sol sol do… mi sol, puis accord de do majeur tenu
     long_ = tmp / "jingle_long.mp3"
-    make_jingle(long_, [(523, 0.28), (659, 0.28), (784, 0.28), (1047, 0.5),
-                        (784, 0.28), (880, 0.28)],
-                chord=[523, 659, 784], chord_dur=2.4)
+    make_jingle(long_, [(392, 0.13), (392, 0.13), (392, 0.13), (523, 0.45),
+                        (659, 0.22), (784, 0.5)],
+                chord=[523, 659, 784], chord_dur=1.8)
     return court, long_
 
 
