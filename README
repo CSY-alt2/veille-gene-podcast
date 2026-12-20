@@ -1,1 +1,45 @@
+Veille néphrogénétique — podcast
+================================
 
+Chaque mercredi, la tâche planifiée Claude dépose le script de dialogue de la
+semaine dans episodes/AAAA-MM-JJ.json. Ce dépôt le transforme alors en épisode
+audio, automatiquement :
+
+  episodes/*.json  →  GitHub Actions (edge-tts + ffmpeg)  →  site/audio/*.mp3
+                                                          →  site/feed.xml
+                                                          →  GitHub Pages
+
+S'abonner
+---------
+Dans une appli de podcasts (AntennaPod, Pocket Casts…), ajouter le flux :
+
+  https://csy-alt2.github.io/veille-gene-podcast/feed.xml
+
+Le flux est marqué pour ne pas apparaître dans les annuaires de podcasts, mais
+il reste lisible par toute personne qui en connaît l'adresse.
+
+Format d'un épisode (episodes/AAAA-MM-JJ.json)
+----------------------------------------------
+  {
+    "title": "N°2 – Semaine du …",
+    "date": "AAAA-MM-JJ",
+    "description": "Sujets de l'épisode",
+    "lines": [
+      {"speaker": "A", "text": "…"},
+      {"speaker": "B", "text": "…"}
+    ]
+  }
+
+A = voix féminine (fr-FR-DeniseNeural), B = voix masculine (fr-FR-HenriNeural).
+Écrire les sigles et les nombres en toutes lettres pour la synthèse vocale.
+
+Réglages
+--------
+- Pages : Settings → Pages → Source : GitHub Actions (obligatoire).
+- Relancer à la main : onglet Actions → « Episode du podcast » → Run workflow.
+- Changer de voix : variables VOICE_A / VOICE_B dans le workflow.
+- Test local sans synthèse vocale : TTS_DRY_RUN=1 python scripts/make_episode.py
+
+Limite connue : edge-tts utilise le service de lecture à voix haute de
+Microsoft Edge sans API officielle ; il peut cesser de fonctionner. Dans ce cas,
+seule la fonction synth() de scripts/make_episode.py est à remplacer.
