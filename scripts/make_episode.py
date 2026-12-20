@@ -10,13 +10,20 @@ sont régénérés à partir de tous les épisodes.
 Variables d'environnement facultatives :
   BASE_URL      adresse publique du site (GitHub Pages par défaut)
   VOICE_A/B     voix edge-tts des deux intervenants
+  TTS_RATE      débit de lecture (« +8% » par défaut)
   TTS_DRY_RUN=1 remplace la synthèse vocale par du silence (test local)
+
+Une entrée {"pause": true} dans "lines" marque un changement de rubrique
+(silence plus long). Les sigles et symboles de gènes sont réécrits pour la
+voix d'après scripts/prononciation.json ; les symboles absents de ce fichier
+sont épelés automatiquement.
 """
 import asyncio
 import datetime
 import email.utils
 import html
 import json
+import re
 import os
 import pathlib
 import subprocess
@@ -36,6 +43,10 @@ VOICES = {
     "B": os.environ.get("VOICE_B", "fr-FR-HenriNeural"),
 }
 DRY_RUN = os.environ.get("TTS_DRY_RUN") == "1"
+RATE = os.environ.get("TTS_RATE", "+8%")
+LEXICON = {k: v for k, v in json.loads(
+    (ROOT / "scripts" / "prononciation.json").read_text(encoding="utf-8")).items()
+    if not k.startswith("_")}
 
 PODCAST_TITLE = "Veille néphrogénétique"
 PODCAST_DESC = (
@@ -44,6 +55,29 @@ PODCAST_DESC = (
 )
 PODCAST_AUTHOR = "Clément Sauvestre"
 PAUSE_S = 0.35  # silence entre deux répliques
+SECTION_PAUSE_S = 1.1  # silence entre deux rubriques
+
+NOMBRES = ["zéro", "un", "deux", "trois", "quatre", "cinq", "six", "sept", "huit", "neuf", "dix",
+           "onze", "douze", "treize", "quatorze", "quinze", "seize", "dix-sept", "dix-huit",
+           "dix-neuf", "vingt"]
+# Symbole de type gène : au moins deux majuscules puis un chiffre (TBC1D7, KCNJ10…)
+GENE_RE = re.compile(r"\b[A-Z]{2,}[0-9][A-Z0-9]*\b")
+
+
+def epeler(match):
+    out = []
+    for chunk in re.findall(r"[A-Z]+|[0-9]+", match.group(0)):
+        if chunk.isdigit():
+            out.append(NOMBRES[int(chunk)] if int(chunk) <= 20 else chunk)
+        else:
+            out.append(" ".join(chunk))
+    return " ".join(out)
+
+
+def prononcer(text):
+    for terme in sorted(LEXICON, key=len, reverse=True):
+        text = re.sub(rf"(?<![\w-]){re.escape(terme)}(?![\w-])", LEXICON[terme], text)
+    return GENE_RE.sub(epeler, text)
 
 
 def run(cmd):
@@ -63,7 +97,7 @@ async def synth(text, voice, path):
 
     for attempt in range(3):
         try:
-            await edge_tts.Communicate(text, voice).save(str(path))
+            await edge_tts.Communicate(prononcer(text), voice, rate=RATE).save(str(path))
             return
         except Exception as exc:  # le service répond parfois mal : on réessaie
             if attempt == 2:
@@ -78,9 +112,22 @@ def load_episode(path):
         if key not in data:
             sys.exit(f"{path.name} : champ « {key} » manquant")
     for i, line in enumerate(data["lines"], 1):
+        if line.get("pause"):
+            continue
         if line.get("speaker") not in VOICES or not line.get("text", "").strip():
             sys.exit(f"{path.name} : réplique {i} invalide (speaker A ou B, texte non vide)")
     return data
+
+
+def make_jingle(path):
+    """Deux notes douces (mi puis la), générées : pas de droits d'auteur."""
+    run(["ffmpeg", "-y",
+         "-f", "lavfi", "-i", "sine=frequency=659:duration=0.22",
+         "-f", "lavfi", "-i", "sine=frequency=880:duration=0.5",
+         "-filter_complex",
+         "[0]afade=t=out:st=0.12:d=0.1[a];[1]afade=t=out:st=0.15:d=0.35[b];"
+         "[a][b]concat=n=2:v=0:a=1,volume=0.25,aresample=24000",
+         "-ac", "1", "-c:a", "libmp3lame", "-b:a", "48k", str(path)])
 
 
 def build_audio(ep, out_mp3):
@@ -88,12 +135,20 @@ def build_audio(ep, out_mp3):
         tmp = pathlib.Path(tmp)
         pause = tmp / "pause.mp3"
         silence(pause, PAUSE_S)
-        parts = []
+        long_pause = tmp / "pause_longue.mp3"
+        silence(long_pause, SECTION_PAUSE_S)
+        jingle = tmp / "jingle.mp3"
+        make_jingle(jingle)
+        parts = [jingle, long_pause]
         for i, line in enumerate(ep["lines"]):
+            if line.get("pause"):
+                parts.append(long_pause)
+                continue
             part = tmp / f"{i:03d}.mp3"
             print(f"  réplique {i + 1}/{len(ep['lines'])} ({line['speaker']})")
             asyncio.run(synth(line["text"], VOICES[line["speaker"]], part))
             parts += [part, pause]
+        parts += [long_pause, jingle]
         listing = tmp / "list.txt"
         listing.write_text("".join(f"file '{p}'\n" for p in parts), encoding="utf-8")
         run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(listing),
