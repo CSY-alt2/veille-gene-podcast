@@ -21,7 +21,7 @@ jobs:
           mkdir echantillons
           edge-tts --list-voices | grep -E '^fr-' | tee echantillons/liste.txt
           TEXTE="Chez l'adulte avec un syndrome néphrotique dit idiopathique, treize pour cent ont un diagnostic monogénique, surtout sur les gènes du collagène de type quatre. Et le génotype APOL1 à haut risque prédit l'évolution vers l'insuffisance rénale."
-          for v in $(edge-tts --list-voices | awk '/^fr-/{print $1}'); do
+          for v in fr-FR-DeniseNeural fr-FR-HenriNeural fr-FR-EloiseNeural fr-FR-RemyMultilingualNeural fr-FR-VivienneMultilingualNeural fr-FR-YvesNeural fr-FR-YvetteNeural fr-FR-AlainNeural fr-FR-BrigitteNeural fr-FR-CelesteNeural fr-FR-ClaudeNeural fr-FR-CoralieNeural fr-FR-JacquelineNeural fr-FR-JeromeNeural fr-FR-JosephineNeural fr-FR-MauriceNeural; do
             edge-tts --voice "$v" --text "$TEXTE" --write-media "echantillons/$v.mp3" || true
             edge-tts --voice "$v" --rate=+8% --text "$TEXTE" --write-media "echantillons/$v-rapide.mp3" || true
           done
