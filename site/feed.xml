@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>Veille néphrogénétique</title>
+    <link>https://csy-alt2.github.io/veille-gene-podcast/</link>
+    <description>Veille bibliographique hebdomadaire en néphrogénétique, ARN, thérapeutique et éthique en génétique. Épisodes générés automatiquement.</description>
+    <language>fr-fr</language>
+    <itunes:author>Clément Sauvestre</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>Yes</itunes:block>
+    <itunes:category text="Science"><itunes:category text="Life Sciences"/></itunes:category>
+    <item>
+      <title>N°1 – Semaine du 13 au 20 décembre 2026</title>
+      <description>Solve-RD et le RNA-seq diagnostique, génétique du syndrome néphrotique de l&#x27;adulte, PKD1 biallélique anténatal, lithiase de l&#x27;enfant, TBC1D7, épissage NR5A1, thérapie génique de l&#x27;Alport, donneurs vivants (ACMG), vonafexor.</description>
+      <pubDate>Sun, 20 Dec 2026 09:00:00 +0000</pubDate>
+      <guid isPermaLink="false">veille-gene-2026-12-20</guid>
+      <enclosure url="https://csy-alt2.github.io/veille-gene-podcast/audio/2026-12-20.mp3" length="2953473" type="audio/mpeg"/>
+      <itunes:duration>6:09</itunes:duration>
+    </item>
+  </channel>
+</rss>
