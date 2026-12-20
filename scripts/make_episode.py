@@ -13,8 +13,9 @@ Variables d'environnement facultatives :
   TTS_RATE      débit de lecture (« +8% » par défaut)
   TTS_DRY_RUN=1 remplace la synthèse vocale par du silence (test local)
 
-Une entrée {"pause": true} dans "lines" marque un changement de rubrique
-(silence plus long). Les sigles et symboles de gènes sont réécrits pour la
+Une entrée {"rubrique": "Titre"} dans "lines" ouvre une rubrique : jingle
+court, puis le titre lu par la voix d'annonce. L'épisode commence et finit
+par un jingle long. Les sigles et symboles de gènes sont réécrits pour la
 voix d'après scripts/prononciation.json ; les symboles absents de ce fichier
 sont épelés automatiquement.
 """
@@ -42,6 +43,7 @@ VOICES = {
     "A": os.environ.get("VOICE_A", "fr-FR-DeniseNeural"),
     "B": os.environ.get("VOICE_B", "fr-FR-HenriNeural"),
 }
+VOICE_RUBRIQUE = os.environ.get("VOICE_RUBRIQUE", "fr-FR-VivienneMultilingualNeural")
 DRY_RUN = os.environ.get("TTS_DRY_RUN") == "1"
 RATE = os.environ.get("TTS_RATE", "+8%")
 LEXICON = {k: v for k, v in json.loads(
@@ -112,22 +114,49 @@ def load_episode(path):
         if key not in data:
             sys.exit(f"{path.name} : champ « {key} » manquant")
     for i, line in enumerate(data["lines"], 1):
-        if line.get("pause"):
+        if "rubrique" in line:
+            if not str(line["rubrique"]).strip():
+                sys.exit(f"{path.name} : rubrique {i} sans titre")
             continue
         if line.get("speaker") not in VOICES or not line.get("text", "").strip():
             sys.exit(f"{path.name} : réplique {i} invalide (speaker A ou B, texte non vide)")
     return data
 
 
-def make_jingle(path):
-    """Deux notes douces (mi puis la), générées : pas de droits d'auteur."""
-    run(["ffmpeg", "-y",
-         "-f", "lavfi", "-i", "sine=frequency=659:duration=0.22",
-         "-f", "lavfi", "-i", "sine=frequency=880:duration=0.5",
-         "-filter_complex",
-         "[0]afade=t=out:st=0.12:d=0.1[a];[1]afade=t=out:st=0.15:d=0.35[b];"
-         "[a][b]concat=n=2:v=0:a=1,volume=0.25,aresample=24000",
-         "-ac", "1", "-c:a", "libmp3lame", "-b:a", "48k", str(path)])
+def tone(freq, dur):
+    """Note douce : fondamentale + octave légère, attaque et extinction progressives."""
+    return (f"sin(2*PI*{freq}*t)*0.8+sin(4*PI*{freq}*t)*0.2", dur)
+
+
+def make_jingle(path, notes, chord=None, chord_dur=0):
+    """Jingle généré par le script (aucun droit d'auteur).
+    notes : liste de (fréquence, durée) jouées l'une après l'autre ;
+    chord : fréquences tenues ensemble à la fin."""
+    inputs, labels, filt = [], [], []
+    for i, (f, d) in enumerate(notes):
+        expr, _ = tone(f, d)
+        inputs += ["-f", "lavfi", "-i", f"aevalsrc={expr}:s=24000:d={d}"]
+        filt.append(f"[{i}]afade=t=in:d=0.02,afade=t=out:st={d * 0.55:.2f}:d={d * 0.45:.2f}[n{i}]")
+        labels.append(f"[n{i}]")
+    if chord:
+        expr = "+".join(f"sin(2*PI*{f}*t)" for f in chord) + f")/{len(chord)}"
+        inputs += ["-f", "lavfi", "-i", f"aevalsrc=({expr}:s=24000:d={chord_dur}"]
+        k = len(notes)
+        filt.append(f"[{k}]afade=t=in:d=0.05,afade=t=out:st=0.3:d={chord_dur - 0.3:.2f}[n{k}]")
+        labels.append(f"[n{k}]")
+    filt.append("".join(labels) + f"concat=n={len(labels)}:v=0:a=1,volume=0.45")
+    run(["ffmpeg", "-y", *inputs, "-filter_complex", ";".join(filt),
+         "-ac", "1", "-c:a", "libmp3lame", "-b:a", "64k", str(path)])
+
+
+def make_jingles(tmp):
+    court = tmp / "jingle_court.mp3"
+    make_jingle(court, [(659, 0.18), (880, 0.45)])
+    long_ = tmp / "jingle_long.mp3"
+    make_jingle(long_, [(523, 0.28), (659, 0.28), (784, 0.28), (1047, 0.5),
+                        (784, 0.28), (880, 0.28)],
+                chord=[523, 659, 784], chord_dur=2.4)
+    return court, long_
 
 
 def build_audio(ep, out_mp3):
@@ -137,18 +166,20 @@ def build_audio(ep, out_mp3):
         silence(pause, PAUSE_S)
         long_pause = tmp / "pause_longue.mp3"
         silence(long_pause, SECTION_PAUSE_S)
-        jingle = tmp / "jingle.mp3"
-        make_jingle(jingle)
-        parts = [jingle, long_pause]
+        jingle_court, jingle_long = make_jingles(tmp)
+        parts = [jingle_long, long_pause]
         for i, line in enumerate(ep["lines"]):
-            if line.get("pause"):
-                parts.append(long_pause)
+            if "rubrique" in line:
+                titre = tmp / f"{i:03d}_rubrique.mp3"
+                print(f"  rubrique : {line['rubrique']}")
+                asyncio.run(synth(line["rubrique"], VOICE_RUBRIQUE, titre))
+                parts += [long_pause, jingle_court, pause, titre, long_pause]
                 continue
             part = tmp / f"{i:03d}.mp3"
             print(f"  réplique {i + 1}/{len(ep['lines'])} ({line['speaker']})")
             asyncio.run(synth(line["text"], VOICES[line["speaker"]], part))
             parts += [part, pause]
-        parts += [long_pause, jingle]
+        parts += [long_pause, jingle_long]
         listing = tmp / "list.txt"
         listing.write_text("".join(f"file '{p}'\n" for p in parts), encoding="utf-8")
         run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(listing),
