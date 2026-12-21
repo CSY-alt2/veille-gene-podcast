@@ -1,0 +1,991 @@
+{
+ "title": "Numéro spécial – Le syndrome d'Alport, état de l'art",
+ "date": "2026-12-21",
+ "description": "Numéro spécial d'une heure : biologie du collagène IV, modes de transmission et nouvelle nomenclature (spectre d'Alport, Alport risk), prévalence (Gibson 2021, Robert 2026), UK Biobank (COL4A3 vs COL4A4), génotype-phénotype, diagnostic moléculaire et pièges ACMG, recommandation européenne 2024, traitements (néphroprotection, SGLT2, vonafexor, exaluren, thérapie génique).",
+ "lines": [
+  {
+   "speaker": "A",
+   "text": "Bonjour et bienvenue dans ce numéro spécial de la veille de néphrogénétique. Pas de revue de la semaine aujourd'hui : on prend une heure pour faire le tour d'une seule maladie, le syndrome d'Alport."
+  },
+  {
+   "speaker": "B",
+   "text": "Une maladie qu'on croit connaître par cœur, parce qu'on l'apprend dès l'externat avec sa triade : hématurie, surdité, atteinte oculaire. Et pourtant, c'est probablement le sujet de néphrogénétique qui a le plus bougé ces cinq dernières années."
+  },
+  {
+   "speaker": "A",
+   "text": "C'est exactement l'idée de ce numéro. En quelques années, on est passé d'une maladie rare de l'enfant, surtout liée à l'X, à un spectre de maladies du collagène quatre qui toucherait, selon les estimations, entre une personne sur cent et une personne sur trois cents dans la population générale."
+  },
+  {
+   "speaker": "B",
+   "text": "Avec, au passage, une recommandation européenne publiée fin deux mille vingt-quatre, un débat sur le nom même de la maladie, des données de biobanques qui bousculent nos habitudes d'interprétation des variants, et un pipeline thérapeutique qui commence enfin à produire des résultats."
+  },
+  {
+   "speaker": "A",
+   "text": "Le plan est simple. On commence par la biologie, parce que tout le reste en découle. Ensuite les modes de transmission et la question du nom. Puis la bataille des chiffres sur la prévalence. Puis les corrélations génotype-phénotype. Ensuite on passe au laboratoire : indications, techniques, pièges d'interprétation. Puis le suivi des patients, et enfin les traitements, ceux qui ont échoué et ceux qui arrivent."
+  },
+  {
+   "speaker": "B",
+   "text": "Et on finira par une liste de messages à retenir pour le staff. Une précision importante avant de commencer : quand on parle d'essais présentés par communiqué de presse ou de prépublications, on le dira explicitement. Les références sont dans le récapitulatif envoyé par e-mail."
+  },
+  {
+   "rubrique": "La membrane basale et le collagène quatre"
+  },
+  {
+   "speaker": "A",
+   "text": "Commençons par la structure. Le collagène de type quatre, c'est le collagène des membranes basales. Il existe six chaînes alpha, codées par six gènes, de col quatre A un à col quatre A six. Ces chaînes ne travaillent jamais seules : elles s'assemblent par trois, en hétérotrimères."
+  },
+  {
+   "speaker": "B",
+   "text": "Et il n'existe que trois combinaisons possibles dans la nature."
+  },
+  {
+   "speaker": "A",
+   "text": "Voilà. Le trimère alpha un, alpha un, alpha deux, qu'on trouve un peu partout, dans toutes les membranes basales de l'embryon et de nombreux tissus adultes. Le trimère alpha trois, alpha quatre, alpha cinq, qui est celui qui nous intéresse. Et le trimère alpha cinq, alpha cinq, alpha six, qu'on retrouve notamment dans les capsules de Bowman, la peau et les muscles lisses."
+  },
+  {
+   "speaker": "B",
+   "text": "Le trimère alpha trois, quatre, cinq, c'est le réseau mature de la membrane basale glomérulaire."
+  },
+  {
+   "speaker": "A",
+   "text": "Oui, et c'est un point qu'il faut avoir en tête : dans le glomérule, ce réseau est fabriqué et sécrété exclusivement par le podocyte. Pas par la cellule endothéliale, pas par la cellule mésangiale. C'est d'ailleurs ce qui rend la thérapie génique envisageable, puisqu'on sait quelle cellule il faut viser. On y reviendra à la fin."
+  },
+  {
+   "speaker": "B",
+   "text": "Pendant le développement, il y a une bascule."
+  },
+  {
+   "speaker": "A",
+   "text": "Exactement. Le glomérule immature utilise d'abord le réseau alpha un, alpha un, alpha deux. Puis, au moment de la maturation du glomérule, le podocyte se met à produire le réseau alpha trois, quatre, cinq, qui le remplace. Ce réseau mature est plus riche en ponts disulfures, plus réticulé, plus résistant aux contraintes mécaniques et aux protéases. Dans le syndrome d'Alport, quand le réseau mature ne se forme pas, le réseau fœtal persiste. Il fait illusion pendant des années, mais il ne tient pas."
+  },
+  {
+   "speaker": "B",
+   "text": "D'où l'histoire naturelle : une hématurie dès l'enfance, puis une protéinurie, puis la perte de fonction rénale."
+  },
+  {
+   "speaker": "A",
+   "text": "Et une revue publiée en deux mille vingt-cinq dans le Journal of the American Society of Nephrology, par Caparali et collaborateurs, détaille justement ces mécanismes selon le génotype. Quand il y a deux variants tronquants chez un patient récessif, ou un variant tronquant chez un homme atteint de la forme liée à l'X, le trimère alpha trois, quatre, cinq n'est tout simplement pas fabriqué. Le réseau immature persiste, il subit un stress biomécanique, ce qui active notamment les récepteurs de type A de l'endothéline, avec une invasion de la membrane basale par des prolongements des cellules mésangiales."
+  },
+  {
+   "speaker": "B",
+   "text": "Et pour les faux-sens ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Pour les faux-sens, le trimère est fabriqué, mais il est anormal. Les études in vitro suggèrent un défaut de trafic intracellulaire du collagène, avec un stress du réticulum endoplasmique dans le podocyte. On a donc deux familles de mécanismes : l'absence de réseau d'un côté, la protéine toxique ou mal repliée de l'autre. Et ça a des conséquences très concrètes pour les traitements, puisqu'une molécule chaperonne n'a de sens que pour les faux-sens, et une molécule de translecture que pour les codons stop."
+  },
+  {
+   "speaker": "B",
+   "text": "Parlons de la structure de la chaîne elle-même, parce que c'est elle qui guide l'interprétation des variants."
+  },
+  {
+   "speaker": "A",
+   "text": "Chaque chaîne a trois parties. À l'extrémité amino-terminale, un petit domaine appelé sept S, qui sert à relier les trimères entre eux. Au milieu, un long domaine collagénique, fait d'une répétition du motif glycine, X, Y. Et à l'extrémité carboxy-terminale, le domaine non collagénique, qu'on appelle NC1."
+  },
+  {
+   "speaker": "B",
+   "text": "Le motif glycine, X, Y, c'est la clé."
+  },
+  {
+   "speaker": "A",
+   "text": "C'est la clé. La glycine est le plus petit des acides aminés, c'est le seul qui peut se loger au centre de la triple hélice, là où les trois chaînes s'enroulent les unes autour des autres. Remplacer une glycine par un acide aminé plus volumineux, c'est casser l'hélice localement. C'est le type de variant le plus fréquent dans le syndrome d'Alport."
+  },
+  {
+   "speaker": "B",
+   "text": "Et ce long domaine n'est pas parfaitement régulier."
+  },
+  {
+   "speaker": "A",
+   "text": "Non, il est ponctué d'interruptions non collagéniques, des petites zones où le motif glycine, X, Y est interrompu. Ça donne de la souplesse à la molécule. Et c'est important pour l'interprétation : on sait que les substitutions de glycine situées juste à côté d'une interruption, ou tout près des extrémités, sont associées moins souvent à une hématurie."
+  },
+  {
+   "speaker": "B",
+   "text": "Et le domaine NC1 ?"
+  },
+  {
+   "speaker": "A",
+   "text": "C'est le domaine qui assure la reconnaissance entre les chaînes et qui lance l'assemblage du trimère. Il contient des cystéines très conservées, qui forment des ponts disulfures. Un faux-sens qui touche une de ces cystéines peut empêcher le trimère de se former, ce qui revient presque à une perte de fonction complète. Retenez aussi que c'est dans le domaine NC1 de la chaîne alpha trois que se trouve l'antigène de Goodpasture. On en reparlera à propos de la greffe."
+  },
+  {
+   "speaker": "B",
+   "text": "Dernier point de biologie : la génomique de ces gènes."
+  },
+  {
+   "speaker": "A",
+   "text": "COL4A3 et COL4A4 sont voisins sur le chromosome deux, tête-bêche, avec un promoteur bidirectionnel commun. COL4A5 et col quatre A six sont voisins sur le chromosome X, avec la même organisation. Cette proximité a une conséquence clinique : une grande délétion de COL4A5 qui déborde sur les premiers exons de col quatre A six donne un syndrome d'Alport associé à une léiomyomatose diffuse, notamment de l'œsophage. C'est pourquoi la recommandation européenne demande d'analyser aussi les quatre premiers exons de col quatre A six à la recherche de variants de structure."
+  },
+  {
+   "rubrique": "Une maladie, plusieurs transmissions"
+  },
+  {
+   "speaker": "B",
+   "text": "Passons aux modes de transmission. Historiquement, on en enseignait trois."
+  },
+  {
+   "speaker": "A",
+   "text": "Oui. La forme liée à l'X, due à COL4A5, longtemps considérée comme la forme principale, qu'on estimait à environ quatre-vingt-cinq pour cent des familles. La forme autosomique récessive, due à deux variants pathogènes de COL4A3 ou de COL4A4, en trans, autour de quinze pour cent des familles. Et la forme dite autosomique dominante, avec un seul variant de COL4A3 ou de COL4A4."
+  },
+  {
+   "speaker": "B",
+   "text": "Cette dernière, c'est l'ancienne néphropathie à membranes basales fines."
+  },
+  {
+   "speaker": "A",
+   "text": "Ou l'hématurie familiale bénigne, encore plus ancien. Et la recommandation européenne est catégorique sur un point : le mot bénin ne doit plus être employé. Le risque absolu d'insuffisance rénale est modeste, mais il est nettement supérieur à celui de la population générale."
+  },
+  {
+   "speaker": "B",
+   "text": "Ajoutons la quatrième catégorie, qui est apparue plus récemment : les formes digéniques."
+  },
+  {
+   "speaker": "A",
+   "text": "Oui. On parle de forme digénique quand un patient porte des variants pathogènes dans deux des trois gènes. Il y a deux situations. Soit un variant de COL4A5 plus un variant de COL4A3 ou de COL4A4. Soit un variant de COL4A3 plus un variant de COL4A4."
+  },
+  {
+   "speaker": "B",
+   "text": "Et la gravité attendue dépend de la proportion de trimères normaux."
+  },
+  {
+   "speaker": "A",
+   "text": "C'est le raisonnement de la recommandation, et il est élégant. Chez un homme hémizygote pour un variant de COL4A5, tous les trimères sont anormaux de toute façon : ajouter un variant de COL4A3 ne change pas grand-chose, et effectivement, dans la plus grande série publiée, seize hommes digéniques n'avaient pas d'insuffisance rénale plus précoce. Chez une femme, en revanche, ajouter un variant autosomique réduit encore la fraction de trimères normaux. Les données ne montrent pour l'instant qu'une tendance à une protéinurie plus précoce, chez vingt-six femmes."
+  },
+  {
+   "speaker": "B",
+   "text": "Et pour l'association COL4A3 plus COL4A4 ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Avec un variant dans chacun des deux gènes, seul un trimère sur quatre est entièrement normal, contre un sur deux avec un seul variant. Dans une cohorte de trente-deux patients, l'âge médian d'insuffisance rénale était intermédiaire entre la forme récessive et la forme hétérozygote simple. Et la phase compte énormément pour le conseil génétique : si les deux variants sont en cis, sur le même chromosome deux, la moitié des enfants hérite des deux variants. S'ils sont en trans, chaque enfant n'hérite que d'un seul."
+  },
+  {
+   "speaker": "B",
+   "text": "Ce qui veut dire qu'il faut tester les parents."
+  },
+  {
+   "speaker": "A",
+   "text": "Toujours, quand c'est possible, pour toute forme récessive ou digénique. C'est une recommandation explicite. Un ordre de grandeur utile : puisqu'environ un pour cent de la population porte un variant hétérozygote de COL4A3 ou de COL4A4, on s'attend à ce qu'environ un pour cent des patients liés à l'X portent en plus un variant autosomique. Une série de quatre cent dix-sept patients liés à l'X a trouvé un virgule quatre pour cent. C'est cohérent."
+  },
+  {
+   "speaker": "B",
+   "text": "Venons-en au débat sur le nom. Parce que dire autosomique dominant pour une maladie dont la pénétrance est faible, ça pose problème."
+  },
+  {
+   "speaker": "A",
+   "text": "C'est le cœur du débat. Le terme syndrome d'Alport autosomique dominant laisse entendre qu'on va développer une insuffisance rénale, une surdité et une atteinte oculaire. Or chez les hétérozygotes de COL4A3 ou de COL4A4, la surdité et l'atteinte oculaire sont très rares, et l'insuffisance rénale ne survient que chez une petite minorité."
+  },
+  {
+   "speaker": "B",
+   "text": "Il y a eu une proposition de renommage en deux mille vingt-six."
+  },
+  {
+   "speaker": "A",
+   "text": "Oui. Un groupe international, qui associe Rachel Lennon, Jeffrey Miner, Judy Savige et des représentants de l'alliance internationale des patients, a publié dans le Journal of the American Society of Nephrology un texte intitulé Alport, renommer un spectre clinique élargi. C'est l'aboutissement de cinq ans de discussions entre patients, cliniciens et chercheurs. Et ils se sont appuyés sur les règles du comité de nomenclature de ClinGen, qui recommande des noms en deux parties : le nom du gène, accolé à un terme descriptif, qui peut être un éponyme. Sans y mettre le mode de transmission, que ce comité déconseille."
+  },
+  {
+   "speaker": "B",
+   "text": "Et que propose-t-on ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Le consensus a été de garder l'éponyme Alport, sous un terme parapluie : le spectre d'Alport. Avec deux sous-catégories. Le syndrome d'Alport, pour les personnes qui ont ou qui auront des atteintes rénales sévères, menant à terme à l'insuffisance rénale, avec une atteinte auditive ou oculaire : une copie atteinte de COL4A5, ou deux copies atteintes de COL4A3 ou de COL4A4. Et Alport risk, pour une seule copie atteinte de COL4A3 ou de COL4A4 : un phénotype léger ou modéré, surtout rénal, avec un risque d'insuffisance rénale seulement un peu supérieur à celui de la population générale, et en général tardif."
+  },
+  {
+   "speaker": "B",
+   "text": "Et le gène s'accole au nom."
+  },
+  {
+   "speaker": "A",
+   "text": "Oui : Alport risk COL4A3, Alport risk COL4A4, syndrome d'Alport COL4A5, ou syndrome d'Alport COL4A3 plus COL4A3 pour un patient récessif. Les autres informations viennent ensuite, en détail : le sexe, le mode de transmission, le variant, le stade de la maladie rénale, la surdité. L'article donne d'ailleurs des ordres de grandeur : environ cent pour cent d'insuffisance rénale au cours de la vie chez les patients récessifs et les hommes liés à l'X, avec une surdité chez environ quatre-vingts pour cent ; quinze à trente pour cent chez les femmes liées à l'X ; environ trois pour cent chez les hétérozygotes."
+  },
+  {
+   "speaker": "B",
+   "text": "Un risque, plutôt qu'une maladie."
+  },
+  {
+   "speaker": "A",
+   "text": "C'est tout l'esprit. Le variant hétérozygote serait un facteur de risque, modulé par l'environnement et par d'autres facteurs, plutôt qu'une cause déterministe. On verra que les données récentes vont dans ce sens, notamment une histoire de jumeaux assez frappante. Les auteurs rappellent aussi que, dans tout le spectre, un traitement néphroprotecteur précoce ralentit la maladie, et que tout le monde doit avoir une surveillance rénale à vie. La recommandation européenne, écrite avant, mentionnait simplement que le renommage était en cours. Et le nouveau vocabulaire commence à être repris : l'article de Kidney International dont on va parler l'adopte explicitement."
+  },
+  {
+   "speaker": "B",
+   "text": "En pratique, dans nos comptes rendus en France, qu'est-ce qu'on écrit ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Le plus simple est sans doute d'adopter dès maintenant cette forme en deux parties, Alport risk COL4A4 par exemple, en précisant à côté la zygotie, le variant et le mode de transmission. Ça évite d'inquiéter inutilement une famille avec le mot syndrome, et ça évite aussi de rassurer à tort avec le mot bénin."
+  },
+  {
+   "rubrique": "La bataille des chiffres"
+  },
+  {
+   "speaker": "B",
+   "text": "Parlons fréquence. Dans les manuels, le syndrome d'Alport, c'était une personne sur cinq mille à une sur cinquante mille."
+  },
+  {
+   "speaker": "A",
+   "text": "Les estimations historiques, fondées sur le phénotype, allaient d'une personne sur cinq mille dans l'Utah à une sur cinquante-trois mille en Finlande. Et puis, en deux mille vingt et un, il y a eu l'article de Gibson et collaborateurs, dans le Journal of the American Society of Nephrology, qui a changé la façon d'en parler."
+  },
+  {
+   "speaker": "B",
+   "text": "Le fameux un sur cent six."
+  },
+  {
+   "speaker": "A",
+   "text": "Voilà. L'équipe a filtré les variants de COL4A3, COL4A4 et COL4A5 dans la base populationnelle gnome A D, en appliquant des critères inspirés de l'A C M G, et en considérant toutes les glycines du motif glycine, X, Y comme des résidus critiques. Résultat : un variant prédit pathogène de COL4A5 chez au moins une personne sur deux mille trois cent vingt. Et un variant hétérozygote prédit pathogène de COL4A3 ou de COL4A4 chez une personne sur cent six, soit environ un pour cent de la population."
+  },
+  {
+   "speaker": "B",
+   "text": "Avec de grandes différences selon les populations."
+  },
+  {
+   "speaker": "A",
+   "text": "De zéro virgule vingt-quatre pour cent dans la population finlandaise à un virgule cinquante-huit pour cent dans la population latino-américaine. Et un détail qui devrait parler aux généticiens : dans la population européenne, près de la moitié des variants de COL4A5 retrouvés correspondaient à un seul variant, la substitution de la glycine six cent vingt-quatre par un aspartate."
+  },
+  {
+   "speaker": "B",
+   "text": "Un variant hypomorphe bien connu."
+  },
+  {
+   "speaker": "A",
+   "text": "Oui, la recommandation européenne le cite comme exemple d'allèle moins sévère, associé à une insuffisance rénale plus tardive, tout en notant que des familles plus sévères ont été rapportées. C'est typiquement le variant qui pose problème au moment de rendre un résultat."
+  },
+  {
+   "speaker": "B",
+   "text": "Et le chiffre d'un pour cent a eu un énorme retentissement."
+  },
+  {
+   "speaker": "A",
+   "text": "Énorme. Ça faisait de la forme hétérozygote la maladie rénale monogénique la plus fréquente, devant la polykystose. Et ça donnait un argument fort pour tester COL4A3 et COL4A4 devant toute maladie rénale chronique inexpliquée. Mais deux mille vingt-six apporte une correction importante."
+  },
+  {
+   "speaker": "B",
+   "text": "L'article de Robert et collaborateurs dans Kidney International."
+  },
+  {
+   "speaker": "A",
+   "text": "C'est ça, une équipe française, avec Thomas Robert à Marseille et Laurent Mesnard à Tenon, publiée cet automne. L'idée de départ, c'est que Gibson inférait la pathogénicité de toutes les substitutions de glycine de la triple hélice à partir d'outils in silico, ce qui risque de surestimer la prévalence. Les auteurs ont repris la base gnome A D dans sa version quatre point un point un, environ huit cent mille individus, et une cohorte d'exomes cliniques de vingt-neuf mille patients d'un laboratoire français, Eurofins Biomnis, séparée entre un groupe rénal d'environ huit mille six cents patients et un groupe contrôle non rénal d'environ vingt mille."
+  },
+  {
+   "speaker": "B",
+   "text": "Et ils ont comparé plusieurs stratégies de curation."
+  },
+  {
+   "speaker": "A",
+   "text": "Trois. Une stratégie qui ne s'appuie que sur ClinVar, la stratégie in silico inspirée de Gibson, et une stratégie dite experte, qui combine des seuils de fréquence allélique stricts, un filtrage des variants perte de fonction à haute confiance, et une validation des faux-sens par ClinVar. Première observation : rien qu'en passant à la nouvelle version de gnome A D, la méthode de Gibson donne un sur deux cent vingt et un, au lieu d'un sur cent six."
+  },
+  {
+   "speaker": "B",
+   "text": "Et la stratégie experte ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Un sur deux cent quatre-vingt-trois. Avec une validation dans le groupe contrôle non rénal, où l'on trouve un sur deux cent quatre-vingt-quinze, donc très cohérent. Alors que la méthode in silico gonflait la fréquence dans ce même groupe contrôle d'environ quatre-vingt-dix pour cent."
+  },
+  {
+   "speaker": "B",
+   "text": "Et le point qui intéresse directement les biologistes, ce sont les glycines mal classées."
+  },
+  {
+   "speaker": "A",
+   "text": "Exactement. Les auteurs citent deux substitutions de glycine, la glycine mille deux cent soixante-dix-sept en sérine dans COL4A3 et la glycine neuf cent quatre-vingt-dix-neuf en glutamate dans COL4A4, qui sont prédites délétères par tous les outils in silico, mais qui sont fréquentes en population et qui ne sont pas du tout plus fréquentes chez les patients rénaux que chez les contrôles : rapport de cotes de zéro virgule quatre-vingt-quinze et un virgule zéro un. À l'inverse, des glycines très rares comme la glycine six cent quatre-vingt-quinze en arginine dans COL4A3 sont nettement enrichies chez les patients rénaux."
+  },
+  {
+   "speaker": "B",
+   "text": "Donc ces deux glycines seraient bénignes ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Les auteurs sont plus nuancés. Ils les appellent hypomorphes. La glycine neuf cent quatre-vingt-dix-neuf de COL4A4, par exemple, pourrait donner une hématurie chez presque tous ses porteurs, tout en ayant une pénétrance très faible pour la maladie rénale progressive, au moins avant soixante ans. Une étude transversale ne permet pas de distinguer un variant bénin d'un allèle tardif et peu pénétrant. Mais en tout cas, toutes les glycines ne se valent pas, et un score in silico ne mesure pas la pénétrance."
+  },
+  {
+   "speaker": "B",
+   "text": "Et en clinique ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Dans le groupe rénal, qui regroupe toutes les demandes de néphrogénétique et pas seulement les suspicions d'Alport, on retrouve un variant retenu par la stratégie experte chez un patient sur quarante-quatre, avec un rapport de cotes d'environ six virgule huit par rapport aux contrôles. Autrement dit, il faut séquencer environ cinquante-trois patients rénaux pour trouver un porteur de plus que dans la population. Et la stratégie experte trouve un tiers de porteurs en plus que ClinVar seul, grâce aux variants perte de fonction qui n'ont jamais été déposés dans ClinVar, sans perdre en spécificité."
+  },
+  {
+   "speaker": "B",
+   "text": "Et pour COL4A5 ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Un homme hémizygote sur environ cinq mille cinq cents, et une femme porteuse sur environ deux mille deux cents. La glycine six cent vingt-quatre en aspartate représente à elle seule trente-cinq pour cent des hommes hémizygotes de gnome A D. Et la forme hétérozygote autosomique serait environ vingt fois plus fréquente que la forme liée à l'X chez l'homme, l'inverse du récit clinique classique."
+  },
+  {
+   "speaker": "B",
+   "text": "Quelles conclusions en tirent-ils ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Trois. Un, la forme hétérozygote reste largement sous-diagnostiquée, puisqu'un sur deux cent quatre-vingt-trois, c'est dix à cent fois plus que les estimations cliniques classiques. Deux, il faut inclure COL4A3 et COL4A4 dans tous les panels de maladie rénale chronique. Trois, le critère de rareté PM2 devrait être affaibli pour les collagénopathies, ou combiné à des données fonctionnelles ou d'enrichissement clinique : être rare ne suffit pas à distinguer un variant pénétrant d'un allèle hypomorphe. Les limites, ils les donnent eux-mêmes : pas d'analyse des variants de nombre de copies, une estimation surtout européenne, et un groupe contrôle qui reste une population adressée pour un exome, pas un échantillon tiré au hasard."
+  },
+  {
+   "speaker": "B",
+   "text": "Ça rejoint ce que disait déjà le consensus de deux mille vingt et un sur les critères A C M G."
+  },
+  {
+   "speaker": "A",
+   "text": "Oui, la conférence de consensus publiée en deux mille vingt et un dans l'European Journal of Human Genetics notait déjà qu'il n'était pas possible de fixer un seuil de fréquence allélique au-delà duquel un variant serait bénin, justement à cause de la pénétrance dépendante du sexe et de l'âge. Les deux messages se complètent : la fréquence allélique ne tranche ni dans un sens ni dans l'autre pour ces gènes. Un variant un peu trop fréquent n'est pas forcément bénin, et un variant rare n'est pas forcément pénétrant. Et on n'appelle pas pathogène une glycine sur la seule foi d'un score in silico."
+  },
+  {
+   "speaker": "B",
+   "text": "Il y a aussi un très gros travail de biobanques qui est sorti cet automne."
+  },
+  {
+   "speaker": "A",
+   "text": "Oui, et c'est pour moi l'article de génétique le plus important de l'année sur le sujet. Tzoumkas et collaborateurs, dans l'American Journal of Human Genetics, en octobre deux mille vingt-six, dans l'équipe de Daniel Gale à Londres. Ils ont utilisé les génomes de la UK Biobank, environ cinq cent mille personnes, avec une réplication dans la cohorte américaine All of Us, environ quatre cent quatorze mille personnes."
+  },
+  {
+   "speaker": "B",
+   "text": "Et qu'ont-ils fait ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Trois choses. D'abord, une association variant par variant avec l'hématurie, la protéinurie et la maladie rénale chronique sévère. Ils trouvent soixante-quatre variants rares de COL4A3 et quatre-vingt-douze de COL4A4 significativement associés à l'hématurie ou à la protéinurie. C'est une ressource directement utilisable en interprétation, puisque les rapports de cotes par variant sont dans les données supplémentaires."
+  },
+  {
+   "speaker": "B",
+   "text": "Ensuite ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Ensuite, des analyses par regroupement de variants, par gène et par classe : substitutions de glycine, variants tronquants, et faux-sens du domaine NC1. Et c'est là que tombe le résultat principal. Pour les glycines, aucune différence entre COL4A3 et COL4A4 : même risque d'hématurie, même risque de protéinurie. Mais pour les tronquants et pour les faux-sens du domaine NC1, c'est totalement différent. Dans COL4A4, ils sont fortement associés à l'hématurie et à la protéinurie. Dans COL4A3, l'association est très atténuée, voire absente."
+  },
+  {
+   "speaker": "B",
+   "text": "Tu as des ordres de grandeur ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Dans la UK Biobank, parmi les porteurs d'un variant tronquant, la proportion de personnes avec une protéinurie était de cinquante-trois pour cent pour COL4A4, contre dix-sept pour cent pour COL4A3. Pour les faux-sens du domaine NC1, trente-sept pour cent contre douze pour cent. Avec des scores de pathogénicité prédits identiques entre les deux gènes."
+  },
+  {
+   "speaker": "B",
+   "text": "Il y a un piège : le variant fondateur britannique."
+  },
+  {
+   "speaker": "A",
+   "text": "Oui, le variant non-sens de COL4A4 sérine neuf cent soixante-neuf stop, très fréquent dans la population britannique, avec une fréquence allélique d'environ zéro virgule treize pour cent. Il représente une grosse partie des porteurs de variants tronquants de COL4A4. Mais les auteurs l'ont retiré dans une analyse de sensibilité, et la différence entre les deux gènes persiste. Elle est aussi retrouvée dans All of Us, où ce variant est beaucoup plus rare, au moins pour l'hématurie."
+  },
+  {
+   "speaker": "B",
+   "text": "Comment l'expliquer ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Les auteurs restent prudents. Deux hypothèses. Soit la chaîne alpha quatre joue un rôle plus important que la chaîne alpha trois dans la sélection des chaînes et la stabilisation du trimère. Soit la chaîne alpha cinq, qui appartient comme alpha trois à la famille des chaînes impaires, pourrait partiellement compenser l'absence d'alpha trois, alors qu'aucune chaîne ne peut remplacer alpha quatre. Aucune des deux n'est démontrée."
+  },
+  {
+   "speaker": "B",
+   "text": "Et la troisième analyse ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Une étude d'association pangénomique sur l'hématurie. Le locus COL4A3, COL4A4 sur le chromosome deux est de loin le signal le plus fort du génome. Et quand on ajuste sur un score de fardeau des variants rares, ce signal disparaît complètement, sans qu'apparaisse aucun modificateur génétique fort ailleurs dans le génome. Il reste deux autres signaux, au locus H L A B, qui colocalise avec la néphropathie à I G A, et au locus T H S D quatre."
+  },
+  {
+   "speaker": "B",
+   "text": "Quelles conséquences pour nous ?"
+  },
+  {
+   "speaker": "A",
+   "text": "La conclusion des auteurs, c'est que l'identité du gène, et pas seulement la classe du variant, devrait guider l'interprétation et le conseil génétique chez les hétérozygotes. Concrètement : un variant tronquant hétérozygote de COL4A3 chez un patient avec une protéinurie importante, je serais beaucoup plus prudent avant de lui attribuer toute la maladie. Deux limites quand même : l'étude ne porte que sur des personnes d'ascendance européenne, et les auteurs n'étendent pas leur conclusion à la maladie rénale sévère, faute d'effectifs suffisants."
+  },
+  {
+   "speaker": "B",
+   "text": "Et en face, il y a les cohortes hospitalières qui donnaient des chiffres beaucoup plus inquiétants."
+  },
+  {
+   "speaker": "A",
+   "text": "C'est tout le problème du biais de recrutement. Dans une cohorte de deux cent cinquante-deux hétérozygotes issus de quatre-vingt-deux familles, recrutés parce qu'il y avait une histoire familiale ou une membrane basale anormale, près de vingt-cinq pour cent atteignaient l'insuffisance rénale terminale, à un âge médian de soixante-sept ans. Une revue systématique de sept cent soixante-dix-sept hétérozygotes trouvait quinze pour cent. Mais quand on rapporte ça à un pour cent de la population, c'est impossible."
+  },
+  {
+   "speaker": "B",
+   "text": "L'argument de Savige en deux mille vingt-deux."
+  },
+  {
+   "speaker": "A",
+   "text": "Oui, un raisonnement simple, publié dans Kidney International Reports. Dans les cohortes non sélectionnées d'insuffisance rénale terminale, on trouve à peu près autant de variants hétérozygotes de COL4A3 ou COL4A4 que de variants de COL4A5. Or dans la population générale, les premiers sont environ vingt fois plus fréquents. Donc chaque porteur hétérozygote a un risque environ vingt fois plus faible qu'un patient lié à l'X. D'où l'estimation reprise par la recommandation européenne : moins de trois pour cent d'insuffisance rénale terminale à soixante ans, un peu plus de trois pour cent à quatre-vingts ans."
+  },
+  {
+   "rubrique": "Génotype, phénotype et environnement"
+  },
+  {
+   "speaker": "B",
+   "text": "Passons au pronostic selon le génotype, en commençant par la forme liée à l'X chez l'homme."
+  },
+  {
+   "speaker": "A",
+   "text": "La référence historique, c'est l'étude européenne de Jais et collaborateurs, en deux mille, coordonnée depuis Necker. Quatre cent un hommes de cent quatre-vingt-quinze familles avec un variant de COL4A5 prouvé. Tous avaient une hématurie. Et la vitesse de progression dépendait du variant : avec une grande délétion, un non-sens ou un décalage du cadre de lecture, la probabilité d'insuffisance rénale terminale avant trente ans était de quatre-vingt-dix pour cent. Avec un faux-sens, cinquante pour cent. Avec un variant d'épissage, soixante-dix pour cent."
+  },
+  {
+   "speaker": "B",
+   "text": "Et pour la surdité ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Une surdité avant trente ans chez environ soixante pour cent des hommes porteurs d'un faux-sens, contre quatre-vingt-dix pour cent pour les autres types de variants. La recommandation européenne résume ainsi : chez l'homme non traité, âge médian d'insuffisance rénale vers vingt-cinq ans, et quatre-vingt-dix pour cent avant quarante ans. Mais elle note aussi que, dans le registre européen, l'âge de l'insuffisance rénale a reculé de plus de cinq ans depuis le milieu des années deux mille, probablement grâce aux bloqueurs du système rénine-angiotensine, et aussi parce qu'on diagnostique aujourd'hui des formes plus modérées."
+  },
+  {
+   "speaker": "B",
+   "text": "Et chez la femme ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Le pendant féminin de l'étude européenne, publié en deux mille trois. Une hématurie chez quatre-vingt-quinze pour cent des femmes porteuses. Une protéinurie chez soixante-quinze pour cent, une surdité chez vingt-huit pour cent, une atteinte oculaire chez quinze pour cent. Le risque d'insuffisance rénale terminale avant quarante ans était de douze pour cent, contre quatre-vingt-dix pour cent chez les hommes, et il augmentait après soixante ans. La recommandation retient environ vingt pour cent d'insuffisance rénale à soixante ans chez la femme non traitée, et moins de dix pour cent avec une néphroprotection adaptée."
+  },
+  {
+   "speaker": "B",
+   "text": "Avec une très grande variabilité."
+  },
+  {
+   "speaker": "A",
+   "text": "Oui, et pas de corrélation génotype-phénotype nette chez la femme, en partie à cause de l'inactivation de l'X. Les facteurs de mauvais pronostic retenus chez la femme sont cliniques : une protéinurie apparue avant quinze ans, une surdité, et à la biopsie un épaississement ou une lamellation de la membrane basale."
+  },
+  {
+   "speaker": "B",
+   "text": "Il y a une étude pédiatrique chinoise récente sur ce sujet."
+  },
+  {
+   "speaker": "A",
+   "text": "Hu et collaborateurs, dans Pediatric Nephrology, en deux mille vingt-six, dont je n'ai lu que le résumé. Une cohorte d'enfants avec une forme liée à l'X. Ils retrouvent une progression plus rapide chez les garçons, avec les délétions et les variants d'épissage, et pour les variants situés au-delà de l'exon quarante-sept, alors que les variants introniques semblaient de meilleur pronostic. Les auteurs eux-mêmes qualifient ces résultats d'exploratoires, vu les petits effectifs."
+  },
+  {
+   "speaker": "B",
+   "text": "La forme récessive maintenant."
+  },
+  {
+   "speaker": "A",
+   "text": "Insuffisance rénale terminale dans la deuxième ou la troisième décennie chez les patients non traités, sans différence entre les sexes, avec environ cinquante pour cent d'insuffisance rénale à trente ans. Deux variants tronquants, c'est la forme la plus précoce. Deux faux-sens, c'est en général plus tardif. Un de chaque, c'est intermédiaire. La recommandation cite un exemple d'allèle moins sévère dans COL4A3, la leucine mille quatre cent soixante-quatorze en proline."
+  },
+  {
+   "speaker": "B",
+   "text": "Et la protéinurie ? Il y a une étude espagnole qui la regarde de près."
+  },
+  {
+   "speaker": "A",
+   "text": "Pilco-Teran et collaborateurs, dans Kidney International Reports, en deux mille vingt-six, avec l'équipe de Roser Torra. Quatre cent soixante-douze patients, dont trois cent cinq hétérozygotes de COL4A3 ou COL4A4. À chaque stade de maladie rénale chronique, les hétérozygotes ont une protéinurie bien plus faible que les patients récessifs et les hommes liés à l'X. Au stade un, la médiane est autour de quatre-vingts milligrammes par gramme de créatinine chez les hétérozygotes, contre plus de mille chez les formes sévères."
+  },
+  {
+   "speaker": "B",
+   "text": "Et le résultat surprenant ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Trente-huit hétérozygotes ont atteint l'insuffisance rénale terminale. Et quatorze d'entre eux, soit plus d'un tiers, avaient une protéinurie inférieure à un virgule cinq gramme par gramme de créatinine au stade cinq. Alors que tous les patients récessifs et les hommes liés à l'X arrivés au stade terminal dépassaient ce seuil. Les auteurs en concluent que, chez les hétérozygotes, la protéinurie n'est pas toujours le moteur de la progression, et que d'autres facteurs interviennent. C'est une cohorte hospitalière, donc biaisée vers les formes sévères, ils le disent clairement."
+  },
+  {
+   "speaker": "B",
+   "text": "Et les autres facteurs, justement : l'histoire des jumeaux."
+  },
+  {
+   "speaker": "A",
+   "text": "C'est une lettre de Boeckhaus et collaborateurs, dans Kidney Medicine, en deux mille vingt-six, une équipe de Göttingen. Des jumeaux monozygotes, porteurs du même variant faux-sens de glycine dans COL4A3, séparés dans la petite enfance en Allemagne de l'Est. L'un a été adopté, a eu une scolarité et un emploi stables, ne fumait pas, avec un poids normal. L'autre est resté dans un milieu très défavorisé, a fumé, avec un poids plus élevé."
+  },
+  {
+   "speaker": "B",
+   "text": "Et le résultat ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Vers cinquante-cinq ans, celui qui a grandi dans le milieu défavorisé est en insuffisance rénale terminale. Son jumeau, avec exactement le même génome, garde un débit de filtration supérieur à quatre-vingt-dix, avec une microalbuminurie. Et dans la génération suivante, la fille du jumeau en bonne santé, porteuse du variant, avec un indice de masse corporelle de quarante-deux, a déjà une protéinurie néphrotique, alors que sa sœur, plus mince, n'a qu'une microalbuminurie."
+  },
+  {
+   "speaker": "B",
+   "text": "Un cas, ça reste un cas."
+  },
+  {
+   "speaker": "A",
+   "text": "Bien sûr, les auteurs le reconnaissent, l'inférence causale est limitée. Mais c'est une illustration très parlante de l'idée d'Alport risk : un facteur de risque modulable, plus qu'une fatalité. Avec un message de conseil très concret pour les familles : poids, tabac, tension artérielle. Et un détail intéressant pour nous : les deux jumeaux ont développé une surdité vers quarante-cinq ans, ce qui est inhabituel chez un hétérozygote et rappelle qu'il faut rester prudent avec les règles générales."
+  },
+  {
+   "speaker": "B",
+   "text": "D'ailleurs, sur les atteintes extrarénales chez les hétérozygotes, que dit la revue de Savige ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Que la surdité et l'atteinte oculaire ne sont pas typiques, et qu'elles doivent faire chercher un deuxième variant. Elle rapporte aussi qu'environ deux tiers des hétérozygotes seulement ont une hématurie glomérulaire persistante, contre environ quatre-vingt-quinze pour cent dans la forme liée à l'X, et qu'il existe des kystes rénaux chez une proportion notable d'entre eux. Point discuté : l'équipe de Tenon a publié en deux mille vingt-cinq une étude qui ne retrouve pas de lien avec un phénotype kystique, et l'article de Kidney International considère ces kystes comme un signe non spécifique de maladie rénale chronique. Et la membrane basale est typiquement amincie de façon homogène, sans lamellation."
+  },
+  {
+   "rubrique": "Au laboratoire : indications, techniques et pièges"
+  },
+  {
+   "speaker": "B",
+   "text": "Passons à la pratique du laboratoire. La référence, aujourd'hui, c'est la recommandation européenne publiée dans Nephrology Dialysis Transplantation fin deux mille vingt-quatre, au nom d'erk-nette, de l'E R A et de la société européenne de néphrologie pédiatrique."
+  },
+  {
+   "speaker": "A",
+   "text": "Oui, première autrice Roser Torra. C'est un travail sur vingt et une questions cliniques, avec une revue systématique de la littérature, un vote Delphi et des représentants de patients. Il faut garder en tête que beaucoup de recommandations sont gradées comme avis d'experts, surtout pour les hétérozygotes. Mais c'est le texte à avoir sous la main."
+  },
+  {
+   "speaker": "B",
+   "text": "Quand faut-il demander l'analyse ?"
+  },
+  {
+   "speaker": "A",
+   "text": "La recommandation liste cinq situations. Un : un enfant ou un adulte jeune avec une hématurie glomérulaire isolée et persistante, en insistant sur les femmes en âge de procréer. Deux : une hématurie persistante avec une histoire familiale d'hématurie bien documentée ou d'insuffisance rénale inexpliquée chez un apparenté du premier ou du deuxième degré. Trois : une biopsie avec des signes évocateurs. Quatre : une hématurie avec une surdité de perception sur les fréquences aiguës. Cinq : une hématurie avec une rétinopathie en taches ou un lenticône antérieur."
+  },
+  {
+   "speaker": "B",
+   "text": "Et l'hématurie persistante, c'est quoi exactement ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Au moins deux échantillons positifs sur une période de six à douze mois. Et au-delà de ces cinq situations, la recommandation demande que COL4A3, COL4A4 et COL4A5 soient inclus dans les panels de protéinurie, de hyalinose segmentaire et focale, de podocytopathie et d'insuffisance rénale d'origine inconnue, ainsi que dans les panels de surdité. Et éventuellement dans les panels de maladies kystiques."
+  },
+  {
+   "speaker": "B",
+   "text": "Les signes évocateurs à la biopsie ?"
+  },
+  {
+   "speaker": "A",
+   "text": "En microscopie électronique : un feuilletage en panier tressé de la membrane basale, des bombements irréguliers, un amincissement, des dépôts denses aux électrons qui ne sont pas des complexes immuns, des zones claires. Et en immunofluorescence, une anomalie du marquage des chaînes du collagène quatre, dans les laboratoires experts. En microscopie optique, en revanche, tout est possible : normal, hyalinose segmentaire et focale, atrophie tubulo-interstitielle, et même des dépôts d'I G A qui font évoquer une maladie de Berger."
+  },
+  {
+   "speaker": "B",
+   "text": "Ce qui veut dire qu'un diagnostic histologique de néphropathie à I G A ne suffit pas à exclure un Alport."
+  },
+  {
+   "speaker": "A",
+   "text": "Exactement, surtout s'il y a une histoire familiale d'hématurie. Et inversement, on y vient, trouver un variant hétérozygote de COL4A3 ne suffit pas à exclure une néphropathie à I G A."
+  },
+  {
+   "speaker": "B",
+   "text": "Sur le plan technique, que faut-il analyser ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Les trois gènes ensemble, systématiquement. Toute la séquence codante, avec les régions introniques adjacentes, au minimum plus ou moins cinq nucléotides. Une analyse des variants de structure, y compris les variations du nombre de copies. Et les quatre premiers exons de col quatre A six, pour les délétions qui débordent depuis COL4A5. La recommandation rappelle que les réarrangements complexes, les petites variations du nombre de copies et les variants régulateurs ou introniques profonds peuvent échapper aux protocoles centrés sur les exons."
+  },
+  {
+   "speaker": "B",
+   "text": "Quelle sensibilité peut-on attendre ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Plus de quatre-vingt-cinq pour cent pour un panel bien conçu. La référence est une étude japonaise, avec des critères cliniques stricts et une recherche des variants de structure, qui obtenait quatre-vingt-six pour cent. L'exome fait moins bien. Et quand le panel est négatif alors que la suspicion clinique reste forte, la recommandation propose deux voies : l'ARN, et le génome."
+  },
+  {
+   "speaker": "B",
+   "text": "L'ARN de quel tissu ?"
+  },
+  {
+   "speaker": "A",
+   "text": "C'est un point pratique très intéressant pour nous. Pour la forme liée à l'X, on peut étudier l'ARN de COL4A5 à partir d'une biopsie de peau, puisque la chaîne alpha cinq est exprimée dans la membrane basale cutanée. Mais la recommandation préfère l'ARN urinaire, qui permet d'analyser les trois gènes, grâce aux cellules d'origine rénale, notamment les podocytes, qui desquament dans les urines. C'est non invasif, et c'est exactement le genre d'outil qu'on peut monter dans nos laboratoires."
+  },
+  {
+   "speaker": "B",
+   "text": "Et le génome ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Le génome a l'avantage de voir les inversions, les variants introniques profonds et les réarrangements complexes. Dans le cadre du plan France médecine génomique, la question se pose surtout pour les patients avec une forte suspicion et un panel négatif."
+  },
+  {
+   "speaker": "B",
+   "text": "Passons à l'interprétation des variants. Qu'est-ce qui est spécifique aux gènes du collagène quatre ?"
+  },
+  {
+   "speaker": "A",
+   "text": "La conférence de consensus publiée en deux mille vingt et un dans l'European Journal of Human Genetics, par Judy Savige et le groupe Alport Variant Collaborative, a adapté les critères A C M G. Je résume les points principaux. Les variants nuls, non-sens, décalage du cadre de lecture, sites canoniques d'épissage, peuvent recevoir le critère PVS1. Les glycines en position un du motif glycine, X, Y, dans le domaine collagénique, sont considérées comme des points chauds mutationnels, ce qui ouvre le critère PM1. Même chose pour les cystéines du domaine NC1."
+  },
+  {
+   "speaker": "B",
+   "text": "Et sur la fréquence ?"
+  },
+  {
+   "speaker": "A",
+   "text": "C'est là que c'est délicat. Le consensus jugeait impossible de fixer un seuil de fréquence au-delà duquel un variant serait bénin, à cause de la pénétrance dépendante du sexe pour COL4A5, et de l'âge et de l'expressivité variable pour COL4A3 et COL4A4. Rappelons qu'environ trente pour cent des porteurs hétérozygotes pathogènes de COL4A3 ou COL4A4 n'auraient même pas d'hématurie. On l'a vu, l'étude de Robert va plus loin, dans l'autre sens : des glycines rares peuvent n'avoir aucun effet mesurable sur le risque rénal, d'où la proposition d'affaiblir le critère PM2 pour ces gènes, ou de le combiner avec des données fonctionnelles ou d'enrichissement clinique."
+  },
+  {
+   "speaker": "B",
+   "text": "Il faut aussi tenir compte de la position dans le motif."
+  },
+  {
+   "speaker": "A",
+   "text": "Oui, la recommandation européenne le rappelle : il faut adapter les seuils de fréquence et tenir compte de la position dans le motif glycine, X, Y. Chez les hétérozygotes, les données publiées montrent que les glycines remplacées par un acide aminé très déstabilisant, l'arginine, le glutamate, l'aspartate, la valine ou le tryptophane, sont associées à un risque d'hématurie plus élevé. Alors que les glycines proches d'une interruption non collagénique ou des extrémités de la chaîne le sont moins."
+  },
+  {
+   "speaker": "B",
+   "text": "Le piège le plus fréquent en pratique, c'est quand même l'hétérozygote de COL4A3 ou COL4A4 trouvé chez un patient avec une maladie rénale."
+  },
+  {
+   "speaker": "A",
+   "text": "C'est le piège numéro un. Avec un porteur pour cent à trois cents personnes dans la population, on va trouver ces variants très souvent, y compris chez des patients dont la maladie rénale a une tout autre cause. La recommandation européenne est formelle : un variant hétérozygote pathogène de COL4A3 ou COL4A4 ne doit pas être considéré d'emblée comme la seule cause de la maladie, et il faut envisager un autre diagnostic, par exemple une néphropathie à I G A."
+  },
+  {
+   "speaker": "B",
+   "text": "Comment faire en pratique ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Plusieurs outils. La ségrégation familiale, d'abord : est-ce que le variant suit l'hématurie dans la famille ? Ensuite la cohérence du phénotype : une protéinurie néphrotique d'apparition brutale n'est pas l'évolution habituelle, qui est progressive sur des mois et des années. Dans ce cas, la recommandation suggère une biopsie, et si la biopsie n'est pas spécifique, un panel élargi à toutes les néphropathies héréditaires ou un exome. Et pour un cas isolé hétérozygote sans histoire familiale, les experts estiment que la génétique seule ne suffit pas, et qu'une biopsie peut être nécessaire."
+  },
+  {
+   "speaker": "B",
+   "text": "À l'inverse, pour une forme liée à l'X ou récessive confirmée, la biopsie n'est plus nécessaire."
+  },
+  {
+   "speaker": "A",
+   "text": "Non. C'est l'un des changements de pratique : avec un diagnostic moléculaire de forme liée à l'X ou de forme récessive, la biopsie n'apporte plus rien au diagnostic."
+  },
+  {
+   "speaker": "B",
+   "text": "Et les données secondaires, quand on fait un exome ou un génome pour une autre indication ?"
+  },
+  {
+   "speaker": "A",
+   "text": "La recommandation suggère de rendre les variants pathogènes de COL4A5, et les situations avec deux variants pathogènes ou probablement pathogènes de COL4A3 ou COL4A4, en vérifiant ensuite par la ségrégation qu'ils sont bien biallélique. En revanche, elle ne recommande pas de rendre un variant hétérozygote isolé de COL4A3 ou COL4A4 trouvé chez quelqu'un qui n'a pas de maladie rénale, faute de données suffisantes sur le risque."
+  },
+  {
+   "speaker": "B",
+   "text": "Le dépistage familial maintenant."
+  },
+  {
+   "speaker": "A",
+   "text": "Pour les adultes à risque, la recommandation suggère de proposer la recherche du variant familial, et seulement celui-là, accompagnée d'une évaluation clinique : bandelette, fonction rénale, échographie, arbre généalogique détaillé. Elle déconseille les tests en accès direct. Et attention aux néomutations : environ dix à quinze pour cent des cas liés à COL4A5 sont de novo."
+  },
+  {
+   "speaker": "B",
+   "text": "Et chez les enfants ?"
+  },
+  {
+   "speaker": "A",
+   "text": "C'est une recommandation importante. Les experts soutiennent le test génétique chez un mineur qui a des signes rénaux ou extrarénaux, mais ils ne proposent pas de tester un enfant asymptomatique, sans hématurie, sans que la famille ait eu un conseil génétique. En première intention, chez les enfants de patients, on propose une surveillance de la bandelette urinaire. Avec une exception évidente : les garçons dont le père a une forme liée à l'X ne sont pas à risque, puisque le père leur transmet son chromosome Y."
+  },
+  {
+   "speaker": "B",
+   "text": "Et le conjoint, avant un projet d'enfant ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Pour un patient porteur d'un ou deux variants pathogènes et un conjoint non apparenté, sans hématurie, le risque d'avoir un enfant avec une forme récessive est inférieur à zéro virgule cinq pour cent. Donc en général, pas de test du conjoint. Sauf en cas de consanguinité, où l'on peut rechercher le variant familial chez le conjoint, ou si le conjoint a lui-même une hématurie ou une histoire familiale évocatrice, où l'on analyse les trois gènes, si le résultat peut changer les décisions reproductives."
+  },
+  {
+   "rubrique": "Suivi et prise en charge"
+  },
+  {
+   "speaker": "B",
+   "text": "Une fois le diagnostic posé, comment on traite et comment on surveille ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Le traitement de référence, c'est le blocage du système rénine-angiotensine, le plus tôt possible. Avec une préférence pour le ramipril, la molécule la plus étudiée, chez l'animal comme chez l'enfant, avec une dose cible de six milligrammes par mètre carré chez l'enfant."
+  },
+  {
+   "speaker": "B",
+   "text": "Quand faut-il le commencer ?"
+  },
+  {
+   "speaker": "A",
+   "text": "La recommandation distingue selon le génotype. Pour tous les patients, quel que soit le sous-groupe génétique, dès l'apparition d'une microalbuminurie, avec une titration jusqu'à la dose maximale. Chez les garçons avec une forme liée à l'X et chez les patients récessifs des deux sexes, dès l'âge de deux ans, et dès qu'il y a une hématurie microscopique, sans attendre l'albuminurie. En revanche, chez les femmes porteuses d'une forme liée à l'X et chez les hétérozygotes de COL4A3 ou COL4A4, pas de traitement pour une hématurie isolée."
+  },
+  {
+   "speaker": "B",
+   "text": "Sur quelles preuves ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Des données animales solides, où le ramipril, commencé tôt, a plus que doublé la survie des souris Alport. Des données de registre, qui suggèrent que le blocage du système rénine-angiotensine retarde l'insuffisance rénale d'une médiane de dix-huit ans quand il est commencé tôt. Et un essai randomisé, early pro-tect, publié par Oliver Gross en deux mille vingt dans Kidney International."
+  },
+  {
+   "speaker": "B",
+   "text": "Un essai difficile."
+  },
+  {
+   "speaker": "A",
+   "text": "Très difficile à recruter. Soixante-six enfants peu symptomatiques, dont seulement vingt-deux ont accepté la randomisation entre ramipril et placebo, les autres formant un bras ouvert. Pas de problème de tolérance sur plus de deux cents années-patients. Sur l'efficacité, le risque de progression était réduit de moitié environ, avec un rapport de risques de zéro virgule cinquante et un, mais avec un intervalle de confiance très large qui allait de zéro virgule douze à deux virgule deux. Donc non significatif. La synthèse bayésienne avec les données ouvertes donnait zéro virgule cinquante-deux. C'est un essai qui rassure surtout sur la sécurité."
+  },
+  {
+   "speaker": "B",
+   "text": "Et les inhibiteurs de S G L T deux ?"
+  },
+  {
+   "speaker": "A",
+   "text": "La recommandation suggère de les ajouter chez l'adulte avec une maladie rénale chronique et une albuminurie malgré le blocage du système rénine-angiotensine, jamais en monothérapie. Mais c'est un avis d'experts : les grands essais comme dapa C K D et empa kidney ont inclus des patients d'environ soixante ans, avec très peu de sujets jeunes à fonction rénale conservée. Chez l'enfant, pas de recommandation possible."
+  },
+  {
+   "speaker": "B",
+   "text": "Il y a quand même des données d'observation."
+  },
+  {
+   "speaker": "A",
+   "text": "Une étude observationnelle internationale de Boeckhaus et collaborateurs, en deux mille vingt-quatre, sur cent douze patients ayant débuté un inhibiteur de S G L T deux. Une baisse de l'albuminurie de plus de trente pour cent dans les premiers mois, sans groupe contrôle. Et l'essai randomisé double pro-tect Alport, avec la dapagliflozine, chez des patients de dix à trente-neuf ans à un stade précoce, est en cours. Il devrait répondre à la question."
+  },
+  {
+   "speaker": "B",
+   "text": "Et la surveillance de l'audition et des yeux ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Pour l'audition, chez les patients récessifs et les garçons avec une forme liée à l'X : un premier bilan à quatre ans, puis tous les ans jusqu'à l'âge adulte, puis tous les trois ans, jusqu'à cinquante ans. Chez les femmes avec une forme liée à l'X : un bilan au diagnostic ou à l'âge adulte, puis tous les cinq ans. Chez les hétérozygotes de COL4A3 ou COL4A4 : seulement en cas de plainte. L'examen de référence est l'audiométrie tonale."
+  },
+  {
+   "speaker": "B",
+   "text": "Et pour l'œil ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Un examen ophtalmologique complet au diagnostic, avec un fond d'œil dilaté, en cherchant le lenticône antérieur, la rétinopathie en taches, l'amincissement de la rétine temporale. Puis des examens périodiques pour les formes liées à l'X et récessives. Petite subtilité : la chirurgie de la cataracte est à confier à un centre expérimenté, parce que le calcul de l'implant est faussé en cas de lenticône."
+  },
+  {
+   "speaker": "B",
+   "text": "Le don de rein. C'est souvent là que le généticien est appelé en urgence."
+  },
+  {
+   "speaker": "A",
+   "text": "Et c'est un sujet très délicat, parce que la pression sur les familles est énorme quand un jeune patient arrive en dialyse. La recommandation demande d'abord de déterminer le génotype exact de tous les donneurs potentiels apparentés. Ensuite, les porteurs hétérozygotes, qu'il s'agisse de COL4A3, COL4A4 ou d'une femme porteuse de COL4A5, ne doivent être envisagés qu'en dernier recours."
+  },
+  {
+   "speaker": "B",
+   "text": "Avec quelles limites ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Pas de don avant quarante ans, ni à aucun âge s'il existe une albuminurie, une baisse de la filtration ou une fibrose supérieure à ce qu'on attend pour l'âge. Au-delà de quarante ans, sans albuminurie, une biopsie peut être proposée pour rechercher des lésions infracliniques. Et après le don, une surveillance à vie, avec un traitement néphroprotecteur rapide au moindre signe."
+  },
+  {
+   "speaker": "B",
+   "text": "Et après la greffe, le risque de néphrite anti-membrane basale."
+  },
+  {
+   "speaker": "A",
+   "text": "C'est une complication classique, mais rare. Le greffon apporte un réseau alpha trois, quatre, cinq que le système immunitaire du receveur n'a jamais vu. Avec les immunosuppresseurs actuels, le risque est inférieur à trois pour cent, et il est plus élevé avec les variants non faux-sens, quand le receveur ne fabriquait aucun réseau. Un piège biologique à connaître : les tests sérologiques classiques détectent les anticorps dirigés contre le domaine NC1 de la chaîne alpha trois. Chez un receveur avec une forme liée à l'X, l'alloimmunisation peut viser la chaîne alpha cinq, et la sérologie peut rester négative."
+  },
+  {
+   "speaker": "B",
+   "text": "Et au-delà, la greffe marche bien."
+  },
+  {
+   "speaker": "A",
+   "text": "Très bien. La maladie ne récidive pas sur le greffon, et la survie à long terme est meilleure que pour des patients du même âge avec d'autres néphropathies."
+  },
+  {
+   "rubrique": "Les traitements : échecs, espoirs et pipeline"
+  },
+  {
+   "speaker": "B",
+   "text": "Dernière grande partie : les traitements. Et il faut commencer par les échecs, parce qu'ils sont instructifs."
+  },
+  {
+   "speaker": "A",
+   "text": "Le premier, c'est la bardoxolone méthyl, un activateur de la voie Nrf deux, testée dans l'essai CARDINAL, publié par Warady et collaborateurs dans le Clinical Journal of the American Society of Nephrology en deux mille vingt-deux. Cent cinquante-sept patients de douze à soixante-dix ans, randomisés contre placebo."
+  },
+  {
+   "speaker": "B",
+   "text": "Et le débit de filtration montait."
+  },
+  {
+   "speaker": "A",
+   "text": "Oui, d'environ neuf millilitres par minute à quarante-huit semaines par rapport au placebo, et de sept virgule quatre à cent semaines. Toute la question était de savoir si cette hausse traduisait une vraie protection du rein. Or après quatre semaines d'arrêt, la différence diminuait nettement, et dans une analyse sans imputation des données manquantes, elle n'était plus significative à cent quatre semaines. Ajoutez des arrêts de traitement pour élévation des transaminases. La F D A a refusé l'autorisation en février deux mille vingt-deux."
+  },
+  {
+   "speaker": "B",
+   "text": "Et le lademirsen ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Un oligonucléotide anti-micro ARN vingt et un, une cible antifibrosante très séduisante sur le papier, avec de beaux résultats chez la souris. L'essai de phase deux HERA, publié par Daniel Gale en deux mille vingt-quatre, a randomisé quarante-trois adultes à progression rapide. Il a été arrêté pour futilité : la pente de débit de filtration était de moins cinq par an dans les deux bras."
+  },
+  {
+   "speaker": "B",
+   "text": "Qu'est-ce qu'on en retient ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Une revue publiée en deux mille vingt-six dans le Journal of the American Society of Nephrology, par Boeckhaus et collaborateurs, dont je n'ai lu que le résumé, en tire une analyse intéressante. Aucun traitement spécifique n'est approuvé, malgré quarante ans de génétique moléculaire et de bons modèles animaux. Les auteurs décrivent cinq fossés : des cohortes petites et hétérogènes, l'absence de marqueurs précoces validés, des études précliniques monocentriques qui ne se répliquent pas, des critères d'évaluation mal adaptés à une population surtout pédiatrique, et des patients consultés trop tard dans le développement."
+  },
+  {
+   "speaker": "B",
+   "text": "Venons-en à ce qui avance. D'abord les molécules qui viennent d'autres néphropathies."
+  },
+  {
+   "speaker": "A",
+   "text": "Oui, la logique, c'est d'ajouter au blocage du système rénine-angiotensine des molécules qui ont fait leurs preuves ailleurs, notamment dans la néphropathie à I G A. Les antagonistes de l'endothéline, d'abord. Le sparsentan, qui bloque à la fois le récepteur de type A de l'endothéline et le récepteur de l'angiotensine deux, a prolongé la survie et réduit la fibrose chez la souris Alport, avec même un effet sur la susceptibilité à la surdité. Chez l'homme, l'essai pédiatrique EPPIK a terminé sa cohorte Alport, et vingt-sept patients avec un variant du collagène quatre ont été inclus dans l'essai DUPLEX, dont les résultats sont en cours d'analyse."
+  },
+  {
+   "speaker": "B",
+   "text": "Et l'atrasentan ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Un antagoniste sélectif du récepteur A, approuvé aux États-Unis dans la néphropathie à I G A. L'essai de phase deux AFFINITY a inclus une vingtaine d'adultes avec un syndrome d'Alport. Pas encore de résultats publiés."
+  },
+  {
+   "speaker": "B",
+   "text": "Et la finérénone ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Un antagoniste non stéroïdien du récepteur minéralocorticoïde. La logique, c'est l'échappement à l'aldostérone sous blocage du système rénine-angiotensine, mentionné par la recommandation européenne. L'essai pédiatrique FIONA, chez des enfants avec une maladie rénale chronique protéinurique, inclut des patients Alport sans leur être réservé. Les inclusions sont closes depuis août deux mille vingt-six, selon la fondation américaine des patients. Même chose pour empa kidney Kids, avec l'empagliflozine chez l'enfant."
+  },
+  {
+   "speaker": "B",
+   "text": "Et ce qui est vraiment nouveau, spécifique à l'Alport ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Le résultat le plus médiatisé de l'année, c'est le vonafexor, une petite molécule lyonnaise, développée par ENYO Pharma. C'est un agoniste du récepteur nucléaire F X R, qui se distribue préférentiellement dans le rein et agit sur des voies métaboliques, inflammatoires et fibrosantes. On l'avait évoqué brièvement dans le premier numéro."
+  },
+  {
+   "speaker": "B",
+   "text": "Qu'est-ce qu'on sait ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Il faut être clair sur la nature des données : ce sont des résultats annoncés par communiqué de presse en janvier deux mille vingt-six, pas encore une publication. L'essai alpestria un est une phase deux ouverte, sans bras placebo, chez vingt-six patients à haut risque, déjà sous blocage du système rénine-angiotensine, et pour certains sous inhibiteur de S G L T deux et anti-minéralocorticoïde. Vingt-quatre semaines de traitement, puis douze semaines d'arrêt."
+  },
+  {
+   "speaker": "B",
+   "text": "Et les chiffres annoncés ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Les patients avaient une perte de débit de filtration documentée de six virgule quatre par an avant l'essai. Pendant le traitement, la société rapporte un gain de quatre virgule huit par an. Douze semaines après l'arrêt, le débit restait supérieur de deux virgule cinq à la trajectoire extrapolée, et soixante-treize pour cent des patients gardaient une baisse de l'albuminurie."
+  },
+  {
+   "speaker": "B",
+   "text": "C'est spectaculaire."
+  },
+  {
+   "speaker": "A",
+   "text": "Ça l'est, mais il faut se souvenir de la bardoxolone, où le débit de filtration montait aussi sous traitement. Ici, l'argument de la société, c'est justement la persistance après l'arrêt. Mais le comparateur, c'est l'histoire du patient lui-même, extrapolée, sans groupe contrôle, sur vingt-six patients. La F D A a accordé une procédure accélérée en décembre, et la société annonce un accord sur le design de la phase trois. C'est cette phase trois qui dira si c'est réel."
+  },
+  {
+   "speaker": "B",
+   "text": "Passons aux approches génétiques. La translecture des codons stop."
+  },
+  {
+   "speaker": "A",
+   "text": "Oui, c'est l'exaluren, anciennement E L X zéro deux, développé par Eloxx. C'est un aminoglycoside modifié qui permet au ribosome de lire à travers un codon stop prématuré. Il ne concerne que les patients avec un variant non-sens, environ sept pour cent des patients, mais ce sont les plus sévères : selon l'équipe de Daniel Gale, la moitié d'entre eux atteindrait l'insuffisance rénale vers vingt-trois ans."
+  },
+  {
+   "speaker": "B",
+   "text": "Il y a eu une publication ce mois-ci."
+  },
+  {
+   "speaker": "A",
+   "text": "Oui, dans le Journal of Clinical Investigation, une phase deux A ouverte chez trois jeunes patients traités huit semaines. Je n'ai eu accès qu'à la présentation qu'en fait l'University College London. Sur les biopsies, le traitement aurait restauré une partie de la production de collagène quatre dans le rein, une première chez l'homme selon les auteurs, avec une amélioration partielle de la structure des podocytes. En revanche, la protéinurie n'a pas changé de façon cohérente, et l'étude n'était pas conçue pour montrer un bénéfice clinique."
+  },
+  {
+   "speaker": "B",
+   "text": "Et la suite ?"
+  },
+  {
+   "speaker": "A",
+   "text": "L'essai EXACT, une phase deux B randomisée contre placebo avec un début différé, a inclus ses deux premiers patients en septembre deux mille vingt-six, aux États-Unis et au Royaume-Uni, à partir de douze ans. Le critère principal porte sur les changements de structure des podocytes, ce qui est discutable car son lien avec la protéinurie et le débit de filtration reste incertain. Résultats annoncés pour mi-deux mille vingt-sept."
+  },
+  {
+   "speaker": "B",
+   "text": "Un mot pour les biologistes : ça veut dire qu'il faudra bien caractériser les non-sens."
+  },
+  {
+   "speaker": "A",
+   "text": "Oui, et pas seulement les classer pathogènes. Dans les critères d'inclusion de ces essais, c'est le type exact du variant qui compte. On risque de voir revenir des demandes de relecture de comptes rendus anciens pour savoir si tel patient a un vrai non-sens, et pas un décalage du cadre de lecture."
+  },
+  {
+   "speaker": "B",
+   "text": "Et la thérapie génique ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Le problème de base, c'est la taille. La séquence codante de COL4A5 fait environ cinq virgule une kilobases, et un vecteur A A V standard ne peut transporter qu'environ quatre virgule sept kilobases, éléments régulateurs compris. Une équipe de Manchester, avec Maryline Fresquet et Rachel Lennon, a contourné le problème avec des mini-gènes. C'est une prépublication de deux mille vingt-six, donc non relue par les pairs."
+  },
+  {
+   "speaker": "B",
+   "text": "Le principe ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Ils ont dessiné douze versions raccourcies de COL4A5. Toutes gardent le domaine NC1, indispensable à l'assemblage, mais perdent le domaine sept S et une partie du domaine collagénique. La meilleure, appelée M un, s'assemble avec les chaînes alpha trois et alpha quatre et elle est sécrétée. Chez le ver C. elegans, l'équivalent s'intègre dans les membranes basales. Et chez la souris mâle dépourvue de COL4A5, une injection unique d'A A V neuf portant ce mini-gène restaure le réseau alpha trois, quatre, cinq dans le glomérule, prolonge la survie et réduit l'albuminurie et la fibrose."
+  },
+  {
+   "speaker": "B",
+   "text": "Avec quels chiffres de survie ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Chez les souris traitées à dix semaines, sept sur huit ont survécu au-delà de cent quatre-vingts jours, alors que six souris témoins sur sept étaient arrivées au stade terminal à cette date. Pas de toxicité hépatique, pas d'anticorps anti-collagène détectés. Et chez le mini-porc, une perfusion dans l'artère rénale a permis de transduire efficacement les podocytes. L'avantage, c'est que ce serait un traitement indépendant du variant, au moins pour la forme liée à l'X."
+  },
+  {
+   "speaker": "B",
+   "text": "Et les autres pistes précliniques ?"
+  },
+  {
+   "speaker": "A",
+   "text": "La revue de Michelle Rheault dans le Journal of the American Society of Nephrology en dresse la liste. Le saut d'exon par oligonucléotides antisens, qui a restauré le réseau chez des souris avec un variant de l'exon vingt et un, mais qui ne marche que pour les exons dont la suppression préserve le cadre de lecture, et sans point chaud mutationnel il faudrait un oligonucléotide par exon. Les chaperons chimiques comme le quatre-phénylbutyrate, uniquement pour les faux-sens. L'édition du génome par CRISPR, avec des taux de correction de quarante-quatre à cinquante-neuf pour cent dans des lignées de podocytes de patients, mais avec les mêmes problèmes de vecteur. Et des cibles de voie de signalisation : le récepteur à domaine discoïdine un, les intégrines, STAT trois, la N A D P H oxydase avec le sétanaxib, en phase deux."
+  },
+  {
+   "speaker": "B",
+   "text": "Et d'autres essais en cours ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Plusieurs, avec peu de données publiques : un essai de phase deux A de Bayer chez des adultes jeunes, un essai de Boehringer Ingelheim visant la protéinurie d'origine podocytaire, et un essai sur l'accumulation lipidique dans les podocytes. La plupart ont fini leurs inclusions en deux mille vingt-six. On aura sans doute des résultats dans les prochains numéros."
+  },
+  {
+   "speaker": "B",
+   "text": "Une remarque générale ?"
+  },
+  {
+   "speaker": "A",
+   "text": "La revue de Michelle Rheault conclut qu'il faudra viser l'étape la plus précoce possible de la cascade, et probablement combiner plusieurs cibles. Et une remarque de généticien : presque tous ces essais exigent une confirmation génétique, et plusieurs sont réservés à un type de variant. Le diagnostic moléculaire précis, avec le gène, la zygotie et la nature exacte du variant, devient une condition d'accès au traitement."
+  },
+  {
+   "rubrique": "Ce qu'il faut retenir pour le staff"
+  },
+  {
+   "speaker": "B",
+   "text": "Pour finir, les messages à retenir. On en a choisi dix."
+  },
+  {
+   "speaker": "A",
+   "text": "Un. On parle désormais du spectre d'Alport, lié à trois gènes, COL4A3, COL4A4 et COL4A5. Syndrome d'Alport pour une copie atteinte de COL4A5 ou deux copies atteintes de COL4A3 ou COL4A4, Alport risk pour une seule copie de COL4A3 ou COL4A4, toujours avec le nom du gène accolé. Sans oublier les formes digéniques."
+  },
+  {
+   "speaker": "B",
+   "text": "Deux. Les hétérozygotes de COL4A3 ou COL4A4 sont fréquents : un pour cent selon Gibson, plutôt un sur trois cents selon la réévaluation de deux mille vingt-six. Leur risque d'insuffisance rénale terminale est faible, moins de trois pour cent à soixante ans, mais il n'est pas nul, et le mot bénin est abandonné."
+  },
+  {
+   "speaker": "A",
+   "text": "Trois. Devant un tel variant chez un patient malade, on ne conclut pas trop vite. Ségrégation, cohérence clinique, et si besoin biopsie, pour ne pas passer à côté d'une néphropathie à I G A ou d'une autre maladie."
+  },
+  {
+   "speaker": "B",
+   "text": "Quatre. Toutes les glycines ne se valent pas : la nature de l'acide aminé, la position dans la chaîne et la proximité d'une interruption comptent, et certaines glycines prédites délétères sont neutres en population."
+  },
+  {
+   "speaker": "A",
+   "text": "Cinq. Le gène compte autant que la classe du variant. D'après la UK Biobank, un tronquant ou un faux-sens du domaine NC1 pèse beaucoup plus lourd dans COL4A4 que dans COL4A3."
+  },
+  {
+   "speaker": "B",
+   "text": "Six. Pour ces gènes, la fréquence allélique ne tranche pas : un variant un peu fréquent peut être pathogène, et un variant rare peut être hypomorphe. Le critère PM2 est à affaiblir ou à combiner avec d'autres arguments."
+  },
+  {
+   "speaker": "A",
+   "text": "Sept. L'analyse doit couvrir les trois gènes, les variants de structure et les premiers exons de col quatre A six. En cas de panel négatif avec une forte suspicion, penser à l'ARN urinaire et au génome. Et toujours tester les parents pour les formes récessives et digéniques."
+  },
+  {
+   "speaker": "B",
+   "text": "Huit. Le traitement repose sur le blocage précoce du système rénine-angiotensine, dès l'hématurie à partir de deux ans chez les garçons liés à l'X et les patients récessifs, dès l'albuminurie pour les autres. Les inhibiteurs de S G L T deux s'ajoutent chez l'adulte avec albuminurie."
+  },
+  {
+   "speaker": "A",
+   "text": "Neuf. Pour le don de rein, les porteurs hétérozygotes sont un dernier recours, jamais avant quarante ans, et jamais s'il existe une atteinte rénale."
+  },
+  {
+   "speaker": "B",
+   "text": "Dix. Le pipeline s'accélère, avec le vonafexor, la translecture pour les non-sens et la thérapie génique par mini-gène. Aucun n'est encore validé, mais le diagnostic précis du variant devient la porte d'entrée des essais."
+  },
+  {
+   "speaker": "A",
+   "text": "Voilà pour ce numéro spécial. Les références, avec les liens vers les articles, sont dans le récapitulatif envoyé par e-mail. On a signalé au fil de l'épisode les articles dont seul le résumé était accessible, ainsi que les communiqués de presse et la prépublication."
+  },
+  {
+   "speaker": "B",
+   "text": "Merci de nous avoir écoutés, et rendez-vous mercredi pour la veille habituelle."
+  }
+ ]
+}
