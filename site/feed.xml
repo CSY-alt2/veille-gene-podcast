@@ -10,6 +10,14 @@
     <itunes:block>Yes</itunes:block>
     <itunes:category text="Science"><itunes:category text="Life Sciences"/></itunes:category>
     <item>
+      <title>Numéro spécial – Le syndrome d&#x27;Alport, état de l&#x27;art</title>
+      <description>Numéro spécial d&#x27;une heure : biologie du collagène IV, modes de transmission et nouvelle nomenclature (spectre d&#x27;Alport, Alport risk), prévalence (Gibson 2021, Robert 2026), UK Biobank (COL4A3 vs COL4A4), génotype-phénotype, diagnostic moléculaire et pièges ACMG, recommandation européenne 2024, traitements (néphroprotection, SGLT2, vonafexor, exaluren, thérapie génique).</description>
+      <pubDate>Mon, 21 Dec 2026 09:00:00 +0000</pubDate>
+      <guid isPermaLink="false">veille-gene-2026-12-21</guid>
+      <enclosure url="https://csy-alt2.github.io/veille-gene-podcast/audio/2026-12-21.mp3" length="27512399" type="audio/mpeg"/>
+      <itunes:duration>57:18</itunes:duration>
+    </item>
+    <item>
       <title>N°1 – Semaine du 13 au 20 décembre 2026</title>
       <description>Solve-RD et le RNA-seq diagnostique, génétique du syndrome néphrotique de l&#x27;adulte, PKD1 biallélique anténatal, lithiase de l&#x27;enfant, TBC1D7, épissage NR5A1, thérapie génique de l&#x27;Alport, donneurs vivants (ACMG), vonafexor.</description>
       <pubDate>Sun, 20 Dec 2026 09:00:00 +0000</pubDate>
