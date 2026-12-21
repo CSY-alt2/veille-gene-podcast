@@ -3,189 +3,81 @@
  "date": "2026-12-20",
  "description": "Solve-RD et le RNA-seq diagnostique, génétique du syndrome néphrotique de l'adulte, PKD1 biallélique anténatal, lithiase de l'enfant, TBC1D7, épissage NR5A1, thérapie génique de l'Alport, donneurs vivants (ACMG), vonafexor.",
  "lines": [
-  {
-   "speaker": "A",
-   "text": "Bonjour et bienvenue dans la veille de néphrogénétique, numéro un, semaine du treize au vingt décembre deux mille vingt-six."
-  },
-  {
-   "speaker": "B",
-   "text": "Au sommaire cette semaine : l'article de la semaine, sur le séquençage de l'ARN à l'échelle européenne. Puis nos rubriques : néphrogénétique, avec le syndrome néphrotique de l'adulte ; diagnostic et génomique ; ARN ; thérapeutique, avec l'Alport ; éthique ; les actualités ; et pour finir, trois points à retenir."
-  },
-  {
-   "rubrique": "L'article de la semaine"
-  },
-  {
-   "speaker": "A",
-   "text": "Il a été publié le quinze décembre dans Genome Medicine par le consortium européen Solve-RD. Ils ont analysé cinq cent vingt et un séquençages d'ARN, issus de plus de trente centres et de cinq réseaux européens de référence."
-  },
-  {
-   "speaker": "B",
-   "text": "Sur quels tissus ?"
-  },
-  {
-   "speaker": "A",
-   "text": "Sang total, fibroblastes, muscle et cellules mononucléées du sang. Les outils détectent les gènes exprimés anormalement et les épissages aberrants. Ensuite, chaque anomalie est classée selon une grille à quatre niveaux : la fiabilité du signal, la cohérence avec le phénotype, l'argument apporté par l'ADN, et la ségrégation familiale."
-  },
-  {
-   "speaker": "B",
-   "text": "Et le résultat ?"
-  },
-  {
-   "speaker": "A",
-   "text": "Vingt diagnostics sur deux cent quarante-trois familles restées sans réponse après l'analyse de l'ADN, soit un peu plus de huit pour cent. Plus quatre nouveaux gènes candidats."
-  },
-  {
-   "speaker": "B",
-   "text": "Huit pour cent, ça peut sembler modeste."
-  },
-  {
-   "speaker": "A",
-   "text": "Sur des dossiers déjà passés au crible, c'est attendu. Le vrai apport, c'est la grille commune. Elle servira de base à l'analyse de l'ARN dans le futur consortium européen ERDERA, et on peut la reprendre telle quelle en réunion de concertation."
-  },
-  {
-   "speaker": "B",
-   "text": "Une limite pour nous, néphrogénéticiens : ni tissu rénal, ni urine. Et le sang exprime mal une partie des gènes rénaux. Ce qui plaide pour chercher d'autres tissus accessibles."
-  },
-  {
-   "rubrique": "Partie néphrogénétique"
-  },
-  {
-   "speaker": "B",
-   "text": "On passe au syndrome néphrotique, avec une étude de Nature Communications parue le onze décembre."
-  },
-  {
-   "speaker": "A",
-   "text": "Deux mille quatre patients, enfants et adultes, comparés à plus de cinquante-quatre mille témoins, par séquençage de l'exome. Treize pour cent ont un diagnostic monogénique sur les gènes de la hyalinose segmentaire et focale."
-  },
-  {
-   "speaker": "B",
-   "text": "Et les gènes en tête ?"
-  },
-  {
-   "speaker": "A",
-   "text": "Ceux du collagène de type quatre, COL4A3, A4 et A5, surtout chez l'adulte. Cinq virgule trois pour cent portent un génotype APOL1 à haut risque. Et ce génotype prédit l'évolution vers l'insuffisance rénale, y compris chez les patients sensibles aux corticoïdes."
-  },
-  {
-   "speaker": "B",
-   "text": "Message pratique : tester les adultes avec un syndrome néphrotique dit idiopathique, et ne pas rassurer trop vite un patient APOL1 qui répond au traitement."
-  },
-  {
-   "speaker": "A",
-   "text": "Deux autres articles, plus courts. En prénatal, Prenatal Diagnosis décrit treize fœtus porteurs de deux variants de PKD1. Leurs reins sont très gros et hyperéchogènes, comme dans la forme récessive. L'issue précoce est défavorable dans près d'un cas sur deux."
-  },
-  {
-   "speaker": "B",
-   "text": "Donc PKD1 doit figurer dans tout panel de reins hyperéchogènes, même sans antécédent familial."
-  },
-  {
-   "speaker": "A",
-   "text": "Et une méta-analyse du Journal of Nephrology sur la lithiase de l'enfant : environ dix-sept pour cent de diagnostics génétiques quand on teste de façon systématique."
-  },
-  {
-   "speaker": "B",
-   "text": "Un chiffre utile pour défendre une indication, mais l'algorithme proposé n'est pas encore validé."
-  },
-  {
-   "rubrique": "Partie diagnostic et génomique"
-  },
-  {
-   "speaker": "A",
-   "text": "Un détour par la neurologie, avec Brain : une expansion de répétitions CGG dans la région non traduite du gène TBC1D7 cause une myopathie oculo-pharyngo-distale."
-  },
-  {
-   "speaker": "B",
-   "text": "Pourquoi en parler ici ?"
-  },
-  {
-   "speaker": "A",
-   "text": "Pour la méthode. Le séquençage en lectures longues, sensible à la méthylation, montre que seuls les allèles purs et non méthylés sont pathogènes. Une personne porteuse d'une grande expansion méthylée n'est pas malade."
-  },
-  {
-   "speaker": "B",
-   "text": "Autrement dit, pour ces répétitions, la longueur ne suffit pas : la composition et l'état épigénétique comptent. À garder en tête pour les impasses diagnostiques du génome."
-  },
-  {
-   "rubrique": "Partie ARN"
-  },
-  {
-   "speaker": "A",
-   "text": "Toujours sur l'ARN, une équipe française publie cinq variants d'épissage du gène NR5A1 dans les troubles du développement sexuel."
-  },
-  {
-   "speaker": "B",
-   "text": "Combien sont confirmés ?"
-  },
-  {
-   "speaker": "A",
-   "text": "Trois sur cinq, par minigène ou par séquençage de l'ARN selon le matériel disponible."
-  },
-  {
-   "speaker": "B",
-   "text": "Deux prédictions sur cinq qui ne tiennent pas : bon rappel que l'in silico ne suffit pas. Et la démarche se transpose facilement aux gènes rénaux."
-  },
-  {
-   "rubrique": "Partie thérapeutique"
-  },
-  {
-   "speaker": "A",
-   "text": "Côté traitement, l'Alport. Un préprint propose une thérapie génique avec un seul vecteur viral, ce qui était jusqu'ici impossible : le gène COL4A5 est trop long."
-  },
-  {
-   "speaker": "B",
-   "text": "Comment ils contournent le problème ?"
-  },
-  {
-   "speaker": "A",
-   "text": "Avec un minigène tronqué, qui produit un collagène raccourci mais capable de s'assembler. Chez la souris, le réseau de collagène glomérulaire est restauré, la survie prolongée, l'albuminurie et la fibrose réduites. Et chez le minipig, une injection dans l'artère rénale atteint bien les podocytes."
-  },
-  {
-   "speaker": "B",
-   "text": "Prometteur, mais c'est un préprint non relu. Il manque les données chez la femelle hétérozygote et le recul à long terme."
-  },
-  {
-   "rubrique": "Partie éthique"
-  },
-  {
-   "speaker": "A",
-   "text": "En éthique, l'ACMG publie des points à considérer pour l'évaluation génétique des donneurs vivants de rein."
-  },
-  {
-   "speaker": "B",
-   "text": "Que recommande le texte ?"
-  },
-  {
-   "speaker": "A",
-   "text": "D'après la présentation qui en est faite, aucune conduite figée : des éléments pour décider au cas par cas, en respectant l'autonomie du donneur. Et c'est le premier texte de ce type élaboré avec une patiente, une donneuse elle-même testée."
-  },
-  {
-   "speaker": "B",
-   "text": "Nous n'avons pas pu lire le texte complet, nous y reviendrons. Mais c'est sans doute le plus utile pour notre pratique."
-  },
-  {
-   "rubrique": "Partie actualités"
-  },
-  {
-   "speaker": "A",
-   "text": "Une actualité : le quinze décembre, l'agence américaine du médicament a accordé une procédure accélérée au vonafexor dans le syndrome d'Alport. C'est un agoniste oral du récepteur FXR, après des résultats de phase deux."
-  },
-  {
-   "rubrique": "À retenir"
-  },
-  {
-   "speaker": "B",
-   "text": "Pour conclure, trois points. Un : le séquençage de l'ARN dispose maintenant d'une grille d'interprétation européenne commune."
-  },
-  {
-   "speaker": "A",
-   "text": "Deux : chez l'adulte avec un syndrome néphrotique, pensez au collagène de type quatre et à APOL1."
-  },
-  {
-   "speaker": "B",
-   "text": "Trois : l'Alport progresse, de la thérapie génique en préclinique au vonafexor en clinique."
-  },
-  {
-   "speaker": "A",
-   "text": "Merci de votre écoute, et à mercredi prochain."
-  }
+  {"speaker": "A", "text": "Bonjour et bienvenue dans la veille de néphrogénétique, numéro un, semaine du treize au vingt décembre deux mille vingt-six."},
+  {"speaker": "B", "text": "Au sommaire cette semaine : l'article de la semaine, sur le séquençage de l'ARN à l'échelle européenne. Puis nos parties : néphrogénétique, avec la génétique du syndrome néphrotique de l'adulte ; diagnostic et génomique ; ARN ; le point technique ; thérapeutique, avec l'Alport ; éthique ; un tour rapide des autres parutions ; les actualités ; et pour finir, trois points à retenir."},
+
+  {"rubrique": "L'article de la semaine"},
+  {"speaker": "A", "text": "Il a été publié le quinze décembre dans Genome Medicine par le consortium européen Solve-RD. Le principe : proposer un séquençage de l'ARN aux patients atteints de maladie rare chez qui l'exome ou le génome n'a rien donné."},
+  {"speaker": "B", "text": "Quelle taille de cohorte ?"},
+  {"speaker": "A", "text": "Cinq cent vingt et un échantillons, pour deux cent quarante-trois familles non diagnostiquées. Les patients venaient de cinq réseaux européens de référence, surtout neurologie, neuromusculaire, anomalies du développement et épilepsies, avec trente-trois équipes dans neuf pays. Pas de néphrologie, il faut le dire d'emblée."},
+  {"speaker": "B", "text": "Et quels tissus ?"},
+  {"speaker": "A", "text": "Quatre : le sang total sur tube PAXgene, les cellules mononucléées du sang, les fibroblastes cutanés, et la biopsie musculaire pour les maladies neuromusculaires. Le séquençage et l'analyse étaient centralisés, avec deux outils : OUTRIDER pour repérer les gènes anormalement peu ou trop exprimés, et FRASER pour l'épissage aberrant."},
+  {"speaker": "B", "text": "Le problème classique, c'est la masse d'anomalies à trier."},
+  {"speaker": "A", "text": "Justement, c'est le cœur de l'article. Chaque anomalie de l'ARN est passée à travers une grille à quatre niveaux : la fiabilité du signal, la cohérence avec le phénotype du patient, l'existence d'un variant d'ADN compatible, et la ségrégation familiale. Résultat : quatre-vingt-quatre pour cent des anomalies évaluées ont été écartées, le plus souvent parce que le gène ne collait pas au tableau clinique."},
+  {"speaker": "B", "text": "Et au bout du compte ?"},
+  {"speaker": "A", "text": "Cent vingt candidats, dont soixante-deux très solides, confirmés par les cliniciens. Cela fait vingt-deux patients diagnostiqués dans vingt familles, soit un peu plus de huit pour cent des familles. Les mécanismes sont variés : douze variants ponctuels ou petites insertions-délétions, dont des variants introniques profonds ; sept variants de structure, délétions, duplications, translocations ou inversions ; et deux expansions de répétitions."},
+  {"speaker": "B", "text": "Dans combien de cas l'ARN a-t-il vraiment trouvé le gène, et pas seulement confirmé un variant déjà suspect ?"},
+  {"speaker": "A", "text": "Dans neuf familles sur vingt, c'est l'ARN qui a désigné le gène. Dans les onze autres, il apportait la preuve fonctionnelle qui manquait à un variant déjà repéré. Les auteurs proposent d'ailleurs de traduire un candidat très solide en critères ACMG : preuve fonctionnelle forte, PS3, plus PP4 pour le phénotype et PP1 pour la ségrégation. Et ils signalent quatre nouveaux gènes candidats, dont UPF1."},
+  {"speaker": "B", "text": "Les limites ?"},
+  {"speaker": "A", "text": "D'abord le tissu. Le sang est celui qui exprime le moins de gènes d'intérêt, sauf pour les maladies immunitaires, et les fibroblastes en expriment le plus. Ensuite, huit pour cent sur des dossiers déjà passés au crible, c'est attendu, pas spectaculaire. Enfin, le cadre reste celui de la recherche, avec un seuil statistique un peu plus permissif que d'habitude."},
+  {"speaker": "B", "text": "Et pour nous, en pratique ?"},
+  {"speaker": "A", "text": "Deux choses. La grille à quatre niveaux est réutilisable telle quelle en réunion de concertation et dans un compte rendu. Et pour la néphrologie, il faudra choisir le tissu avec soin, puisque le sang exprime mal une partie des gènes rénaux : fibroblastes, cellules urinaires, ou approche ciblée."},
+
+  {"rubrique": "Partie néphrogénétique"},
+  {"speaker": "B", "text": "On passe au syndrome néphrotique, avec une étude de Nature Communications parue le onze décembre, menée par l'équipe de Columbia."},
+  {"speaker": "A", "text": "Deux mille quatre patients avec un syndrome néphrotique dit idiopathique, huit cent soixante-quatorze enfants et mille cent vingt adultes, comparés à plus de cinquante-quatre mille témoins, par exome. Fait rare, la cohorte inclut des patients sensibles aux corticoïdes et des ascendances variées."},
+  {"speaker": "B", "text": "Quel rendement ?"},
+  {"speaker": "A", "text": "Sur un panel de cent quatorze gènes de hyalinose segmentaire et focale, treize pour cent des patients ont un diagnostic monogénique, contre un pour cent chez les témoins. Le rendement est similaire chez les patients d'ascendance européenne, asiatique ou latino, mais bien plus bas en cas d'ascendance africaine : environ cinq pour cent contre quatorze."},
+  {"speaker": "B", "text": "Et les gènes du collagène de type quatre ?"},
+  {"speaker": "A", "text": "Ils dominent, surtout chez l'adulte. Et même chez les patients corticosensibles, où les diagnostics sont rares, près de la moitié des variants retrouvés concernent COL4A3, A4 ou A5."},
+  {"speaker": "B", "text": "Et APOL1 ?"},
+  {"speaker": "A", "text": "Cinq pour cent des patients portent un génotype APOL1 à haut risque. Chez eux, la survie rénale chute à environ quarante pour cent à quinze ans, alors qu'elle reste proche de cent pour cent chez les autres. Et ce surrisque existe aussi chez les patients corticosensibles."},
+  {"speaker": "B", "text": "Message pratique, donc : tester les adultes, penser au collagène de type quatre même chez un patient qui répond aux corticoïdes, et ne pas rassurer trop vite un patient APOL1 répondeur. Avec une limite : l'étiquette idiopathique regroupe des maladies très différentes, et les patients d'ascendance africaine restent peu nombreux."},
+  {"speaker": "A", "text": "Deux articles plus courts. En prénatal, Prenatal Diagnosis décrit treize fœtus porteurs de deux variants de PKD1, avec des reins très gros et hyperéchogènes, comme dans la forme récessive. L'issue précoce est défavorable dans près d'un cas sur deux, et les génotypes associent souvent un variant hypomorphe."},
+  {"speaker": "B", "text": "Donc PKD1 doit figurer dans tout panel de reins hyperéchogènes anténatals, même sans antécédent familial. Le point délicat reste le conseil autour des allèles hypomorphes."},
+  {"speaker": "A", "text": "Et une méta-analyse du Journal of Nephrology sur la lithiase et la néphrocalcinose de l'enfant : environ dix-sept pour cent de diagnostics génétiques quand on teste de façon systématique."},
+  {"speaker": "B", "text": "Un chiffre utile pour défendre une indication, mais l'algorithme proposé n'est pas validé de façon prospective."},
+
+  {"rubrique": "Partie diagnostic et génomique"},
+  {"speaker": "A", "text": "Un détour par la neurologie, avec Brain : une expansion de répétitions CGG dans la région non traduite du gène TBC1D7 cause une myopathie oculo-pharyngo-distale."},
+  {"speaker": "B", "text": "Pourquoi en parler ici ?"},
+  {"speaker": "A", "text": "Pour la méthode. Le séquençage en lectures longues, sensible à la méthylation, montre que seuls les allèles purs et non méthylés sont pathogènes. Une personne porteuse d'une grande expansion méthylée n'est pas malade."},
+  {"speaker": "B", "text": "Autrement dit, la longueur ne suffit pas : la composition du motif et l'état épigénétique comptent. À garder en tête pour les impasses diagnostiques du génome."},
+
+  {"rubrique": "Partie ARN"},
+  {"speaker": "A", "text": "Une équipe française publie cinq variants d'épissage du gène NR5A1 dans les troubles du développement sexuel. Trois sur cinq sont confirmés, par minigène ou par séquençage de l'ARN selon le matériel disponible, dont une substitution exonique."},
+  {"speaker": "B", "text": "Deux prédictions sur cinq qui ne tiennent pas : bon rappel que l'in silico ne suffit pas."},
+
+  {"rubrique": "Le point technique"},
+  {"speaker": "B", "text": "Les deux articles posent la même question : minigène ou séquençage de l'ARN, comment choisir ?"},
+  {"speaker": "A", "text": "Le séquençage de l'ARN du patient a un gros avantage : il regarde tout le transcriptome, sans hypothèse, et il capte aussi les effets sur l'expression. Mais il dépend du tissu : si le gène n'y est pas exprimé, on ne voit rien. C'est exactement la limite du sang pour beaucoup de gènes rénaux."},
+  {"speaker": "B", "text": "Et le minigène ?"},
+  {"speaker": "A", "text": "Il teste un variant précis, dans des cellules en culture, indépendamment du tissu du patient. C'est la solution quand le gène n'est pas exprimé dans un tissu accessible. Mais il ne reproduit qu'une partie du contexte génomique, et il ne sert qu'à vérifier une hypothèse déjà posée."},
+  {"speaker": "B", "text": "En résumé : RNA-seq pour chercher quand le tissu exprime le gène, minigène pour confirmer un variant ciblé quand il ne l'exprime pas."},
+
+  {"rubrique": "Partie thérapeutique"},
+  {"speaker": "A", "text": "Côté traitement, l'Alport. Un préprint propose une thérapie génique avec un seul vecteur viral, ce qui était jusqu'ici impossible : le gène COL4A5 est trop long pour un vecteur AAV."},
+  {"speaker": "B", "text": "Comment ils contournent le problème ?"},
+  {"speaker": "A", "text": "Avec un minigène tronqué, qui produit un collagène raccourci mais qui garde ses domaines d'assemblage. Chez la souris, le réseau de collagène glomérulaire est restauré, la survie prolongée, l'albuminurie et la fibrose réduites. Et chez le minipig, une injection dans l'artère rénale atteint bien les podocytes."},
+  {"speaker": "B", "text": "Prometteur, et indépendant du variant, ce qui serait précieux vu la diversité des variants de COL4A5. Mais c'est un préprint non relu, et il manque les données chez la femelle hétérozygote et le recul à long terme."},
+
+  {"rubrique": "Partie éthique"},
+  {"speaker": "A", "text": "L'ACMG publie des points à considérer pour l'évaluation génétique des donneurs vivants de rein. D'après la présentation qui en est faite, pas de conduite figée, mais des éléments pour décider au cas par cas, en respectant l'autonomie du donneur. C'est le premier texte de ce type élaboré avec une patiente, une donneuse elle-même testée."},
+  {"speaker": "B", "text": "Nous n'avons pas pu lire le texte complet, nous y reviendrons. Une remarque au passage sur l'étude du syndrome néphrotique : son chiffre de vingt-huit pour cent de résultats utiles inclut des gènes de données secondaires, cancer et cardiovasculaire. Cela pose la question de ce qu'on restitue, et de ce qui a été prévu au consentement."},
+
+  {"rubrique": "En bref"},
+  {"speaker": "A", "text": "Quelques autres parutions, en une phrase. ClinGen relève des découpages différents des mêmes maladies selon les bases, pour les gènes de la liste ACMG de données secondaires."},
+  {"speaker": "B", "text": "Un nouveau cas lié à TRIM8, associant hyalinose segmentaire et focale et trouble du neurodéveloppement, avec un début à l'âge adulte et sans épilepsie."},
+  {"speaker": "A", "text": "ENPP6 est proposé comme gène candidat de malformation rénale récessive, mais sur un seul variant clairement hypomorphe."},
+  {"speaker": "B", "text": "Et dans la polykystose, un régime qui mime le jeûne freine les kystes chez la souris ; chez l'humain, il s'agit seulement d'une étude pilote de faisabilité, sur dix-huit patients, sans groupe contrôle."},
+
+  {"rubrique": "Partie actualités"},
+  {"speaker": "A", "text": "Le quinze décembre, l'agence américaine du médicament a accordé une procédure accélérée au vonafexor dans le syndrome d'Alport. C'est un agoniste oral du récepteur FXR, après des résultats de phase deux."},
+
+  {"rubrique": "À retenir"},
+  {"speaker": "B", "text": "Pour conclure, trois points. Un : le séquençage de l'ARN dispose maintenant d'une grille d'interprétation européenne commune, et dans près d'une famille diagnostiquée sur deux, c'est lui qui a trouvé le gène."},
+  {"speaker": "A", "text": "Deux : chez l'adulte avec un syndrome néphrotique, pensez au collagène de type quatre, même s'il répond aux corticoïdes, et à APOL1."},
+  {"speaker": "B", "text": "Trois : l'Alport progresse, de la thérapie génique en préclinique au vonafexor en clinique."},
+  {"speaker": "A", "text": "Les références et les liens sont dans l'e-mail de la semaine. Merci de votre écoute, et à mercredi prochain."}
  ]
 }
