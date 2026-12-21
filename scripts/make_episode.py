@@ -10,7 +10,7 @@ sont régénérés à partir de tous les épisodes.
 Variables d'environnement facultatives :
   BASE_URL      adresse publique du site (GitHub Pages par défaut)
   VOICE_A/B     voix edge-tts des deux intervenants
-  TTS_RATE      débit de lecture (« +8% » par défaut)
+  TTS_RATE      débit de lecture (« +12% » par défaut)
   TTS_DRY_RUN=1 remplace la synthèse vocale par du silence (test local)
 
 Une entrée {"rubrique": "Titre"} dans "lines" ouvre une rubrique : jingle
@@ -45,7 +45,7 @@ VOICES = {
 }
 VOICE_RUBRIQUE = os.environ.get("VOICE_RUBRIQUE", "fr-FR-VivienneMultilingualNeural")
 DRY_RUN = os.environ.get("TTS_DRY_RUN") == "1"
-RATE = os.environ.get("TTS_RATE", "+8%")
+RATE = os.environ.get("TTS_RATE", "+12%")
 LEXICON = {k: v for k, v in json.loads(
     (ROOT / "scripts" / "prononciation.json").read_text(encoding="utf-8")).items()
     if not k.startswith("_")}
@@ -123,44 +123,20 @@ def load_episode(path):
     return data
 
 
-def brass(freq):
-    """Timbre de trompette approché : harmoniques riches + léger vibrato."""
-    vib = f"(2*PI*{freq}*t+0.6*sin(2*PI*5.5*t)*min(t/0.25\\,1))"
-    amps = [1.0, 0.9, 0.75, 0.6, 0.45, 0.32, 0.22, 0.14, 0.08]
-    return "(" + "+".join(f"{a}*sin({n}*{vib})" for n, a in enumerate(amps, 1)) + f")/{sum(amps):.2f}"
-
-
-def make_jingle(path, notes, chord=None, chord_dur=0):
-    """Fanfare de trompette générée par le script (aucun droit d'auteur).
-    notes : liste de (fréquence, durée) jouées l'une après l'autre ;
-    chord : fréquences tenues ensemble à la fin."""
-    inputs, labels, filt = [], [], []
-    for i, (f, d) in enumerate(notes):
-        inputs += ["-f", "lavfi", "-i", f"aevalsrc={brass(f)}:s=24000:d={d}"]
-        filt.append(f"[{i}]afade=t=in:d=0.035,afade=t=out:st={d * 0.7:.2f}:d={d * 0.3:.2f}[n{i}]")
-        labels.append(f"[n{i}]")
-    if chord:
-        expr = "(" + "+".join(brass(f) for f in chord) + f")/{len(chord)}"
-        inputs += ["-f", "lavfi", "-i", f"aevalsrc={expr}:s=24000:d={chord_dur}"]
-        k = len(notes)
-        filt.append(f"[{k}]afade=t=in:d=0.05,afade=t=out:st=0.6:d={chord_dur - 0.6:.2f}[n{k}]")
-        labels.append(f"[n{k}]")
-    filt.append("".join(labels) + f"concat=n={len(labels)}:v=0:a=1,"
-                "lowpass=f=3500,aecho=0.8:0.6:60:0.25,volume=2.5")
-    run(["ffmpeg", "-y", *inputs, "-filter_complex", ";".join(filt),
-         "-ac", "1", "-c:a", "libmp3lame", "-b:a", "64k", str(path)])
-
-
 def make_jingles(tmp):
-    # sol-do : appel court entre les parties
-    court = tmp / "jingle_court.mp3"
-    make_jingle(court, [(392, 0.14), (523, 0.42)])
-    # fanfare : sol sol sol do… mi sol, puis accord de do majeur tenu
-    long_ = tmp / "jingle_long.mp3"
-    make_jingle(long_, [(392, 0.13), (392, 0.13), (392, 0.13), (523, 0.45),
-                        (659, 0.22), (784, 0.5)],
-                chord=[523, 659, 784], chord_dur=1.8)
-    return court, long_
+    """Fanfare de trompette synthétisée (scripts/trompette.py, aucun droit d'auteur)."""
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import trompette as T
+
+    files = []
+    for name, seq in (("court", T.sequence(T.JINGLE_COURT)),
+                      ("long", T.sequence(T.JINGLE_LONG, T.ACCORD_FINAL, 1.6))):
+        wav, mp3 = tmp / f"jingle_{name}.wav", tmp / f"jingle_{name}.mp3"
+        T.write_wav(wav, seq)
+        run(["ffmpeg", "-y", "-i", str(wav), "-filter:a", "volume=0.6",
+             "-c:a", "libmp3lame", "-b:a", "64k", str(mp3)])
+        files.append(mp3)
+    return files
 
 
 def build_audio(ep, out_mp3):

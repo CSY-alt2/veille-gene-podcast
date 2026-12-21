@@ -34,7 +34,7 @@ jobs:
         run: |
           sudo apt-get update -q
           sudo apt-get install -y -q ffmpeg
-          pip install edge-tts==7.4.2
+          pip install edge-tts==7.4.2 numpy
 
       - name: Fabriquer les épisodes et le flux
         run: python scripts/make_episode.py
