@@ -10,6 +10,14 @@
     <itunes:block>Yes</itunes:block>
     <itunes:category text="Science"><itunes:category text="Life Sciences"/></itunes:category>
     <item>
+      <title>Numéro spécial – Le syndrome de Bardet-Biedl, état de l&#x27;art</title>
+      <description>Numéro spécial d&#x27;une heure : cil primaire et BBSome, gènes et variants fondateurs (BBS1, BBS10), transmission triallélique, nouveaux critères diagnostiques (consensus ERN 2024, algorithme CRIBBS 2026), situations d&#x27;interprétation au laboratoire, rétine, rein, endocrinologie et hyperphagie, parcours de soin, setmelanotide et nouveaux agonistes MC4R, premières thérapies géniques rétiniennes (BBS1, BBS10), diagnostics différentiels.</description>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 +0000</pubDate>
+      <guid isPermaLink="false">veille-gene-2026-12-23</guid>
+      <enclosure url="https://csy-alt2.github.io/veille-gene-podcast/audio/2026-12-23-bbs.mp3" length="28424790" type="audio/mpeg"/>
+      <itunes:duration>59:12</itunes:duration>
+    </item>
+    <item>
       <title>Numéro spécial – Le syndrome d&#x27;Alport, état de l&#x27;art</title>
       <description>Numéro spécial d&#x27;une heure : biologie du collagène IV, modes de transmission et nouvelle nomenclature (spectre d&#x27;Alport, Alport risk), prévalence (Gibson 2021, Robert 2026), UK Biobank (COL4A3 vs COL4A4), génotype-phénotype, diagnostic moléculaire et pièges ACMG, recommandation européenne 2024, traitements (néphroprotection, SGLT2, vonafexor, exaluren, thérapie génique).</description>
       <pubDate>Mon, 21 Dec 2026 09:00:00 +0000</pubDate>
