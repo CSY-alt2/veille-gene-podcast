@@ -1,0 +1,993 @@
+{
+ "title": "Numéro spécial – Le syndrome de Bardet-Biedl, état de l'art",
+ "date": "2026-12-23",
+ "description": "Numéro spécial d'une heure : cil primaire et BBSome, gènes et variants fondateurs (BBS1, BBS10), transmission triallélique, nouveaux critères diagnostiques (consensus ERN 2024, algorithme CRIBBS 2026), situations d'interprétation au laboratoire, rétine, rein, endocrinologie et hyperphagie, parcours de soin, setmelanotide et nouveaux agonistes MC4R, premières thérapies géniques rétiniennes (BBS1, BBS10), diagnostics différentiels.",
+ "lines": [
+  {
+   "speaker": "A",
+   "text": "Bonjour et bienvenue dans ce deuxième numéro spécial de la veille de néphrogénétique. Après le syndrome d'Alport, on consacre une heure à une autre maladie que le néphrogénéticien croise régulièrement, souvent sans l'avoir cherchée : le syndrome de Bardet-Biedl."
+  },
+  {
+   "speaker": "B",
+   "text": "Une maladie qui a une particularité : elle se trouve exactement au croisement de quatre spécialités. L'ophtalmologie, avec la dystrophie rétinienne. L'endocrinologie, avec l'obésité et l'hyperphagie. La néphrologie, avec les anomalies rénales et la maladie rénale chronique. Et la génétique du développement, avec la polydactylie et les troubles du neurodéveloppement."
+  },
+  {
+   "speaker": "A",
+   "text": "Et c'est aussi une maladie qui a beaucoup bougé ces dernières années. Un consensus européen en deux mille vingt-quatre, signé par quatre réseaux européens de référence, qui intègre enfin la génétique dans les critères diagnostiques. Un deuxième algorithme diagnostique, nord-américain celui-là, en deux mille vingt-six. Un premier traitement ciblé, le setmelanotide, autorisé pour l'obésité du Bardet-Biedl. Et, ce mois-ci, les premiers patients traités par thérapie génique de la rétine."
+  },
+  {
+   "speaker": "B",
+   "text": "Le plan, comme la dernière fois. D'abord la biologie : le cil primaire, le BBSome, les chaperonines. Ensuite la génétique : les gènes, les variants fondateurs, et la vieille histoire de la transmission triallélique. Puis les critères diagnostiques. Puis un tour des organes : la rétine, le rein, l'endocrinologie et le neurodéveloppement. Ensuite les traitements de l'obésité, puis la thérapie génique. Et enfin les diagnostics différentiels et les messages pour le staff."
+  },
+  {
+   "speaker": "A",
+   "text": "Comme d'habitude, on signalera au fil de l'épisode les articles dont on n'a lu que le résumé, et les données issues de communiqués ou d'articles de presse. Les références sont dans le récapitulatif envoyé par e-mail."
+  },
+  {
+   "rubrique": "Un peu d'histoire et le cil primaire"
+  },
+  {
+   "speaker": "B",
+   "text": "Commençons par l'histoire, parce que le nom lui-même a une histoire compliquée."
+  },
+  {
+   "speaker": "A",
+   "text": "Georges Bardet, à Paris, décrit en mille neuf cent vingt l'association d'une obésité, d'une rétinite pigmentaire et d'une polydactylie. Arthur Biedl, à Prague, publie deux ans plus tard des observations similaires. Mais il existait déjà un rapport plus ancien, de Laurence et Moon, en mille huit cent soixante-six. Pendant des décennies, on a parlé de syndrome de Laurence-Moon-Bardet-Biedl, puis on a essayé de séparer deux entités, avec des débats qui ne sont pas tout à fait éteints."
+  },
+  {
+   "speaker": "B",
+   "text": "Et en mille neuf cent quatre-vingt-dix-neuf, il y a l'article fondateur de Philip Beales."
+  },
+  {
+   "speaker": "A",
+   "text": "Oui, dans le Journal of Medical Genetics. Dont je n'ai lu que le résumé. Une enquête sur cent neuf patients britanniques et leurs familles, la plus grande série de l'époque. Trois observations qui restent d'actualité. Un, l'âge moyen au diagnostic était de neuf ans, ce qui est tard pour une maladie aussi invalidante. Deux, les signes apparaissent de façon décalée : la polydactylie était présente à la naissance chez soixante-neuf pour cent des patients, l'obésité ne commençait que vers deux ou trois ans, et la dégénérescence rétinienne ne devenait apparente que vers huit ans et demi en moyenne. Trois, ils proposaient de nouveaux critères diagnostiques, quatre critères principaux, ou trois principaux plus deux secondaires, qui ont servi pendant vingt-cinq ans."
+  },
+  {
+   "speaker": "B",
+   "text": "Et ce décalage des signes, c'est encore aujourd'hui la raison principale du retard diagnostique."
+  },
+  {
+   "speaker": "A",
+   "text": "Exactement. Un bébé avec une polydactylie et des reins un peu hyperéchogènes, on n'y pense pas forcément. Un enfant de quatre ans en surpoids, non plus. Et c'est souvent l'ophtalmologiste qui fait le diagnostic, vers l'âge scolaire, quand la vision nocturne baisse."
+  },
+  {
+   "speaker": "B",
+   "text": "Passons à la biologie. Le syndrome de Bardet-Biedl est l'exemple type de la ciliopathie."
+  },
+  {
+   "speaker": "A",
+   "text": "Oui. Le cil primaire, c'est une petite antenne immobile, présente à la surface de presque toutes les cellules de l'organisme. Ce n'est pas le cil mobile des voies respiratoires : c'est un organite sensoriel, qui concentre des récepteurs et des voies de signalisation, Sonic Hedgehog, WNT, la signalisation des récepteurs couplés aux protéines G. Comme il est partout, ses maladies touchent beaucoup d'organes à la fois. Et l'on retrouve d'ailleurs un air de famille entre les ciliopathies : les reins, la rétine, les doigts, le cerveau."
+  },
+  {
+   "speaker": "B",
+   "text": "Et la protéine centrale, c'est le BBSome."
+  },
+  {
+   "speaker": "A",
+   "text": "Le BBSome est un complexe de huit protéines, codées par huit gènes : BBS1, BBS2, BBS4, BBS5, BBS7, BBS8, BBS9 et BBS18. Son rôle principal, c'est de gérer la composition de la membrane du cil. On le décrit comme un adaptateur de cargo : il s'associe à la machinerie du transport intraflagellaire et il fait sortir du cil certains récepteurs couplés aux protéines G. Quand il manque, ces récepteurs s'accumulent dans le cil, ou au contraire n'arrivent pas à leur place, et la signalisation est perturbée."
+  },
+  {
+   "speaker": "B",
+   "text": "Et le BBSome se construit en plusieurs étapes."
+  },
+  {
+   "speaker": "A",
+   "text": "Oui, et un article de deux mille vingt-six dans Cell Communication and Signaling, de Maskova et collaborateurs, dont j'ai surtout lu le résumé, l'illustre très bien. L'assemblage commence près du centrosome, dans les satellites péricentriolaires, où BBS4 recrute les autres sous-unités pour former un pré-BBSome. Puis BBS1, au centrosome, permet sa maturation et sa translocation à la base du cil. Les auteurs ont étudié trois variants de BBS1 issus de patients, et chacun bloque une étape différente."
+  },
+  {
+   "speaker": "B",
+   "text": "Lesquels ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Le variant le plus fréquent, la méthionine trois cent quatre-vingt-dix en arginine, empêche dès le départ l'assemblage du pré-BBSome. Le variant glutamate deux cent vingt-quatre en lysine bloque la maturation et le passage vers le cil. Et le variant arginine cent soixante en glutamine laisse le BBSome s'assembler et aller dans le cil, mais affaiblit son interaction avec les récepteurs couplés aux protéines G, via l'adaptateur tom un L deux, ce qui empêche la sortie du récepteur G P R cent soixante et un. Les auteurs en tirent des classes fonctionnelles de variants de BBS1. C'est encore cellulaire, mais c'est le genre de travail qui pourrait un jour expliquer la variabilité clinique."
+  },
+  {
+   "speaker": "B",
+   "text": "Et à côté du BBSome, il y a les chaperonines."
+  },
+  {
+   "speaker": "A",
+   "text": "Trois gènes : M K K S, qui correspond à BBS6, BBS10 et BBS12. Ce sont des protéines apparentées aux chaperonines, qui aident à assembler le BBSome. Ce ne sont pas des sous-unités, ce sont les ouvriers du chantier. On parle parfois d'une chaperonopathie. Et on verra que c'est un groupe important pour le pronostic, notamment rénal."
+  },
+  {
+   "speaker": "B",
+   "text": "Et les autres gènes ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Il y a ARL6, c'est-à-dire BBS3, une petite GTPase qui recrute le BBSome à la membrane. Des gènes du transport intraflagellaire, comme IFT27, IFT74 et IFT172. Et une série de gènes qu'on retrouve dans d'autres ciliopathies, comme SDCCAG8, CEP290 ou MKS1."
+  },
+  {
+   "speaker": "B",
+   "text": "Et le lien avec l'obésité ?"
+  },
+  {
+   "speaker": "A",
+   "text": "C'est l'hypothalamus. Les neurones à pro-opiomélanocortine du noyau arqué portent un cil primaire. La leptine active ces neurones, la pro-opiomélanocortine est clivée en alpha M S H, qui active le récepteur M C quatre R et réduit la faim. Dans le Bardet-Biedl, cette voie est perturbée en amont du récepteur M C quatre R, en partie parce que le BBSome participe au trafic et à la signalisation du récepteur de la leptine. D'où une hyperphagie et une obésité précoce. Et d'où l'idée thérapeutique centrale : si le défaut est en amont, on peut le contourner en activant directement le récepteur M C quatre R."
+  },
+  {
+   "rubrique": "Les gènes et la transmission"
+  },
+  {
+   "speaker": "B",
+   "text": "Passons à la génétique. Combien de gènes aujourd'hui ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Le consensus européen de deux mille vingt-quatre, publié dans l'European Journal of Human Genetics par Hélène Dollfus et les quatre réseaux européens, recense au moins vingt-six gènes. Mais il fait un travail de tri que je trouve très utile pour un laboratoire : chaque gène est classé comme gène cœur, gène qui demande une réplication, ou gène remis en question."
+  },
+  {
+   "speaker": "B",
+   "text": "Et qu'est-ce qui tombe dans chaque catégorie ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Les gènes cœurs, ce sont les gènes du BBSome, les trois chaperonines, ARL6, SDCCAG8, IFT27, IFT74 et IFT172. Les gènes à répliquer, ce sont ceux qui ne reposent que sur une ou deux familles : MKS1, CEP290, WDPCP, LZTFL1, CFAP48, CEP19, CEP164, SCLT1. Et deux gènes sont remis en question : TRIM32, qui ne repose que sur un seul cas de syndrome de Bardet-Biedl alors qu'il cause surtout une myopathie des ceintures, et SCAPER, dont le phénotype ne colle pas vraiment."
+  },
+  {
+   "speaker": "B",
+   "text": "Et il y a des nouveaux venus."
+  },
+  {
+   "speaker": "A",
+   "text": "Il en arrive régulièrement. En deux mille vingt-six, une équipe chinoise a rapporté dans Human Molecular Genetics deux patients avec des variants bialléliques de CEP83, un gène de néphronophtise, qui code une protéine des appendices distaux du centriole. Je n'en ai lu que le résumé. Les auteurs montrent des anomalies de la localisation de BBS2 et BBS4 dans le cil. C'est intéressant, mais avec deux patients, ça entre clairement dans la catégorie des gènes à répliquer."
+  },
+  {
+   "speaker": "B",
+   "text": "En pratique, quelle est la répartition des gènes ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Environ quarante à cinquante pour cent des variants pathogènes en Europe concernent BBS1 et BBS10. Et deux variants fondateurs sont à connaître par cœur. Dans BBS1, la méthionine trois cent quatre-vingt-dix en arginine, sur l'exon douze, présente surtout chez les patients d'origine européenne. Et dans BBS10, une duplication d'une thymine qui décale le cadre de lecture, la cystéine quatre-vingt-onze leucine frameshift, qu'on retrouve dans le monde entier."
+  },
+  {
+   "speaker": "B",
+   "text": "Et en dehors de l'Europe ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Les répartitions changent beaucoup. Une cohorte indienne de deux mille vingt-six trouve surtout BBS10 et BBS2, et une cohorte turque toute récente rapporte vingt-cinq patients, tous avec des variants bialléliques. Dans les populations consanguines, on voit surtout des variants homozygotes, et des variants fondateurs locaux."
+  },
+  {
+   "speaker": "B",
+   "text": "Quel rendement diagnostique ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Plus de quatre-vingt-dix pour cent chez les patients qui remplissent les critères cliniques, selon le consensus européen. C'est très élevé pour une maladie aussi hétérogène. Le consensus recommande un panel en première intention, qui doit inclure tous les gènes du Bardet-Biedl, mais aussi ALMS1 pour le syndrome d'Alström, et les autres ciliopathies qui se chevauchent. Le séquençage de nouvelle génération a l'avantage de détecter aussi les variations du nombre de copies."
+  },
+  {
+   "speaker": "B",
+   "text": "Et la ségrégation parentale est importante ici."
+  },
+  {
+   "speaker": "A",
+   "text": "Toujours recommandée, pour deux raisons. Pour un variant homozygote, il faut éliminer une délétion masquée sur l'autre allèle, ou une disomie uniparentale. Il y a d'ailleurs un cas publié en deux mille vingt-six de variant homozygote de BBS5 lié à une disomie uniparentale paternelle. Et pour deux variants hétérozygotes, il faut vérifier qu'ils sont bien en trans. Les néomutations existent, mais sont rares."
+  },
+  {
+   "speaker": "B",
+   "text": "Et le dépistage du conjoint ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Le consensus le propose dans un cas précis : pour les frères et sœurs sains, porteurs hétérozygotes, qui ont un projet d'enfant, surtout s'il s'agit d'un des deux variants fréquents de BBS1 ou BBS10, ou si le couple appartient à une population où un variant fondateur est fréquent. Le diagnostic prénatal et le diagnostic préimplantatoire sont possibles une fois le diagnostic moléculaire confirmé."
+  },
+  {
+   "speaker": "B",
+   "text": "Parlons de la transmission triallélique. C'est l'histoire que tous les généticiens ont apprise."
+  },
+  {
+   "speaker": "A",
+   "text": "C'est l'article de Katsanis et collaborateurs, dans Science, en deux mille un. Dont je n'ai lu que le résumé. Ils avaient étudié cent soixante-trois familles, et trouvé quatre familles où les patients portaient trois variants, deux dans BBS2 et un dans BBS6. Et dans deux familles, des apparentés sains portaient deux variants de BBS2 sans variant de BBS6. D'où l'hypothèse d'une maladie qui demanderait trois allèles mutés."
+  },
+  {
+   "speaker": "B",
+   "text": "Et aujourd'hui ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Le consensus européen dit clairement que la transmission triallélique a été proposée, mais qu'elle est très contestée. Le syndrome est considéré comme une maladie autosomique récessive, à pénétrance complète, avec une expressivité variable. Ce qui reste de l'idée, c'est la notion de modificateurs génétiques : la charge mutationnelle totale, dans tous les gènes ciliaires, pourrait moduler la sévérité. Le consensus liste quatre gènes modificateurs : NPHP1, CCDC28B, TMEM67 et TTC21B. Mais il précise bien que tout cela n'est pas pris en compte en routine diagnostique."
+  },
+  {
+   "speaker": "B",
+   "text": "Donc, en pratique, on conclut sur deux variants pathogènes dans le même gène."
+  },
+  {
+   "speaker": "A",
+   "text": "Voilà. Le diagnostic moléculaire, c'est deux variants de classe quatre ou cinq, bialléliques, dans un gène confirmé. Un troisième variant dans un autre gène n'est pas un argument diagnostique, et ne devrait pas être rendu comme tel. On verra que l'algorithme américain de deux mille vingt-six le dit noir sur blanc."
+  },
+  {
+   "speaker": "B",
+   "text": "Un dernier point sur les gènes : les formes non syndromiques."
+  },
+  {
+   "speaker": "A",
+   "text": "Oui, c'est important pour le laboratoire. Des variants bialléliques dans des gènes BBS peuvent donner une rétinite pigmentaire isolée, sans signe extra-oculaire. Le consensus cite BBS1, BBS2, BBS7, BBS8, BBS10, IFT172 et C huit orf trente-sept. Donc un résultat dans BBS1 chez un patient adressé pour une rétinopathie isolée n'impose pas forcément le diagnostic de syndrome. Mais il impose un bilan rénal, métabolique et endocrinien, parce que certains signes peuvent être frustes ou apparaître plus tard."
+  },
+  {
+   "speaker": "B",
+   "text": "Et la fréquence de la maladie ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Environ une naissance sur cent soixante mille en Europe, selon le consensus. Mais jusqu'à une sur quinze mille dans certaines communautés isolées, comme à Terre-Neuve ou chez les Bédouins nomades."
+  },
+  {
+   "rubrique": "Les critères diagnostiques revus"
+  },
+  {
+   "speaker": "B",
+   "text": "Venons-en aux critères diagnostiques. Pendant vingt-cinq ans, on a utilisé ceux de Beales."
+  },
+  {
+   "speaker": "A",
+   "text": "Oui, quatre critères principaux, ou trois principaux plus deux secondaires, sur une base uniquement clinique. Le problème, c'est que les signes arrivent de façon décalée : un enfant de trois ans ne remplit presque jamais les critères. Et avec la génétique, on se retrouve souvent dans la situation inverse : le diagnostic moléculaire arrive avant le diagnostic clinique."
+  },
+  {
+   "speaker": "B",
+   "text": "D'où le consensus européen de deux mille vingt-quatre."
+  },
+  {
+   "speaker": "A",
+   "text": "Exactement. Les quatre réseaux européens, E R N eye, erk-nette, endo E R N et E R N ithaca, ont fait une revue systématique de la littérature puis un vote Delphi. Et les nouveaux critères tiennent compte de l'âge, depuis la période anténatale jusqu'à l'âge adulte, et surtout du résultat génétique. Ils distinguent un diagnostic de haut niveau de preuve, utilisable pour l'inclusion dans les essais, les prescriptions spécifiques et le conseil génétique, et un diagnostic de niveau modéré, utile pour démarrer le suivi."
+  },
+  {
+   "speaker": "B",
+   "text": "Avec un test génétique positif défini comment ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Deux variants pathogènes ou probablement pathogènes, bialléliques, dans un gène de Bardet-Biedl confirmé. Et quand la génétique n'est pas disponible ou incomplète, les critères cliniques restent utilisables, mais avec des exigences plus strictes. Je dois préciser que le tableau des critères lui-même est une image, que je n'ai pas pu lire en détail. Je vous en donne donc la logique plutôt que la liste exacte."
+  },
+  {
+   "speaker": "B",
+   "text": "Et l'algorithme nord-américain de deux mille vingt-six ?"
+  },
+  {
+   "speaker": "A",
+   "text": "C'est l'article de Pomeroy et collaborateurs, dans l'American Journal of Medical Genetics, avec Philip Beales comme auteur correspondant. Il s'appuie sur une revue systématique de deux cent quatre-vingt-huit publications, soit près de mille huit cents patients décrits individuellement, et sur les données du registre international cribs. Les auteurs gardent la règle de quatre critères majeurs, ou trois majeurs plus deux mineurs, mais ils redéfinissent les critères."
+  },
+  {
+   "speaker": "B",
+   "text": "Lesquels sont majeurs ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Six. La dystrophie rétinienne, qui peut être affirmée sur l'électrorétinogramme, des modifications pigmentaires ou une atrophie optique. L'obésité à tout âge, ou le surpoids avant deux ans, ce qui permet de compter un signe très précoce. Les anomalies congénitales du rein et des voies urinaires, ou une maladie rénale chronique, comptées une seule fois. L'hypogonadisme ou les anomalies génitales, comptés une seule fois. Les manifestations neurodéveloppementales ou neurocognitives. Et la polydactylie postaxiale, en pensant à chercher la cicatrice chez l'adulte opéré dans l'enfance."
+  },
+  {
+   "speaker": "B",
+   "text": "Et les mineurs ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Le défaut de concentration des urines, ou une rétention urinaire chronique chez l'adulte, qui ne comptent que s'il n'y a pas déjà d'atteinte rénale comptée en majeur. La brachydactylie ou la syndactylie. La surdité. Les anomalies de latéralité. L'anosmie. Les anomalies dentaires. La dysmorphie craniofaciale. Et la stéatose hépatique, qui ne compte pas si l'obésité est déjà comptée. Point intéressant : l'hyperphagie n'est pas un critère, faute d'outil d'évaluation validé."
+  },
+  {
+   "speaker": "B",
+   "text": "Et la place de la génétique ?"
+  },
+  {
+   "speaker": "A",
+   "text": "C'est la partie la plus utile pour nous. Un test positif, c'est deux variants pathogènes ou probablement pathogènes en trans, dans un gène dont le lien avec le syndrome est établi. Dans ce cas, un seul critère majeur suffit. Un test non concluant, c'est un variant pathogène plus un variant de signification incertaine, deux variants de signification incertaine, ou un seul variant pathogène hétérozygote. Et, point important, les auteurs rangent explicitement dans les résultats non concluants la situation de plusieurs variants hétérozygotes dans des gènes BBS différents, sans gène atteint sur ses deux copies."
+  },
+  {
+   "speaker": "B",
+   "text": "Autrement dit, la transmission triallélique ne suffit pas à poser le diagnostic."
+  },
+  {
+   "speaker": "A",
+   "text": "Exactement. Et les auteurs rappellent que dix à vingt pour cent des patients avec un diagnostic clinique certain n'ont pas de diagnostic moléculaire. Un test négatif ou non concluant n'élimine donc pas le diagnostic : on réévalue la clinique chaque année, on relit les classifications de variants, et on discute un test plus large."
+  },
+  {
+   "speaker": "B",
+   "text": "Les deux textes sont-ils d'accord ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Sur le fond, oui. Mais l'article américain critique ouvertement les niveaux de preuve du consensus européen, qu'il juge source de complexité et d'incertitude, notamment pour l'accès aux traitements, et il reproche au texte européen de ne pas compter les manifestations neurodéveloppementales. Il faut aussi savoir que la revue systématique et l'aide à la rédaction ont été financées par le laboratoire qui commercialise le setmelanotide, et que plusieurs auteurs ont des liens avec ce laboratoire ou avec la société qui développe la thérapie génique de BBS1. Les auteurs reconnaissent aussi que l'algorithme n'a pas été validé de façon prospective."
+  },
+  {
+   "speaker": "B",
+   "text": "Pourquoi c'est important d'avoir des critères qui intègrent la génétique ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Pour deux raisons très concrètes. D'abord, l'accès au traitement : le setmelanotide est réservé aux patients avec un diagnostic de Bardet-Biedl, et un enfant de quatre ans en surpoids avec deux variants de BBS10 ne remplit souvent pas encore les critères cliniques. Ensuite, les essais de thérapie génique, qui exigent un génotype précis."
+  },
+  {
+   "speaker": "B",
+   "text": "Et pendant la grossesse ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Le consensus donne des repères. Les anomalies sont souvent vues à l'échographie du deuxième trimestre : des reins hyperéchogènes et augmentés de volume, avec ou sans kystes, surtout s'il y a une hexadactylie associée, doivent faire évoquer le diagnostic et proposer un test génétique. Même chose pour un hydrométrocolpos. Mais l'échographie est normale chez trente-neuf pour cent des patients, chez qui les anomalies rénales ou la polydactylie ne sont découvertes qu'à la naissance."
+  },
+  {
+   "rubrique": "Au laboratoire : situations d'interprétation"
+  },
+  {
+   "speaker": "B",
+   "text": "Avant de passer aux organes, on voulait faire une rubrique un peu différente : quelques situations concrètes d'interprétation au laboratoire, à partir des recommandations du consensus."
+  },
+  {
+   "speaker": "A",
+   "text": "Oui, parce que c'est là que le généticien est attendu. Première situation, la plus simple : un enfant né de parents apparentés, avec une polydactylie, des reins hyperéchogènes et une obésité débutante. Le panel trouve un variant tronquant homozygote de BBS10."
+  },
+  {
+   "speaker": "B",
+   "text": "Diagnostic posé ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Presque. Le consensus recommande de vérifier la ségrégation chez les deux parents. Un variant apparemment homozygote peut cacher une délétion sur l'autre allèle, ou une disomie uniparentale. Ça change le conseil génétique : avec une disomie, le risque de récurrence pour le couple devient très faible, alors qu'avec deux parents porteurs, il est d'un quart à chaque grossesse. Et la consanguinité ne dispense pas de cette vérification."
+  },
+  {
+   "speaker": "B",
+   "text": "Deuxième situation."
+  },
+  {
+   "speaker": "A",
+   "text": "Un adolescent adressé pour une rétinopathie et une obésité, sans consanguinité. On trouve le variant fondateur de BBS1, la méthionine trois cent quatre-vingt-dix en arginine, à l'état hétérozygote, et rien d'autre dans les gènes BBS."
+  },
+  {
+   "speaker": "B",
+   "text": "Le piège classique."
+  },
+  {
+   "speaker": "A",
+   "text": "Oui. Un seul variant pathogène ne fait pas le diagnostic d'une maladie récessive. C'est exactement la définition d'un résultat non concluant dans l'algorithme américain. Il faut chercher le deuxième allèle. Les variations du nombre de copies, qui représentent une part non négligeable des allèles et qui peuvent être vues par le séquençage de nouvelle génération si le pipeline est adapté, ou par une puce. Les variants introniques profonds ou régulateurs, ce qui pousse vers le génome, ou une étude de l'ARN. Et un piège particulier à BBS1 : l'article cite une insertion de rétrotransposon de type S V A dans BBS1, rapportée en deux mille vingt et un comme une cause fréquente du syndrome, et qui échappe facilement aux analyses standard. Et il faut réévaluer le diagnostic différentiel, notamment ALMS1 et les autres ciliopathies. Et surtout, résister à la tentation d'expliquer le tableau par un variant dans un autre gène BBS, au nom de la transmission triallélique."
+  },
+  {
+   "speaker": "B",
+   "text": "Pourquoi ce variant BBS1 est-il un piège particulier ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Parce qu'il est fréquent chez les personnes d'origine européenne, donc on le trouvera régulièrement à l'état hétérozygote, par hasard, chez des patients qui ont autre chose. Et inversement, à l'état homozygote, il peut donner des formes très modérées, voire une rétinopathie isolée."
+  },
+  {
+   "speaker": "B",
+   "text": "Troisième situation."
+  },
+  {
+   "speaker": "A",
+   "text": "Un panel de rétinopathies héréditaires, chez un adulte de trente ans sans autre plainte, trouve deux variants pathogènes en trans dans BBS1. Le consensus dit que ça peut correspondre à une rétinite pigmentaire non syndromique. Mais avant de conclure, on refait l'interrogatoire : une polydactylie opérée dans l'enfance, une difficulté d'apprentissage, une soif nocturne, une anosmie, un hypogonadisme. Et on demande un bilan rénal et métabolique. Le compte rendu doit à mon avis faire apparaître les deux possibilités, et recommander ce bilan."
+  },
+  {
+   "speaker": "B",
+   "text": "Quatrième situation : un variant de signification incertaine."
+  },
+  {
+   "speaker": "A",
+   "text": "C'est fréquent, surtout pour les faux-sens. Par exemple un variant tronquant et un faux-sens de signification incertaine dans BBS10. Les arguments à rassembler sont classiques : la phase, le phénotype, très spécifique quand il est complet, la fréquence en population, et la conservation. Mais il y a un argument particulier au Bardet-Biedl : le phénotype est suffisamment spécifique pour peser dans la classification, au moins quand le tableau est complet. À l'inverse, un enfant très jeune, qui n'a encore qu'un signe, apporte peu d'argument phénotypique."
+  },
+  {
+   "speaker": "B",
+   "text": "Et le travail de Maskova sur BBS1 ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Il montre qu'on pourrait un jour avoir des tests fonctionnels pour classer les faux-sens de BBS1 : est-ce que le variant empêche l'assemblage, la maturation, ou seulement la sortie des récepteurs du cil ? On n'en est pas là en routine. Mais c'est le genre de données qui pourraient alimenter le critère fonctionnel."
+  },
+  {
+   "speaker": "B",
+   "text": "Cinquième situation : un fœtus."
+  },
+  {
+   "speaker": "A",
+   "text": "Des reins augmentés de volume et hyperéchogènes au deuxième trimestre, avec une hexadactylie. Le consensus dit clairement que cette association doit faire proposer un test génétique ciblé sur le Bardet-Biedl. Avec un diagnostic différentiel anténatal qui comprend les autres ciliopathies, notamment le syndrome de Meckel, et la polykystose récessive. D'où l'intérêt d'un panel large de ciliopathies, ou d'un exome rapide en contexte prénatal."
+  },
+  {
+   "speaker": "B",
+   "text": "Et pour la famille ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Une fois le diagnostic confirmé chez le cas index, le conseil génétique classique d'une maladie récessive. Le consensus ajoute que les frères et sœurs sains, porteurs, peuvent faire tester leur conjoint, surtout pour les variants fréquents de BBS1 et BBS10 ou dans une population avec un variant fondateur. Le diagnostic prénatal et le diagnostic préimplantatoire sont possibles, et le diagnostic prénatal non invasif sur ADN fœtal libre existe dans quelques centres européens."
+  },
+  {
+   "speaker": "B",
+   "text": "Dernière situation, qu'on voit de plus en plus : la découverte fortuite."
+  },
+  {
+   "speaker": "A",
+   "text": "Un exome ou un génome fait pour une autre raison, chez un enfant avec une déficience intellectuelle par exemple, trouve deux variants pathogènes dans un gène BBS. Le tableau n'est pas évident, l'enfant a trois ans. C'est exactement la situation où les nouveaux critères aident : un diagnostic moléculaire, plus au moins un critère majeur, et les troubles du neurodéveloppement sont un critère majeur dans l'algorithme de deux mille vingt-six. On peut alors démarrer le suivi rétinien, rénal et endocrinien sans attendre que le tableau soit complet."
+  },
+  {
+   "rubrique": "La rétine"
+  },
+  {
+   "speaker": "B",
+   "text": "Faisons maintenant le tour des organes, en commençant par la rétine."
+  },
+  {
+   "speaker": "A",
+   "text": "La dégénérescence rétinienne touche plus de quatre-vingt-dix pour cent des patients. Elle est considérée comme pénétrante à cent pour cent, avec une variabilité clinique. Le diagnostic se fait en moyenne entre cinq et douze ans, mais les symptômes existent souvent avant."
+  },
+  {
+   "speaker": "B",
+   "text": "Quel est le premier symptôme ?"
+  },
+  {
+   "speaker": "A",
+   "text": "La cécité nocturne, souvent ignorée par les parents. Puis une baisse de la vision centrale, une photophobie, un rétrécissement du champ visuel qui rend l'enfant maladroit, qui se cogne, qui a du mal dans les escaliers. Classiquement, c'est une dystrophie bâtonnets-cônes, une rétinite pigmentaire typique. Mais en pratique, l'atteinte est souvent généralisée dès le diagnostic, centrale et périphérique, parce que l'évolution est rapide."
+  },
+  {
+   "speaker": "B",
+   "text": "Et le pronostic visuel ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Lourd. La plupart des patients sont reconnus malvoyants ou en cécité légale vers le milieu de l'adolescence. L'électrorétinogramme est l'examen clé au début, parce que le fond d'œil peut encore être normal. Il montre une baisse des réponses des bâtonnets et des cônes, puis devient plat. Les complications classiques sont la cataracte, au début de l'âge adulte, et plus rarement l'œdème maculaire cystoïde."
+  },
+  {
+   "speaker": "B",
+   "text": "Y a-t-il une corrélation avec le gène ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Une tendance. Les patients avec des variants de BBS1 semblent moins sévèrement atteints sur le plan visuel que ceux avec des variants de BBS2, BBS4 ou BBS10. Mais BBS1 est aussi le gène où la variabilité est la plus extrême, avec des formes très modérées à long terme et d'autres typiques et précoces."
+  },
+  {
+   "speaker": "B",
+   "text": "Et le suivi ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Au moins une fois par an tant que la rétinopathie évolue, tous les deux ans chez l'adulte stable. Avec la réfraction, l'acuité, le champ visuel, la tomographie en cohérence optique et l'autofluorescence. Les troubles de la réfraction sont présents dans quatre-vingt-dix pour cent des cas et doivent être corrigés. Et surtout, une prise en charge de la basse vision précoce, pour l'école, la mobilité, la canne, le braille, les aides électroniques."
+  },
+  {
+   "rubrique": "Le rein"
+  },
+  {
+   "speaker": "B",
+   "text": "Le rein maintenant, notre sujet de prédilection."
+  },
+  {
+   "speaker": "A",
+   "text": "Le consensus européen dit que plus de la moitié des patients ont une atteinte des reins ou des voies urinaires. Et le spectre est large et non spécifique : lobulation fœtale persistante, hyperéchogénicité, perte de la différenciation cortico-médullaire, kystes, hypoplasie ou dysplasie, dilatation des voies urinaires, reflux, duplicités, rein en fer à cheval."
+  },
+  {
+   "speaker": "B",
+   "text": "Avec un signe fonctionnel caractéristique."
+  },
+  {
+   "speaker": "A",
+   "text": "Le défaut de concentration des urines, avec une polyurie et une polydipsie. C'est un signe d'atteinte tubulaire, qui doit être vu comme un marqueur de maladie rénale chronique sous-jacente, avec un risque de baisse progressive de la filtration. En consultation, il faut demander si l'enfant boit la nuit, s'il a une énurésie secondaire. Et un point pratique : le rapport albumine sur créatinine plutôt que la protéinurie, pour éviter les faux négatifs liés à la dilution."
+  },
+  {
+   "speaker": "B",
+   "text": "La référence sur la sévérité rénale, c'est la cohorte britannique."
+  },
+  {
+   "speaker": "A",
+   "text": "Oui, Forsythe et collaborateurs, dans le Journal of the American Society of Nephrology, en deux mille dix-sept. Trois cent cinquante patients suivis dans les consultations nationales britanniques. Une maladie rénale chronique chez trente et un pour cent des enfants et quarante-deux pour cent des adultes. Un stade quatre ou cinq chez six pour cent des enfants et huit pour cent des adultes. Chez l'enfant, l'atteinte rénale était souvent détectée dès la première année de vie. Et trente-cinq pour cent des adultes étaient hypertendus."
+  },
+  {
+   "speaker": "B",
+   "text": "Et les facteurs de risque ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Deux. Le type de variant : deux faux-sens étaient associés à une maladie rénale moins sévère que deux variants tronquants chez l'adulte. Et le gène : BBS1 était associé à une atteinte moins sévère, ou à l'absence d'atteinte, comparé à BBS10. La présence d'anomalies structurales et d'un traitement antihypertenseur étaient aussi associés aux stades avancés."
+  },
+  {
+   "speaker": "B",
+   "text": "Et la méta-analyse de Niederlova ?"
+  },
+  {
+   "speaker": "A",
+   "text": "En deux mille dix-neuf, dans Human Mutation, à partir de tous les patients publiés. Je n'en ai lu que le résumé. Elle confirme que le gène et le type de variant prédisent en partie l'évolution, et elle apporte une nuance intéressante sur le BBSome. Les sous-unités centrales, BBS2, BBS7 et BBS9, sont plus critiques pour le rein que les sous-unités périphériques, BBS1, BBS4 et BBS8. Les auteurs en déduisent qu'un BBSome incomplet garde une fonction résiduelle, au moins dans le rein."
+  },
+  {
+   "speaker": "B",
+   "text": "Et les autres corrélations rénales ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Le consensus en cite trois. Les chaperonines, BBS6, BBS10 et BBS12, exposent plus que BBS1 à une maladie rénale sévère. SDCCAG8, c'est-à-dire BBS16, est associé à une atteinte rénale précoce et très pénétrante, sans polydactylie ni brachydactylie : c'était la première corrélation génotype-phénotype répliquée. Et ARL6 serait associé à une pénétrance rénale plus faible."
+  },
+  {
+   "speaker": "B",
+   "text": "Combien arrivent à l'insuffisance rénale terminale ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Une minorité. Dans la plus grande cohorte, six pour cent des adultes et cinq pour cent des enfants. Avec un pic, chez l'enfant, dès la première année de vie, ce qui correspond aux formes avec dysplasie sévère. À l'âge adulte, l'insuffisance rénale peut aussi venir des comorbidités : obésité, diabète, hypertension, infections urinaires. Et plusieurs séries récentes trouvent plus d'insuffisance rénale chez les femmes."
+  },
+  {
+   "speaker": "B",
+   "text": "Il y a des données américaines récentes."
+  },
+  {
+   "speaker": "A",
+   "text": "Une lettre de Finer et collaborateurs dans Pediatric Nephrology, en deux mille vingt-six, qui utilise le nouveau code de la classification internationale des maladies, spécifique du Bardet-Biedl, créé aux États-Unis en mars deux mille vingt-trois. Deux cent quatre-vingt-quatorze enfants dans quarante-quatre hôpitaux pédiatriques. Une maladie rénale chronique codée chez vingt-six pour cent, un stade cinq chez six pour cent. L'âge médian du premier diagnostic de maladie rénale chronique était de six ans environ, et celui du stade cinq, de douze ans environ."
+  },
+  {
+   "speaker": "B",
+   "text": "Et le message principal ?"
+  },
+  {
+   "speaker": "A",
+   "text": "La surveillance. Seuls cinquante-cinq pour cent des enfants avaient une échographie rénale documentée, et à peine vingt pour cent un dosage de la protéinurie. Et comparés à des enfants avec une maladie rénale chronique due à une malformation des voies urinaires, les enfants Bardet-Biedl avaient beaucoup plus d'obésité, d'apnée du sommeil et de kystes rénaux. C'est une base de données administrative, sans génotype ni résultats biologiques, les auteurs le disent. Mais le message de sous-surveillance est clair."
+  },
+  {
+   "speaker": "B",
+   "text": "Et que recommande le consensus pour le suivi rénal ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Un bilan annuel : interrogatoire sur la soif et la diurèse, pression artérielle, idéalement en ambulatoire, créatinine avec un débit de filtration estimé adapté à l'âge, cystatine C en cas d'obésité ou de retard de croissance, bilan phosphocalcique, et rapport albumine sur créatinine. Une échographie au premier bilan, puis selon les résultats. Avec une petite nuance : pour un patient BBS1 sans facteur de risque, avec une tension normale et un bilan rénal initial normal, l'intervalle peut être allongé à trois ans. Mais l'article américain rapporte une mise en garde des associations de patients : croire qu'un gène donne une forme plus légère peut conduire à relâcher la surveillance. Les deux messages se complètent : la corrélation génotype-phénotype est une tendance de groupe, pas une garantie individuelle."
+  },
+  {
+   "speaker": "B",
+   "text": "Et la greffe ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Pas de contre-indication de principe, les résultats sont comparables à ceux de la population générale. Mais l'obésité sévère peut être une contre-indication relative. Le consensus signale une prise de poids importante après la greffe, ce qui fait discuter des schémas sans corticoïdes. Il faut aussi tenir compte du risque de diabète après la greffe, notamment avec le tacrolimus, et de l'observance en cas de déficience intellectuelle."
+  },
+  {
+   "speaker": "B",
+   "text": "Et un mot sur les apparentés hétérozygotes."
+  },
+  {
+   "speaker": "A",
+   "text": "C'est une question ancienne. Beales avait rapporté en mille neuf cent quatre-vingt-dix-neuf davantage de malformations rénales et de carcinomes rénaux chez les apparentés non atteints, et suggéré un effet de l'hétérozygotie. Le consensus européen de deux mille vingt-quatre ne reprend pas cette idée, et ne prévoit pas de suivi rénal particulier des porteurs."
+  },
+  {
+   "rubrique": "Obésité, hyperphagie et endocrinologie"
+  },
+  {
+   "speaker": "B",
+   "text": "Passons à l'obésité et à l'endocrinologie."
+  },
+  {
+   "speaker": "A",
+   "text": "Presque tous les patients développent une obésité à un moment de leur vie. Le poids de naissance est normal, puis la prise de poids est rapide avant cinq ans. Après cinq ans, quatre-vingt-dix pour cent des enfants sont en surpoids ou obèses. Chez l'adulte, la prévalence de l'obésité va de soixante-quatorze à cent pour cent selon les séries, et environ un quart des adultes ont une obésité de grade trois, avec un indice de masse corporelle au-dessus de quarante."
+  },
+  {
+   "speaker": "B",
+   "text": "Et l'hyperphagie."
+  },
+  {
+   "speaker": "A",
+   "text": "C'est le moteur. Une faim pathologique, persistante, différente de l'appétit ordinaire. Une revue de Philip Beales en deux mille vingt-cinq, dans Obesity Reviews, décrit son évolution avec l'âge. Le nourrisson réclame souvent à manger. Le petit enfant grignote en permanence et ne semble jamais rassasié. L'enfant d'âge scolaire parle beaucoup de nourriture et en prend en cachette. Dans une enquête internationale auprès de deux cent quarante-deux aidants, près de neuf sur dix rapportaient que l'enfant négociait pour avoir plus à manger, ou se réveillait la nuit pour en chercher."
+  },
+  {
+   "speaker": "B",
+   "text": "Et l'hyperphagie serait sous-estimée chez l'adulte."
+  },
+  {
+   "speaker": "A",
+   "text": "C'est le message d'une étude britannique de deux mille vingt-six, de Mossman et collaborateurs, dont je n'ai lu que le résumé. Cinquante et un adultes. Par questionnaire, l'hyperphagie n'était sévère que chez six pour cent environ. Mais en entretien semi-dirigé, sur un sous-groupe de quinze patients, elle était sévère chez deux tiers. Les auteurs l'expliquent par la stigmatisation, les difficultés cognitives, et ce qu'ils appellent le paradoxe du handicap. Conséquence pratique : un questionnaire seul ne suffit pas pour évaluer l'indication d'un traitement."
+  },
+  {
+   "speaker": "B",
+   "text": "Et les complications métaboliques ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Elles sont plus fréquentes, et plus précoces, qu'à obésité égale. Insulinorésistance, diabète de type deux, hypertriglycéridémie, stéatose hépatique, hypertension. L'apnée du sommeil est très fréquente. Et le consensus signale un risque cardiovasculaire et thromboembolique accru."
+  },
+  {
+   "speaker": "B",
+   "text": "Le reste de l'endocrinologie ?"
+  },
+  {
+   "speaker": "A",
+   "text": "L'hypogonadisme masculin est le trouble le plus rapporté, de vingt à quatre-vingts pour cent selon les séries, surtout d'origine centrale chez l'adulte, avec des micropénis et des cryptorchidies dès la naissance. Chez la fille, l'hydrométrocolpos et l'atrésie vaginale, et environ quinze pour cent de syndromes des ovaires polykystiques à l'âge adulte. La fertilité féminine semble préservée, et des hommes ont eu des enfants. L'hypothyroïdie primaire est rapportée chez environ un adulte sur cinq."
+  },
+  {
+   "speaker": "B",
+   "text": "Mais l'enfant semble différent de l'adulte."
+  },
+  {
+   "speaker": "A",
+   "text": "Oui, c'est le résultat d'une étude de Great Ormond Street publiée cette année dans le Journal of Clinical Endocrinology and Metabolism, par Varughese et collaborateurs, dont je n'ai lu que le résumé. Cent trente-cinq enfants avec un diagnostic génétique. À quinze ans ou plus, vingt et un pour cent avaient une petite taille et soixante-dix-huit pour cent une obésité. Mais aucun n'avait d'hypogonadisme persistant, aucun n'a eu besoin d'induction pubertaire, et l'hypothyroïdie et le diabète étaient rares. Les auteurs concluent que ces atteintes, fréquentes chez l'adulte, le sont beaucoup moins chez l'enfant, et qu'il faudra des études longitudinales pour comprendre la transition."
+  },
+  {
+   "speaker": "B",
+   "text": "Et le neurodéveloppement ?"
+  },
+  {
+   "speaker": "A",
+   "text": "C'est un domaine où les chiffres sont fragiles, le consensus le dit. Environ vingt à vingt-cinq pour cent des patients ont une déficience intellectuelle, et environ soixante pour cent des difficultés d'apprentissage, sans que la distinction soit toujours claire dans la littérature. Les difficultés d'attention, de fluence verbale et d'autonomie sont fréquentes. Des traits du spectre autistique, une rigidité comportementale, une anxiété, des comportements obsessionnels. Une anosmie, liée à l'hypoplasie des bulbes olfactifs. Une surdité légère chez environ un patient sur cinq. Et, point important pour l'évaluation : les tests neuropsychologiques doivent tenir compte du déficit visuel."
+  },
+  {
+   "speaker": "B",
+   "text": "Et les autres malformations ?"
+  },
+  {
+   "speaker": "A",
+   "text": "La polydactylie, dans soixante à quatre-vingts pour cent des cas, presque toujours postaxiale, et exceptionnellement mésoaxiale, notamment avec LZTFL1. La brachydactylie, qui pose des problèmes de chaussage. Des anomalies dentaires chez plus de la moitié des patients. Des cardiopathies congénitales dans environ sept pour cent des cas. Et un point pratique du consensus : les anesthésies générales doivent être préparées, car l'intubation peut être difficile chez l'adulte."
+  },
+  {
+   "rubrique": "Le parcours de soin"
+  },
+  {
+   "speaker": "B",
+   "text": "Avant de parler des traitements, un mot sur l'organisation du suivi. Le consensus européen y consacre une large partie."
+  },
+  {
+   "speaker": "A",
+   "text": "Oui, avec un tableau de suivi très détaillé, organisé par spécialité. Le principe général, c'est un suivi multidisciplinaire au moins annuel, intensifié en cas de complication."
+  },
+  {
+   "speaker": "B",
+   "text": "Que faut-il faire à la première consultation ?"
+  },
+  {
+   "speaker": "A",
+   "text": "L'histoire familiale, y compris l'obésité, le diabète et la taille des parents. L'histoire personnelle : l'âge des premiers signes, un situs inversus, une chirurgie de cryptorchidie, des doigts surnuméraires retirés, des signes d'apnée du sommeil, le comportement alimentaire. Les signes visuels, comme le nystagmus ou la maladresse dans le noir. Les signes urinaires : boire la nuit, énurésie, troubles mictionnels. Un examen des organes génitaux. Et une échographie rénale, des voies urinaires et, si besoin, des organes génitaux internes. Avec une échographie cardiaque au premier bilan."
+  },
+  {
+   "speaker": "B",
+   "text": "Et sur le plan endocrinien ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Chaque année : poids, taille, indice de masse corporelle, stade pubertaire, pression artérielle, bilan lipidique, glycémie et insuline à jeun, hémoglobine glyquée, bilan hépatique avec, chez l'adulte, un score de fibrose, et la fonction thyroïdienne. Un bilan des hormones sexuelles pendant la minipuberté, à l'adolescence et chez l'adulte, puis tous les cinq ans s'il est normal. Et une réévaluation des axes gonadotrope et somatotrope après la transition, parce que certains hypogonadismes sont réversibles."
+  },
+  {
+   "speaker": "B",
+   "text": "Et le sommeil ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Tous les patients doivent être dépistés pour l'apnée du sommeil, avec une polysomnographie si l'indice de masse corporelle dépasse trente-cinq ou s'il y a des signes évocateurs. Et pour le comportement alimentaire, le consensus recommande l'évaluation par un professionnel des troubles alimentaires, avec des outils comme le questionnaire d'hyperphagie de Dykens, développé pour le Prader-Willi, ou, en cas de déficience intellectuelle, un questionnaire rempli par l'aidant. Aucun n'est validé spécifiquement dans le Bardet-Biedl."
+  },
+  {
+   "speaker": "B",
+   "text": "Et l'annonce du diagnostic ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Le consensus insiste : une consultation dédiée, avec l'explication du diagnostic, de l'histoire naturelle, du suivi, et le conseil génétique. Un soutien psychologique pour le patient et la famille. Une éducation thérapeutique centrée sur la nutrition, la surveillance rénale et l'usage des aides visuelles. Et la présentation des associations de patients, en laissant la famille libre de les contacter."
+  },
+  {
+   "speaker": "B",
+   "text": "Et la transition vers l'âge adulte ?"
+  },
+  {
+   "speaker": "A",
+   "text": "C'est un moment critique, parce que les patients sont souvent dépendants d'un tiers pour leurs consultations, du fait du handicap visuel et parfois cognitif. Le consensus recommande une transition coordonnée entre toutes les spécialités. Et il mentionne aussi la transition vers le grand âge, ce qui est nouveau pour une maladie longtemps considérée comme pédiatrique."
+  },
+  {
+   "speaker": "B",
+   "text": "Et en France, à qui adresser ?"
+  },
+  {
+   "speaker": "A",
+   "text": "La première autrice du consensus européen est Hélène Dollfus, du centre de référence des affections rares en génétique ophtalmologique, le cargo, à Strasbourg. Pour l'obésité et le comportement alimentaire, le centre de référence pradort, à la Pitié-Salpêtrière, suit des patients Bardet-Biedl et a l'expérience du setmelanotide. Et pour le rein, les centres de la filière orkide."
+  },
+  {
+   "speaker": "B",
+   "text": "Un mot sur le fardeau pour les familles ?"
+  },
+  {
+   "speaker": "A",
+   "text": "L'étude care B B S, publiée en deux mille vingt-trois dans l'Orphanet Journal of Rare Diseases, dont je n'ai lu que le résumé, a interrogé deux cent quarante-deux aidants dans quatre pays. L'hyperphagie avait contribué au diagnostic chez quatre-vingt-quinze pour cent des enfants. Elle avait un impact modéré à sévère sur l'humeur de plus de la moitié des aidants, et sur le sommeil de près de la moitié. Les aidants utilisaient en moyenne huit méthodes différentes pour contrôler le poids. C'est le contexte dans lequel il faut comprendre l'attente des familles vis-à-vis des traitements."
+  },
+  {
+   "rubrique": "Le setmelanotide et les traitements de l'obésité"
+  },
+  {
+   "speaker": "B",
+   "text": "Venons-en au traitement de l'obésité. Le setmelanotide."
+  },
+  {
+   "speaker": "A",
+   "text": "C'est un agoniste du récepteur M C quatre R, administré en injection sous-cutanée quotidienne. Puisque le défaut du Bardet-Biedl se situe en amont du récepteur, on contourne le problème en activant directement le récepteur."
+  },
+  {
+   "speaker": "B",
+   "text": "L'essai de phase trois."
+  },
+  {
+   "speaker": "A",
+   "text": "Publié par Andrea Haqq et collaborateurs dans le Lancet Diabetes and Endocrinology, en deux mille vingt-deux. Trente-huit patients de six ans et plus, trente-deux avec un Bardet-Biedl et six avec un syndrome d'Alström, dans douze centres, dont la France. Quatorze semaines en double aveugle contre placebo, puis un an de traitement ouvert."
+  },
+  {
+   "speaker": "B",
+   "text": "Et les résultats ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Le critère principal était atteint : trente-deux pour cent des patients de douze ans et plus avaient perdu au moins dix pour cent de leur poids après un an, tous des patients Bardet-Biedl. Dans les analyses exploratoires du Bardet-Biedl seul, quarante-sept pour cent des adultes avaient perdu au moins dix pour cent de leur poids, avec une perte moyenne d'environ neuf pour cent. Et chez les moins de dix-huit ans, soixante et onze pour cent avaient une baisse du z-score d'indice de masse corporelle d'au moins zéro virgule trois point. La faim maximale baissait d'environ trente pour cent."
+  },
+  {
+   "speaker": "B",
+   "text": "Et la période contre placebo ?"
+  },
+  {
+   "speaker": "A",
+   "text": "C'est la partie la plus fragile. Après quatorze semaines, chez les douze ans et plus, la perte de poids était de deux virgule quatre pour cent sous setmelanotide, contre zéro virgule trois sous placebo. Une différence de deux pour cent, à la limite de la significativité. Les auteurs soulignent que l'absence d'effet placebo montre la difficulté de ces patients à perdre du poids. Mais il faut garder en tête que l'essentiel de l'effet est mesuré en ouvert. Et chez les patients Alström, aucun n'a atteint le critère principal."
+  },
+  {
+   "speaker": "B",
+   "text": "Les effets indésirables ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Surtout l'hyperpigmentation cutanée, chez soixante et un pour cent des patients, qui n'est pas transitoire mais se stabilise en quelques mois. C'est un effet attendu, puisque le récepteur M C un R des mélanocytes est aussi stimulé. Puis les réactions au point d'injection, et les nausées et vomissements en début de traitement."
+  },
+  {
+   "speaker": "B",
+   "text": "Depuis, d'autres données ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Plusieurs, toutes financées ou co-signées par le laboratoire, il faut le dire. Une comparaison avec une cohorte de patients appariés du registre cribs, publiée dans Obesity en deux mille vingt-six, dont je n'ai lu que le résumé : cinquante-neuf pour cent de répondeurs sous traitement, contre sept pour cent dans la cohorte contrôle. Et l'essai VENTURE, chez les enfants de deux à cinq ans, dans le Lancet Diabetes and Endocrinology en deux mille vingt-cinq : douze enfants dont seulement cinq Bardet-Biedl, avec une baisse moyenne de l'indice de masse corporelle de dix pour cent dans ce sous-groupe à un an. Et l'indication a depuis été étendue aux enfants dès deux ans, aux États-Unis, en Europe et au Royaume-Uni."
+  },
+  {
+   "speaker": "B",
+   "text": "Et en vie réelle ?"
+  },
+  {
+   "speaker": "A",
+   "text": "En France, une cohorte prospective de la Pitié-Salpêtrière, au centre de référence pradort, publiée dans Obesity en deux mille vingt-cinq par Mifsud et collaborateurs, dont je n'ai lu que le résumé. Des adultes traités en accès précoce ou après l'essai : dix-sept patients dont onze Bardet-Biedl, avec une perte de poids d'environ vingt pour cent par rapport au poids maximal avant traitement la première année, et une forte baisse de la faim. Et une étude allemande de deux mille vingt-six, dans le Journal of Clinical Endocrinology and Metabolism, sur cinquante-huit patients, dont je n'ai lu que le résumé, qui montre des effets endocriniens au-delà du poids : une augmentation des gonadotrophines et des stéroïdes sexuels, une augmentation de l'I G F un indépendante de la perte de poids, et une baisse de la T S H. Ce qui est cohérent avec l'idée que la voie M C quatre R intègre plusieurs axes hormonaux."
+  },
+  {
+   "speaker": "B",
+   "text": "Et comment organiser la prescription ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Le consensus européen dit que l'indication doit être discutée avec un centre expert. Et un consensus européen de deux mille vingt-six sur l'obésité monogénique, publié dans le Journal of Clinical Endocrinology and Metabolism par Karine Clément et collaborateurs, dont j'ai surtout lu le résumé, va plus loin : il recommande de désigner des centres d'expertise, de suivre les patients dans des registres, et d'arrêter le traitement quand il n'y a pas de bénéfice clinique mesurable. Ce qui suppose des critères de réponse clairs, et un suivi structuré."
+  },
+  {
+   "speaker": "B",
+   "text": "Et les analogues du G L P un ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Le consensus de deux mille vingt-quatre dit qu'ils restent à évaluer dans le Bardet-Biedl. Il y a des arguments chez la souris : un modèle B B S cinq répond bien au sémaglutide. Il y a quelques cas cliniques publiés, notamment une patiente avec un variant de BBS10 qui a perdu du poids sous analogue du G L P un. Mais pas d'essai. Une étude de deux mille vingt-six de l'équipe pradort de la Pitié-Salpêtrière, par Guillon et collaborateurs, chez des adultes avec une obésité neurodéveloppementale, dont je n'ai lu que le résumé, a comparé le comportement alimentaire de treize patients Bardet-Biedl, quatre-vingt-dix patients Prader-Willi et d'autres troubles du neurodéveloppement. Mais l'évaluation du sémaglutide ne portait que sur les patients Prader-Willi et les autres troubles, pas sur les Bardet-Biedl. Donc la question reste ouverte."
+  },
+  {
+   "speaker": "B",
+   "text": "Et la suite pour les agonistes M C quatre R ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Le laboratoire développe deux molécules de nouvelle génération. Le bivamelagon, un agoniste oral, qui a donné en phase deux, dans l'obésité hypothalamique acquise et non dans le Bardet-Biedl, une baisse de l'indice de masse corporelle allant jusqu'à neuf virgule trois pour cent à quatorze semaines à la plus forte dose, contre une hausse de deux virgule deux pour cent sous placebo, sur vingt-huit patients. Le laboratoire met en avant l'absence d'hyperpigmentation. Et une forme hebdomadaire injectable. Ce sont des données de communiqués et de congrès."
+  },
+  {
+   "speaker": "B",
+   "text": "Et la chirurgie bariatrique ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Le consensus est prudent. Des résultats encourageants à court et moyen terme dans les obésités génétiques rares, mais pas de données à long terme. Et des risques spécifiques : vulnérabilité psychologique, troubles du comportement alimentaire, complications post-opératoires plus difficiles à repérer chez des patients qui expriment mal leur inconfort. À discuter en équipe experte, au cas par cas."
+  },
+  {
+   "rubrique": "Ce que le setmelanotide ne dit pas encore"
+  },
+  {
+   "speaker": "B",
+   "text": "Avant de passer à la thérapie génique, on voulait revenir sur quelques questions que le setmelanotide laisse ouvertes, parce qu'on nous les pose en consultation."
+  },
+  {
+   "speaker": "A",
+   "text": "Première question : la qualité de vie. Une analyse de l'essai de phase trois, publiée par Elizabeth Forsythe en deux mille vingt-trois dans l'Orphanet Journal of Rare Diseases, dont je n'ai lu que le résumé, porte sur vingt patients. Chez les enfants, le score de qualité de vie pédiatrique progressait de onze points en moyenne, et les quatre enfants qui avaient un score altéré au départ s'amélioraient tous de façon cliniquement significative. Chez les adultes, le score de qualité de vie lié au poids progressait de douze points, avec une amélioration significative chez un peu plus de six adultes sur dix qui avaient un score altéré. C'est encourageant, mais c'est de l'ouvert, sur peu de patients."
+  },
+  {
+   "speaker": "B",
+   "text": "Deuxième question : les patients greffés."
+  },
+  {
+   "speaker": "A",
+   "text": "Une série grecque de deux mille vingt-six, dans l'International Journal of Molecular Sciences, dont je n'ai lu que le résumé, rapporte deux enfants greffés du rein traités par setmelanotide. Le premier, un garçon de dix-sept ans avec une délétion homozygote d'un exon de SDCCAG8, a perdu environ sept kilos et demi en un an, avec une baisse de la faim et une normalisation de l'hémoglobine glyquée. La seconde, une fille de huit ans avec un variant d'épissage homozygote de BBS5, a eu une réponse initiale puis une reprise de poids malgré une dose de trois milligrammes par jour. Elle portait aussi un variant hétérozygote de PCSK1, dont le rôle reste incertain. Dans les deux cas, la fonction du greffon et les taux de ciclosporine sont restés stables. Deux cas ne prouvent rien sur la sécurité, les auteurs le disent, mais c'est une situation qu'on rencontrera."
+  },
+  {
+   "speaker": "B",
+   "text": "Et l'on retrouve SDCCAG8 chez un enfant greffé, ce qui colle avec ce qu'on a dit de sa sévérité rénale."
+  },
+  {
+   "speaker": "A",
+   "text": "Exactement. Troisième question : qui répond, et qui ne répond pas ? On n'a pas de facteur prédictif établi. Une analyse de l'essai de phase trois sur le syndrome métabolique, publiée en deux mille vingt-cinq, dont je n'ai lu que le résumé, ne trouvait pas de différence selon le génotype, mais sur vingt-deux patients seulement. Le consensus de Karine Clément insiste justement sur les registres et sur des critères d'arrêt, pour ne pas poursuivre indéfiniment un traitement coûteux et contraignant chez un non-répondeur."
+  },
+  {
+   "speaker": "B",
+   "text": "Quatrième question : la qualité de vie au-delà du poids."
+  },
+  {
+   "speaker": "A",
+   "text": "Une étude norvégienne de deux mille vingt-six, dans l'American Journal of Medical Genetics, dont je n'ai lu que le résumé, a évalué trente adultes. La qualité de vie était plus basse que dans la population générale pour le fonctionnement physique, la santé générale et la vie sociale. Les difficultés des fonctions exécutives au quotidien étaient concentrées chez quelques patients, tous avec une dépression récente. C'est un rappel : la dépression fait partie du suivi, et elle peut se traiter."
+  },
+  {
+   "rubrique": "Ce qui reste à comprendre"
+  },
+  {
+   "speaker": "B",
+   "text": "Un mot sur la recherche fondamentale, parce que plusieurs travaux de cette année bousculent un peu l'image du BBSome purement ciliaire."
+  },
+  {
+   "speaker": "A",
+   "text": "Oui. Une prépublication de novembre deux mille vingt-six, sur bio-archive, d'une équipe roumaine, donc non relue par les pairs, et dont je n'ai lu que le résumé, s'est intéressée à la drosophile. Le point intéressant, c'est que les photorécepteurs de la drosophile n'ont pas de cil. Et pourtant, les mouches mutées pour les sous-unités du BBSome ont une réponse à la lumière diminuée, et une distribution anormale de la rhodopsine. Les auteurs en déduisent que le BBSome pourrait avoir un rôle dans le trafic de la rhodopsine, indépendant du cil."
+  },
+  {
+   "speaker": "B",
+   "text": "Et du côté du rein ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Une équipe de Cologne a publié en deux mille vingt-six, dans Cell Death Discovery, dont je n'ai lu que le résumé, un rôle nucléaire de BBS4 et BBS6. En cas de stress cellulaire ou de lésion de l'ADN, ces protéines s'enrichissent dans le noyau et sont recrutées sur les sites de dommage, avec un lien vers une forme de mort cellulaire dépendante de parp, la parthanatos. C'est cellulaire, mais ça ouvre l'idée que la maladie rénale du Bardet-Biedl ne serait pas seulement une affaire de cil."
+  },
+  {
+   "speaker": "B",
+   "text": "Et le pourquoi de la sévérité des chaperonines ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Un travail de deux mille vingt-cinq, dans Experimental Eye Research, dont je n'ai lu que le résumé, montre que des variants tronquants de BBS10 et BBS12 rendent les protéines instables, rapidement dégradées par le protéasome, et perturbent leurs interactions entre elles et avec BBS7. Si les chaperonines manquent, c'est tout l'assemblage du BBSome qui est compromis, et pas une seule sous-unité. Ça cadre avec l'observation de Niederlova : un BBSome incomplet garde une fonction résiduelle, alors qu'un défaut d'assemblage global serait plus sévère. Mais c'est une interprétation, pas une démonstration."
+  },
+  {
+   "speaker": "B",
+   "text": "Et les grandes questions cliniques ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Trois, je dirais. L'histoire naturelle sur toute la vie, puisque les cohortes pédiatriques et adultes ne racontent pas la même histoire, par exemple pour l'hypogonadisme. Les déterminants de la variabilité intrafamiliale, où les modificateurs génétiques restent mal établis. Et les marqueurs précoces d'atteinte rénale, pour savoir quels enfants surveiller de plus près. Les registres, comme cribs, sont la clé pour y répondre."
+  },
+  {
+   "rubrique": "La thérapie génique de la rétine"
+  },
+  {
+   "speaker": "B",
+   "text": "Passons à ce qui est vraiment nouveau cette année : la thérapie génique de la rétine."
+  },
+  {
+   "speaker": "A",
+   "text": "Le consensus européen de deux mille vingt-quatre disait encore qu'aucun traitement spécifique de la rétinopathie n'existait, et que la thérapie génique, l'optogénétique ou les thérapies cellulaires étaient des pistes d'avenir. Deux ans plus tard, deux essais chez l'homme ont commencé, tous les deux à Londres."
+  },
+  {
+   "speaker": "B",
+   "text": "Le premier concerne BBS10."
+  },
+  {
+   "speaker": "A",
+   "text": "Oui. Le travail préclinique vient de l'équipe d'Arlene Drack, à l'université de l'Iowa, avec les souris BBS10 développées par Val Sheffield, qui a découvert plusieurs gènes du syndrome. En deux mille vingt-trois, dans Molecular Therapy Nucleic Acids, ils ont montré qu'une injection sous-rétinienne du gène B B S dix ralentissait la mort des photorécepteurs et préservait la fonction rétinienne chez la souris. Et, point remarquable, les cônes retrouvaient une fonction électrique après le traitement."
+  },
+  {
+   "speaker": "B",
+   "text": "Et chez l'homme ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Selon un article de presse spécialisée de l'été deux mille vingt-six, trois enfants ont reçu le traitement à l'hôpital St Helier, à Londres, avec un suivi ophtalmologique coordonné avec l'Iowa. Mais l'article ne nomme ni le promoteur, ni le produit, ni la voie d'administration, et son titre parle même de « gene silencing » alors que le texte décrit un remplacement de gène. Donc je retiens seulement que c'est un premier essai chez l'homme, et qu'il faudra attendre une publication."
+  },
+  {
+   "speaker": "B",
+   "text": "Et le deuxième essai concerne BBS1."
+  },
+  {
+   "speaker": "A",
+   "text": "C'est l'essai AXIS, à Moorfields, avec la société Axovia Therapeutics, cofondée par Philip Beales. Le produit s'appelle A X V cent un. C'est un vecteur A A V qui apporte une copie fonctionnelle de BBS1, injecté sous la rétine, sous anesthésie générale, après un traitement immunosuppresseur préalable pour limiter l'inflammation. L'essai prévoit jusqu'à douze enfants de quatre à dix-sept ans, en deux cohortes, avec un suivi de cinq ans. Le premier patient a été traité, selon l'annonce de Moorfields relayée mi-décembre."
+  },
+  {
+   "speaker": "B",
+   "text": "Pourquoi BBS1 en premier ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Parce que c'est le gène le plus fréquent en Europe et en Amérique du Nord, et que le variant fondateur de BBS1 concerne une grande partie des patients européens. Et la séquence codante de BBS1, environ un virgule huit kilobases, tient sans difficulté dans un vecteur A A V. Ce qui n'était pas le cas du collagène de l'épisode Alport."
+  },
+  {
+   "speaker": "B",
+   "text": "Quelles questions restent ouvertes ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Plusieurs. D'abord la tolérance, puisque ce sont des essais de phase un. Ensuite la fenêtre thérapeutique : la dégénérescence est rapide, souvent généralisée dès le diagnostic, et il faudra traiter tant qu'il reste des photorécepteurs. Et enfin, une question pour nous : ces essais imposent un génotype précis, BBS1 ou BBS10. Un patient dont le diagnostic repose sur des critères cliniques, ou sur un seul variant identifié, n'y aura pas accès. C'est un argument de plus pour un diagnostic moléculaire complet, avec la ségrégation."
+  },
+  {
+   "speaker": "B",
+   "text": "Et pour les autres organes ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Rien de comparable pour l'instant. La rétine a l'avantage d'être accessible, petite, et relativement protégée sur le plan immunitaire. Pour le rein ou l'hypothalamus, on en est au stade des modèles."
+  },
+  {
+   "rubrique": "Diagnostics différentiels"
+  },
+  {
+   "speaker": "B",
+   "text": "Passons aux diagnostics différentiels. Le premier, c'est évidemment le syndrome d'Alström."
+  },
+  {
+   "speaker": "A",
+   "text": "Oui, c'est le plus important. Le gène est ALMS1, un seul gène, qui doit figurer sur le panel. Comme le Bardet-Biedl, il associe une dystrophie rétinienne précoce, une obésité et une atteinte rénale possible. Mais le consensus donne plusieurs indices. Dans l'Alström, le nystagmus et la photophobie intense sont plus précoces. Il n'y a pas de polydactylie. Une cardiomyopathie transitoire dans les premiers mois de vie est très évocatrice. L'insulinorésistance est précoce et sévère, et il existe une surdité de perception progressive."
+  },
+  {
+   "speaker": "B",
+   "text": "Et rappelons que dans l'essai du setmelanotide, les patients Alström n'ont pas répondu."
+  },
+  {
+   "speaker": "A",
+   "text": "Exactement, aucun des six n'a atteint le critère principal. Donc la distinction n'est pas seulement académique."
+  },
+  {
+   "speaker": "B",
+   "text": "Les autres ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Le syndrome de McKusick-Kaufman, qui est allélique du Bardet-Biedl, puisqu'il est dû à M K K S, c'est-à-dire BBS6 : hydrométrocolpos, polydactylie et cardiopathie, chez une petite fille. Les autres ciliopathies rénales : la néphronophtise, le syndrome de Senior-Løken quand il y a une atteinte rétinienne, le syndrome de Joubert, et dans les formes anténatales sévères, le syndrome de Meckel. Avec des gènes partagés, comme CEP290, SDCCAG8 ou MKS1."
+  },
+  {
+   "speaker": "B",
+   "text": "Et du côté de l'obésité ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Le syndrome de Prader-Willi, et les obésités monogéniques de la voie de la leptine et de la mélanocortine : POMC, PCSK1, le récepteur de la leptine, M C quatre R. Aucune ne donne de rétinopathie ni de polydactylie, mais en tout début de vie, devant une obésité précoce avec hyperphagie, la question se pose."
+  },
+  {
+   "speaker": "B",
+   "text": "Et devant une rétinopathie isolée ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Il faut savoir qu'un panel de rétinopathies héréditaires peut trouver deux variants dans un gène BBS chez un patient sans autre signe. On l'a dit : ça peut être une forme non syndromique. Mais on fait quand même le bilan, rénal, métabolique et endocrinien, parce que certains signes passent facilement inaperçus. Une polydactylie opérée dans la petite enfance, par exemple, peut avoir été oubliée."
+  },
+  {
+   "rubrique": "Ce qu'il faut retenir pour le staff"
+  },
+  {
+   "speaker": "B",
+   "text": "Pour finir, les messages à retenir. Comme la dernière fois, on en a choisi dix."
+  },
+  {
+   "speaker": "A",
+   "text": "Un. Le syndrome de Bardet-Biedl est une ciliopathie autosomique récessive, liée à au moins vingt-six gènes, dont une partie seulement est solidement établie. BBS1 et BBS10 représentent environ quarante à cinquante pour cent des cas en Europe, avec deux variants fondateurs à connaître."
+  },
+  {
+   "speaker": "B",
+   "text": "Deux. La transmission triallélique est très contestée. Le diagnostic moléculaire repose sur deux variants pathogènes bialléliques dans un même gène, et la ségrégation parentale est recommandée pour éliminer une délétion ou une disomie uniparentale."
+  },
+  {
+   "speaker": "A",
+   "text": "Trois. Les nouveaux critères, européens en deux mille vingt-quatre et nord-américains en deux mille vingt-six, intègrent la génétique : deux variants pathogènes en trans dans un gène établi, avec au moins un critère majeur, suffisent, ce qui permet de poser le diagnostic chez le jeune enfant. Un variant unique, ou des variants hétérozygotes dans plusieurs gènes, restent un résultat non concluant."
+  },
+  {
+   "speaker": "B",
+   "text": "Quatre. Pensez-y en anténatal devant des reins hyperéchogènes augmentés de volume avec une polydactylie, ou devant un hydrométrocolpos."
+  },
+  {
+   "speaker": "A",
+   "text": "Cinq. Le rein est une cause majeure de morbidité : maladie rénale chronique chez environ un tiers des enfants et deux cinquièmes des adultes dans la cohorte britannique. Le défaut de concentration des urines est un signe d'alerte, et la surveillance est insuffisante en pratique."
+  },
+  {
+   "speaker": "B",
+   "text": "Six. Le pronostic rénal dépend du gène et du variant : les chaperonines et les variants tronquants sont plus sévères, BBS1 plutôt plus modéré, et SDCCAG8 donne une atteinte rénale précoce sans polydactylie."
+  },
+  {
+   "speaker": "A",
+   "text": "Sept. Des variants bialléliques de gènes BBS peuvent donner une rétinite pigmentaire isolée. Le bilan extra-oculaire reste indispensable."
+  },
+  {
+   "speaker": "B",
+   "text": "Huit. L'hyperphagie est le moteur de l'obésité, et elle est sous-estimée par les questionnaires chez l'adulte."
+  },
+  {
+   "speaker": "A",
+   "text": "Neuf. Le setmelanotide est autorisé dès deux ans, après un essai de phase trois dont l'effet principal est mesuré en ouvert. La prescription passe par un centre expert, avec une évaluation de la réponse et un arrêt en cas d'absence de bénéfice. Les analogues du G L P un n'ont pas encore été évalués dans un essai."
+  },
+  {
+   "speaker": "B",
+   "text": "Dix. Les premières thérapies géniques de la rétine, pour BBS1 et BBS10, ont été administrées en deux mille vingt-six. Elles exigent un génotype précis : le diagnostic moléculaire complet devient une condition d'accès au traitement."
+  },
+  {
+   "speaker": "A",
+   "text": "Voilà pour ce deuxième numéro spécial. Les références et les liens sont dans le récapitulatif envoyé par e-mail. On a signalé au fil de l'épisode les articles dont seul le résumé était accessible, et les informations venant de la presse ou de communiqués."
+  },
+  {
+   "speaker": "B",
+   "text": "Merci de nous avoir écoutés, et à mercredi prochain pour la veille habituelle."
+  }
+ ]
+}
