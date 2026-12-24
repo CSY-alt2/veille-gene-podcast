@@ -1,11 +1,11 @@
 {
- "title": "N°4 – Semaine du 17 au 24 décembre 2026",
+ "title": "N°2 – Semaine du 16 au 23 décembre 2026",
  "date": "2026-12-24",
- "description": "Analyse faciale et ascendance (GestaltMatcher), SHU atypique et greffe rénale, SIRT3 et polykystose, exome dans la paralysie cérébrale, lectures longues (ATAD3A), MED12L et critère PVS1, rétractation CHD3 et consentement, HPO prénatale, épisignature PRR12, recommandations ACGS.",
+ "description": "Analyse faciale et ascendance (GestaltMatcher), SHU atypique et greffe rénale, SIRT3 et polykystose, exome dans la paralysie cérébrale, lectures longues (ATAD3A), MED12L et critère PVS1, dégradeur PROTAC de TREX1, rétractation CHD3 et consentement, HPO prénatale, épisignature PRR12, recommandations ACGS.",
  "lines": [
   {
    "speaker": "A",
-   "text": "Bonjour et bienvenue dans la veille de néphrogénétique, numéro quatre, semaine du dix-sept au vingt-quatre décembre deux mille vingt-six."
+   "text": "Bonjour et bienvenue dans la veille de néphrogénétique, numéro deux, semaine du seize au vingt-trois décembre deux mille vingt-six."
   },
   {
    "speaker": "B",
@@ -150,7 +150,7 @@
   },
   {
    "speaker": "A",
-   "text": "Le second article vient du Centre national de recherche en génomique humaine, à Évry. Il compare quatre technologies sur un seul échantillon de référence. Les lectures longues détectent près de trois fois plus de variants de structure. Mais Nanopore reste moins bon sur les petites insertions et délétions, et le génome coûte environ trois fois plus cher."
+   "text": "Le second article vient du Centre national de recherche en génomique humaine, à Évry. Sur un échantillon de référence, les lectures longues détectent près de trois fois plus de variants de structure. Mais Nanopore reste moins bon sur les petites insertions et délétions, et le génome coûte environ trois fois plus cher."
   },
   {
    "rubrique": "Partie ARN"
@@ -170,6 +170,21 @@
   {
    "speaker": "B",
    "text": "La conclusion me convient, mais pas tout le raisonnement. On y revient."
+  },
+  {
+   "rubrique": "Partie thérapeutique"
+  },
+  {
+   "speaker": "B",
+   "text": "Dans Nature, le seize décembre, un dégradeur de protéine appliqué à une maladie génétique : la vasculopathie rétinienne avec leucoencéphalopathie, due à des variants de TREX1."
+  },
+  {
+   "speaker": "A",
+   "text": "Ces variants produisent une protéine active, mais détachée de sa membrane. Une seule petite molécule détruit les formes mal localisées et épargne la forme normale. Dans un modèle de la maladie, elle évite le décès."
+  },
+  {
+   "speaker": "B",
+   "text": "L'idée est séduisante, viser un défaut commun à plusieurs variants plutôt que chaque variant. Mais c'est préclinique, et nous n'avons lu que le résumé."
   },
   {
    "rubrique": "Partie éthique"
@@ -273,15 +288,7 @@
   },
   {
    "speaker": "A",
-   "text": "Un outil public, GeniE, calcule la prévalence génétique des maladies récessives à partir de gnomAD."
-  },
-  {
-   "speaker": "B",
-   "text": "Pour les thérapies à ARN conçues pour un seul patient, une revue compte vingt-cinq programmes, et parmi les quatre juridictions comparées, seule l'agence américaine a publié un cadre dédié."
-  },
-  {
-   "speaker": "A",
-   "text": "Sur quatorze formulaires de consentement au dépistage des aneuploïdies de l'embryon, aucun n'est complet."
+   "text": "Pour les thérapies à ARN conçues pour un seul patient, une revue compte vingt-cinq programmes, et l'agence américaine est la seule des quatre comparées à avoir un cadre dédié."
   },
   {
    "speaker": "B",
