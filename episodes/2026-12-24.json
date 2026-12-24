@@ -1,0 +1,329 @@
+{
+ "title": "N°4 – Semaine du 17 au 24 décembre 2026",
+ "date": "2026-12-24",
+ "description": "Analyse faciale et ascendance (GestaltMatcher), SHU atypique et greffe rénale, SIRT3 et polykystose, exome dans la paralysie cérébrale, lectures longues (ATAD3A), MED12L et critère PVS1, rétractation CHD3 et consentement, HPO prénatale, épisignature PRR12, recommandations ACGS.",
+ "lines": [
+  {
+   "speaker": "A",
+   "text": "Bonjour et bienvenue dans la veille de néphrogénétique, numéro quatre, semaine du dix-sept au vingt-quatre décembre deux mille vingt-six."
+  },
+  {
+   "speaker": "B",
+   "text": "Cette semaine, un drame de l'édition génomique rattrape un article de Nature, et la complication en cause, c'est une microangiopathie thrombotique."
+  },
+  {
+   "rubrique": "L'article de la semaine"
+  },
+  {
+   "speaker": "A",
+   "text": "On commence par la dysmorphologie assistée par ordinateur. Nature Genetics publie, le dix-huit décembre, l'analyse de la base GestaltMatcher. La question : un outil d'analyse faciale entraîné surtout sur des patients européens marche-t-il aussi bien chez les autres ?"
+  },
+  {
+   "speaker": "B",
+   "text": "Précision : de l'article définitif, nous n'avons lu que le résumé. Les détails viennent de la prépublication, qui porte sur la même cohorte."
+  },
+  {
+   "speaker": "A",
+   "text": "Près de onze mille portraits, chez huit mille trois cent quarante-six patients, pour cinq cent quatre-vingt-un syndromes. Et parmi les patients d'ascendance connue, deux tiers sont européens, dix-neuf pour cent asiatiques, sept pour cent africains."
+  },
+  {
+   "speaker": "B",
+   "text": "Comment teste-t-on l'effet de l'ascendance ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Avec deux entraînements de même taille, environ quatre mille sept cents images. Le premier ne contient que des Européens. Dans le second, un tiers des images vient de patients non européens."
+  },
+  {
+   "speaker": "B",
+   "text": "Et le résultat ?"
+  },
+  {
+   "speaker": "A",
+   "text": "La proportion de cas où le bon syndrome sort en première position passe d'environ cinquante à soixante-sept pour cent, en moyenne sur les groupes d'ascendance. Pour les patients d'Afrique subsaharienne, elle passe de vingt-neuf à cinquante-quatre pour cent."
+  },
+  {
+   "speaker": "B",
+   "text": "Sans perte pour les Européens, dit le résumé."
+  },
+  {
+   "speaker": "A",
+   "text": "C'est à nuancer. Dans la prépublication, les Européens perdent presque quatre points, de cinquante-six à cinquante-deux pour cent."
+  },
+  {
+   "speaker": "B",
+   "text": "Autre réserve, la taille des groupes : une vingtaine d'images de test pour l'Afrique subsaharienne, sept pour l'Afrique du Nord."
+  },
+  {
+   "speaker": "A",
+   "text": "Limite de fond : on n'évalue que des patients déjà diagnostiqués, avec un syndrome connu du modèle. On ne sait rien des fausses pistes chez un enfant sans syndrome."
+  },
+  {
+   "speaker": "B",
+   "text": "Alors, en pratique ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Regarder les cinq ou dix premières propositions, jamais la première seule. Le bon diagnostic figure parmi les dix premières dans quatre-vingt-trois pour cent des cas. Rester prudent avant un an, où l'outil est moins bon. Et ne jamais utiliser un score facial bas pour écarter un variant."
+  },
+  {
+   "rubrique": "Partie néphrogénétique"
+  },
+  {
+   "speaker": "B",
+   "text": "On passe au rein, avec le syndrome hémolytique et urémique atypique."
+  },
+  {
+   "speaker": "A",
+   "text": "La Société catalane de transplantation publie son consensus sur la greffe rénale dans cette maladie. Le risque de récidive après greffe dépend d'abord du gène. Risque élevé : un variant pathogène du facteur H, du facteur B ou du C trois, un gène hybride du facteur H, ou une récidive antérieure. Là, prophylaxie par anti-C cinq, sans l'interrompre."
+  },
+  {
+   "speaker": "B",
+   "text": "Et le risque faible ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Un variant isolé du gène M C P, de la thrombomoduline ou de D G K E. Une surveillance rapprochée suffit, si l'on peut traiter tout de suite. Pour le donneur, on évite un apparenté quand la cause est génétique. Un test négatif chez lui ne suffit pas à rassurer, puisque environ un tiers des patients n'ont pas de variant identifié."
+  },
+  {
+   "speaker": "B",
+   "text": "Un point me gêne. Un variant de signification incertaine du facteur H classe le patient en risque modéré : pour un généticien, c'est beaucoup demander à un variant incertain."
+  },
+  {
+   "speaker": "A",
+   "text": "La méthode est légère aussi : une revue narrative, sans vote décrit, issue d'une réunion soutenue par le fabricant des anti-C cinq."
+  },
+  {
+   "speaker": "B",
+   "text": "Côté polykystose, un travail mécanistique dans le Journal of the American Society of Nephrology, dont nous n'avons lu que le résumé."
+  },
+  {
+   "speaker": "A",
+   "text": "La polycystine un, par son extrémité intracellulaire, active SIRT3, une enzyme qui protège la mitochondrie. Dans les reins polykystiques, SIRT3 est diminuée. Si on la supprime chez la souris, les kystes s'aggravent. Si on l'active avec une molécule naturelle, le honokiol, la charge en kystes diminue."
+  },
+  {
+   "speaker": "B",
+   "text": "Cohérent, avec trois modèles murins et du tissu humain. Mais la souris ne prédit pas toujours l'homme : on en aura un exemple tout à l'heure."
+  },
+  {
+   "rubrique": "Partie diagnostic et génomique"
+  },
+  {
+   "speaker": "A",
+   "text": "Genetics in Medicine publie une très grande série sur la paralysie cérébrale : neuf mille cinq cent soixante-dix-neuf patients testés par exome ou génome dans un seul laboratoire."
+  },
+  {
+   "speaker": "B",
+   "text": "Avec quel rendement ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Presque vingt-huit pour cent de diagnostics. Un tiers quand aucun facteur périnatal n'explique le tableau. Mais aussi, et c'est le message, près de dix-neuf pour cent quand il existe un facteur de risque périnatal."
+  },
+  {
+   "speaker": "B",
+   "text": "Donc un facteur périnatal n'exclut pas une cause génétique."
+  },
+  {
+   "speaker": "A",
+   "text": "Non. Et parmi les diagnostics touchant un seul gène, plus d'un tiers aurait échappé aux panels commerciaux."
+  },
+  {
+   "speaker": "B",
+   "text": "Deux réserves, car là encore nous n'avons lu que le résumé. Le diagnostic de paralysie cérébrale est celui déclaré par le prescripteur. Et les patients adressés à un laboratoire sont sans doute plus atypiques que la moyenne."
+  },
+  {
+   "speaker": "A",
+   "text": "Deuxième sujet, les lectures longues, avec deux articles. Le premier, lu sur résumé, part d'un enfant avec neuropathie, cataracte et surdité. Le génome en trio trouve un variant d'épissage paternel dans ATAD3A, confirmé sur l'ARN. Mais il manque le deuxième allèle."
+  },
+  {
+   "speaker": "B",
+   "text": "Et on le trouve où ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Dans une délétion maternelle de trente-huit kilobases, qui fusionne ATAD3A avec son voisin presque identique. Il a fallu les lectures longues et la cartographie optique."
+  },
+  {
+   "speaker": "B",
+   "text": "Un cas unique, mais la leçon est générale : un seul variant convaincant dans un gène à paralogues, un phénotype qui colle, et on cherche la deuxième anomalie avec une autre technique. Pensez à PKD1 et à ses pseudogènes."
+  },
+  {
+   "speaker": "A",
+   "text": "Le second article vient du Centre national de recherche en génomique humaine, à Évry. Il compare quatre technologies sur un seul échantillon de référence. Les lectures longues détectent près de trois fois plus de variants de structure. Mais Nanopore reste moins bon sur les petites insertions et délétions, et le génome coûte environ trois fois plus cher."
+  },
+  {
+   "rubrique": "Partie ARN"
+  },
+  {
+   "speaker": "A",
+   "text": "Un article de Gene, lu sur résumé. Chez un fœtus avec retard de croissance, le trio trouve un décalage du cadre de lecture dans MED12L, un gène de trouble du neurodéveloppement. Classement initial : probablement pathogène."
+  },
+  {
+   "speaker": "B",
+   "text": "Et la famille ?"
+  },
+  {
+   "speaker": "A",
+   "text": "La mère, l'oncle et la grand-mère portent le même variant, et aucun n'a de trouble évocateur. Les auteurs étudient l'ARN du sang maternel : le transcrit muté n'est pas dégradé. Ils retirent donc le critère PVS1, et reclassent en signification incertaine."
+  },
+  {
+   "speaker": "B",
+   "text": "La conclusion me convient, mais pas tout le raisonnement. On y revient."
+  },
+  {
+   "rubrique": "Partie éthique"
+  },
+  {
+   "speaker": "A",
+   "text": "Nature a rétracté, le quinze décembre, un article sur l'édition de bases du gène CHD3 chez la souris. Motifs rapportés : des incohérences dans les données, des doutes sur l'autorisation éthique des expériences animales, et des erreurs confirmées sur les modifications hors cible."
+  },
+  {
+   "speaker": "B",
+   "text": "Mais l'histoire est bien plus grave."
+  },
+  {
+   "speaker": "A",
+   "text": "En mars deux mille vingt-cinq, une fillette de six ans, atteinte du syndrome lié à CHD3, une maladie qui n'est pas mortelle, a reçu ce type de traitement à Shanghai. Deux vecteurs AAV9, injectés dans le liquide céphalorachidien. Elle est morte environ une semaine plus tard, d'une microangiopathie thrombotique. L'article n'en disait rien."
+  },
+  {
+   "speaker": "B",
+   "text": "D'où viennent ces informations ?"
+  },
+  {
+   "speaker": "A",
+   "text": "De sources secondaires, qui résument l'enquête de Science et celle des autorités de Shanghai : nous n'avons pas pu lire la notice de rétractation. Ces sources rapportent que la toxicité observée chez le singe n'a pas été transmise à temps, que le formulaire de consentement ne mettait pas en avant le risque de décès, et que la famille avait largement financé l'essai. L'enquête n'a pas retenu de fabrication de données."
+  },
+  {
+   "speaker": "B",
+   "text": "Trois leçons. Pour une maladie non létale, le seuil de risque acceptable n'est pas le même. Un consentement qui cite une complication sans dire qu'elle peut tuer n'informe pas. Et quand la famille paie, sa liberté de dire non est fragilisée."
+  },
+  {
+   "speaker": "A",
+   "text": "Et une leçon de néphrologue : après une dose élevée de vecteur AAV, plaquettes, créatinine et haptoglobine doivent être surveillées de près."
+  },
+  {
+   "rubrique": "Partie génétique générale"
+  },
+  {
+   "speaker": "B",
+   "text": "Une étude utile parce qu'elle est négative. La Human Phenotype Ontology a enrichi son vocabulaire prénatal. Est-ce que cela aide à trouver le gène ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Non. Sur deux cent vingt-neuf fœtus, le bon gène arrive dans les dix premiers dans quatorze pour cent des cas, avec la version de deux mille vingt comme avec celle de deux mille vingt-six. Plus de la moitié des termes d'anomalie fœtale ne sont reliés à aucun gène."
+  },
+  {
+   "speaker": "B",
+   "text": "Donc, en prénatal, un mauvais rang ne doit pas faire écarter un gène. Autre article, une nouvelle épisignature."
+  },
+  {
+   "speaker": "A",
+   "text": "Elle concerne PRR12, un gène de syndrome neuro-oculaire où l'on décrit aussi des anomalies rénales. L'étude ajoute dix-sept patients et montre un profil de méthylation sanguin distinct, établi sur vingt-huit porteurs."
+  },
+  {
+   "speaker": "B",
+   "text": "Utile pour trancher un variant incertain. Mais le résumé ne donne ni sensibilité ni spécificité."
+  },
+  {
+   "rubrique": "Le point technique"
+  },
+  {
+   "speaker": "B",
+   "text": "Revenons à MED12L. Un variant tronquant qui échappe à la dégradation de son ARN, est-ce un argument de bénignité ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Non, pas à lui seul. Si l'ARN persiste, une protéine tronquée peut être produite. Elle peut être inactive, et l'effet est le même qu'une perte de fonction. Elle peut aussi être toxique : c'est tout le mécanisme des décalages du cadre de lecture dans MUC1, en néphrologie."
+  },
+  {
+   "speaker": "B",
+   "text": "Alors que devient PVS1 ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Les règles de ClinGen prévoient ce cas. Sans dégradation, on regarde ce que la protéine a perdu : si une région critique manque, le critère peut rester fort. Ici, le variant est au milieu du gène, donc la perte est large."
+  },
+  {
+   "speaker": "B",
+   "text": "Ce qui affaiblit vraiment la pathogénicité, ce sont donc les trois apparentés porteurs sans trouble, plus que l'ARN."
+  },
+  {
+   "speaker": "A",
+   "text": "Et un résultat dans le sang ne dit pas ce qui se passe dans le cerveau fœtal."
+  },
+  {
+   "rubrique": "En bref"
+  },
+  {
+   "speaker": "A",
+   "text": "Dans la lithiase, un variant de la claudine quatre rend la jonction entre cellules tubulaires plus perméable au calcium, mais seulement en culture."
+  },
+  {
+   "speaker": "B",
+   "text": "Une souris portant le variant récurrent le plus sévère de PKHD1 développe une fibrose du foie, mais presque pas d'atteinte rénale."
+  },
+  {
+   "speaker": "A",
+   "text": "La perte de Rab7 dans le néphron suffit à former des kystes chez la souris."
+  },
+  {
+   "speaker": "B",
+   "text": "Un variant d'épissage qui laisse passer un peu d'ARN normal explique une survie de douze ans dans un syndrome habituellement létal, lié à BLTP1."
+  },
+  {
+   "speaker": "A",
+   "text": "Un outil public, GeniE, calcule la prévalence génétique des maladies récessives à partir de gnomAD."
+  },
+  {
+   "speaker": "B",
+   "text": "Pour les thérapies à ARN conçues pour un seul patient, une revue compte vingt-cinq programmes, et parmi les quatre juridictions comparées, seule l'agence américaine a publié un cadre dédié."
+  },
+  {
+   "speaker": "A",
+   "text": "Sur quatorze formulaires de consentement au dépistage des aneuploïdies de l'embryon, aucun n'est complet."
+  },
+  {
+   "speaker": "B",
+   "text": "Enfin, l'exemple promis, un essai mis en ligne plus tôt et repris dans un numéro de décembre : dans la polykystose, un inhibiteur de CFTR testé chez soixante-six patients ne fait pas mieux que le placebo."
+  },
+  {
+   "rubrique": "Partie actualités"
+  },
+  {
+   "speaker": "A",
+   "text": "Les laboratoires britanniques ont leurs nouvelles recommandations de classification des variants, celles de l'A C G S. La version définitive est datée du vingt-deux décembre dans le Journal of Medical Genetics, après une mise en ligne antérieure."
+  },
+  {
+   "speaker": "B",
+   "text": "Qu'est-ce qui change ?"
+  },
+  {
+   "speaker": "A",
+   "text": "D'après le résumé, vingt-cinq recommandations générales, qui couvrent les variants non codants, hypomorphes et à pénétrance réduite. Les variants incertains sont divisés en sous-classes selon un score en points. Et ceux qui ont peu d'arguments, et qu'aucun examen ne ferait progresser, ne sont pas rendus : un débat pour nos comptes rendus."
+  },
+  {
+   "speaker": "A",
+   "text": "L'agence américaine du médicament examine en priorité l'autorisation complète de l'atacicept dans la néphropathie à I G A, avec une décision attendue pour début mai."
+  },
+  {
+   "rubrique": "À retenir"
+  },
+  {
+   "speaker": "B",
+   "text": "Un : l'analyse faciale progresse quand on diversifie les données, mais elle oriente, elle n'exclut pas."
+  },
+  {
+   "speaker": "A",
+   "text": "Deux : une cause périnatale apparente n'élimine pas une cause génétique dans la paralysie cérébrale."
+  },
+  {
+   "speaker": "B",
+   "text": "Trois : l'affaire CHD3 rappelle qu'un consentement doit dire clairement le risque de décès, et que la microangiopathie thrombotique est aussi une complication des vecteurs AAV."
+  },
+  {
+   "speaker": "A",
+   "text": "Les références et les liens sont dans l'e-mail de la semaine. Merci de votre écoute, et à mercredi prochain."
+  }
+ ]
+}
