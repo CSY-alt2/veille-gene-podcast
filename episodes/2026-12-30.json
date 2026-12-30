@@ -1,0 +1,312 @@
+{
+ "title": "N°3 – Semaine du 23 au 30 décembre 2026",
+ "date": "2026-12-30",
+ "description": "Génomes émiriens et dépistage rénal génétique, contact réticulum-mitochondrie dans la polykystose, CAKUT prénatal, lectures longues et génome après exome négatif, ARN urinaire pour COL4A1, gentamicine et variants non-sens, éthique des biobanques, FBN2 et bicuspidie aortique, prime editing de TAFAZZIN, avis 153 du CCNE.",
+ "lines": [
+  {
+   "speaker": "A",
+   "text": "Bonjour et bienvenue dans la veille de néphrogénétique, numéro trois, semaine du vingt-trois au trente décembre deux mille vingt-six."
+  },
+  {
+   "speaker": "B",
+   "text": "Cette semaine, Abou Dabi lance un dépistage rénal fondé sur près de deux cent mille génomes. Les variants retenus sont-ils assez solides ?"
+  },
+  {
+   "rubrique": "L'article de la semaine"
+  },
+  {
+   "speaker": "A",
+   "text": "C'est une prépublication, mise en ligne le vingt-trois décembre sur medRxiv. Les auteurs ont relié le génome complet de cent quatre-vingt-dix-huit mille huit cent soixante-deux Émiriens à leur dossier médical électronique."
+  },
+  {
+   "speaker": "B",
+   "text": "Deux précautions tout de suite. Ce n'est pas relu par des pairs. Et nous n'avons pu lire que le résumé : les méthodes restent à vérifier."
+  },
+  {
+   "speaker": "A",
+   "text": "La question : quels gènes, et quels variants rares, pèsent sur la maladie rénale chronique dans une population arabe, très peu étudiée ? Ils comparent onze mille six cent quarante-deux malades à cent quatre-vingt-sept mille témoins, sur un panel de six cent vingt-cinq gènes."
+  },
+  {
+   "speaker": "B",
+   "text": "Et combien de gènes ressortent ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Seize, dont dix résistent à la correction statistique la plus sévère. Les auteurs retiennent aussi mille cent quatorze variants, dont deux cent soixante-quatre inconnus de gnomAD et de ClinVar. Et la consanguinité multiplie par dix-sept le nombre d'homozygotes attendu."
+  },
+  {
+   "speaker": "B",
+   "text": "Et côté diagnostic ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Quatre cent trois malades, soit trois virgule cinq pour cent, portent un génotype jugé compatible avec leur maladie rénale. Mais pour le dépistage, c'est un autre chiffre qui compte : mille trente-huit personnes de moins de quarante ans, sans maladie rénale connue, portent elles aussi un tel génotype."
+  },
+  {
+   "speaker": "B",
+   "text": "Attention. Parmi ces mille trente-huit personnes, deux cent cinquante-trois seulement ont un variant pathogène ou une perte de fonction. Un quart."
+  },
+  {
+   "speaker": "A",
+   "text": "Et les trois autres quarts ?"
+  },
+  {
+   "speaker": "B",
+   "text": "Le résumé ne le dit pas. S'ils sont retenus parce que leur variant est plus fréquent chez les malades de la même cohorte, le raisonnement tourne en rond : on définit le risque et on l'applique dans la même population. Il faudrait une réplication ailleurs, et le résumé n'en mentionne pas."
+  },
+  {
+   "speaker": "A",
+   "text": "Autre limite, les témoins. Dans cette cohorte, environ six pour cent des participants sont classés malades, alors que les auteurs parlent d'un adulte sur cinq dans la région."
+  },
+  {
+   "speaker": "B",
+   "text": "Donc soit la cohorte est jeune, soit des malades se cachent parmi les témoins. Et il manque l'essentiel pour un néphrogénéticien. Comment sont traités PKD1 et ses pseudogènes ? Et MUC1, dont le variant classique est presque invisible en lectures courtes ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Contexte : l'auteur correspondant travaille pour M42, un groupe de santé d'Abou Dabi, et le programme est déjà lancé."
+  },
+  {
+   "speaker": "B",
+   "text": "Déjà lancé, avant relecture. Alors, en pratique ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Pour nous, trois choses. Un, chez un patient originaire du Golfe, l'absence d'un variant dans les bases ne prouve pas grand-chose : ce catalogue sera utile s'il est partagé. Deux, dans ces familles, penser d'abord aux formes récessives. Trois, ne pas transposer ce dépistage : on ne connaît pas encore le risque réel d'un porteur sans symptôme."
+  },
+  {
+   "rubrique": "Partie néphrogénétique"
+  },
+  {
+   "speaker": "A",
+   "text": "Dans la polykystose, Kidney International publie un travail chez la souris. La perte de PKD1 ou de PKD2 défait le contact entre le réticulum endoplasmique et les mitochondries, et cela avant même l'apparition des kystes."
+  },
+  {
+   "speaker": "B",
+   "text": "Cause ou conséquence ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Plutôt cause : quand on rétablit ce contact, par la génétique ou par un médicament, la mitochondrie va mieux et les kystes diminuent."
+  },
+  {
+   "speaker": "B",
+   "text": "Chez la souris, et le résumé ne chiffre pas l'effet. Côté prénatal, une série de Shenzhen porte sur deux cent vingt-cinq fœtus avec malformation rénale ou urinaire."
+  },
+  {
+   "speaker": "A",
+   "text": "La puce trouve une anomalie dans près de huit pour cent des cas, avec en tête la microdélétion dix-sept q douze. Ensuite, l'exome est positif chez treize fœtus sur soixante-quatre : onze pour cent si l'atteinte est isolée, mais huit sur dix-huit quand elle ne l'est pas."
+  },
+  {
+   "speaker": "B",
+   "text": "À nuancer, car seuls soixante-quatre fœtus ont eu l'exome, sans doute les plus évocateurs. Et PKD1, PKD2 et PKHD1 figurent parmi les gènes trouvés : une partie de ces fœtus avait donc une maladie kystique."
+  },
+  {
+   "rubrique": "Partie diagnostic et génomique"
+  },
+  {
+   "speaker": "B",
+   "text": "Que reste-t-il à gagner quand l'exome est négatif ? Deux petites séries répondent."
+  },
+  {
+   "speaker": "A",
+   "text": "La première, à Boston, concerne la surdité de l'enfant. Trente enfants négatifs en exome et en génome à lectures courtes passent en lectures longues. Trois diagnostics confirmés, et trois autres suspectés. On y trouve STRC et OTOA, deux gènes à copie presque identique, et une inversion de MITF."
+  },
+  {
+   "speaker": "B",
+   "text": "Mais une partie de ces variants, dont l'inversion, était visible après coup dans les lectures courtes. Relire coûte moins cher que reséquencer."
+  },
+  {
+   "speaker": "A",
+   "text": "La seconde, à Nankin, concerne trente-six encéphalopathies épileptiques. Le génome apporte quatre diagnostics. Dans deux cas seulement, le variant était vraiment absent de l'exome."
+  },
+  {
+   "speaker": "B",
+   "text": "Un gain d'environ dix pour cent dans les deux séries, sur de tout petits effectifs. Donc réanalyser d'abord, puis choisir la technique selon le gène."
+  },
+  {
+   "speaker": "A",
+   "text": "Un outil, enfin. Une équipe australienne propose cdot, une bibliothèque libre qui retrouve les anciennes versions de transcrits, avec plus de quatre-vingt-dix-neuf pour cent de concordance avec ClinVar."
+  },
+  {
+   "speaker": "B",
+   "text": "Une prépublication, évaluée par ses propres auteurs. Mais pour relire de vieux comptes rendus, le besoin est réel."
+  },
+  {
+   "rubrique": "Partie ARN"
+  },
+  {
+   "speaker": "A",
+   "text": "Un cas japonais très parlant. Une fille de onze ans a des hémorragies cérébrales et une cataracte. L'exome trouve un variant de novo de COL4A1, trois bases après l'exon quarante et un. Problème : le gène ne s'exprime pas dans le sang."
+  },
+  {
+   "speaker": "B",
+   "text": "Et la solution ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Les urines. Les cellules épithéliales urinaires expriment COL4A1, et leur ARN montre le saut de l'exon. Le variant devient pathogène, sans aucun geste invasif."
+  },
+  {
+   "speaker": "B",
+   "text": "Un seul cas. Mais pour les gènes rénaux mal exprimés dans le sang, c'est une piste à tester, avec des témoins, car la qualité de l'ARN urinaire varie beaucoup."
+  },
+  {
+   "speaker": "A",
+   "text": "Même logique dans Movement Disorders : une famille avec myoclonies et dystonie, un exome négatif, et un variant intronique de SGCE que l'ARN confirme. Deux apparentés avaient en plus un variant de CLCN4, et un autre un variant de KDM5B."
+  },
+  {
+   "speaker": "B",
+   "text": "Donc un diagnostic familial n'explique pas forcément tout le monde. Et une synthèse parue dans le même journal défend la recherche d'anomalies extrêmes, sur l'ARN et les protéines, dans les fibroblastes."
+  },
+  {
+   "rubrique": "Partie thérapeutique"
+  },
+  {
+   "speaker": "B",
+   "text": "Peut-on faire lire un codon stop prématuré ? Une équipe de Londres a donné de la gentamicine intraveineuse à six adultes atteints d'épidermolyse bulleuse avec variant non-sens."
+  },
+  {
+   "speaker": "A",
+   "text": "Les plaies se réduisent chez tous, de dix à cinquante pour cent selon l'estimation. Mais il n'y a pas de groupe témoin, et la gentamicine est aussi un antibiotique, sur des plaies chroniques."
+  },
+  {
+   "speaker": "B",
+   "text": "Et une insuffisance rénale aiguë transitoire, sur six patients. Difficile à défendre dans une maladie du rein, d'où la recherche de molécules moins toxiques, comme l'exaluren dans l'Alport."
+  },
+  {
+   "rubrique": "Partie éthique"
+  },
+  {
+   "speaker": "A",
+   "text": "Une comparaison de six biobanques nationales : Canada, Estonie, Allemagne, Lettonie, Royaume-Uni et États-Unis. Toutes convergent sur le consentement large et la pseudonymisation."
+  },
+  {
+   "speaker": "B",
+   "text": "Et elles divergent sur le plus délicat : le retour des résultats, l'usage après le décès, l'export des échantillons, et la fermeture de la biobanque."
+  },
+  {
+   "speaker": "A",
+   "text": "L'étude lit des documents publics, pas les pratiques réelles, et la France n'y est pas. Mais ces quatre points font une bonne liste de contrôle pour un protocole."
+  },
+  {
+   "rubrique": "Partie génétique générale"
+  },
+  {
+   "speaker": "B",
+   "text": "Un nouveau gène de cardiopathie congénitale, dans Circulation : FBN2, la fibrilline deux."
+  },
+  {
+   "speaker": "A",
+   "text": "La maladie, c'est la bicuspidie aortique, la plus fréquente des cardiopathies congénitales. Chez mille trente patients européens, deux virgule un pour cent portent un variant rare délétère de FBN2. C'est plus que tous les gènes déjà connus réunis."
+  },
+  {
+   "speaker": "B",
+   "text": "Est-ce répliqué ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Oui, dans la UK Biobank, sur plus de trois cent soixante-dix mille participants. Et la fonction suit : fibroblastes de patients et poisson-zèbre montrent un défaut de matrice et une signalisation TGF bêta déréglée."
+  },
+  {
+   "speaker": "B",
+   "text": "Y a-t-il un signe clinique pour y penser ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Oui, une brachydactylie, des doigts courts, fréquente chez les porteurs. En revanche, ils n'ont pas plus de complications aortiques que les autres patients."
+  },
+  {
+   "speaker": "B",
+   "text": "Restons mesurés. Nous n'avons lu que le résumé, qui ne donne ni la pénétrance, ni les critères des variants délétères. Et FBN2 est déjà le gène de l'arachnodactylie contracturale : un faux-sens isolé y sera difficile à classer."
+  },
+  {
+   "speaker": "A",
+   "text": "En pratique : devant une bicuspidie avec doigts courts, on regarde FBN2. Sinon, pas de dépistage systématique."
+  },
+  {
+   "speaker": "B",
+   "text": "Trois sujets plus courts. D'abord TAFAZZIN, le gène du syndrome de Barth. Une prépublication mesure l'effet de plus de quatre mille variants, introduits en masse par prime editing, et traduit les scores en critères de classification."
+  },
+  {
+   "speaker": "A",
+   "text": "Ensuite, quatre grands modèles de langage, interrogés sur les liens entre gènes et phénotypes. Environ deux tiers des associations proposées sont documentées. C'est moins bon pour les maladies rares, là où on en aurait besoin."
+  },
+  {
+   "speaker": "B",
+   "text": "Enfin, les pangénomes. Ils montrent que certains haplotypes prédisposent aux réarrangements récurrents, par exemple en vingt-deux q onze."
+  },
+  {
+   "rubrique": "Le point technique"
+  },
+  {
+   "speaker": "B",
+   "text": "Une prépublication annonce un prédicteur d'épissage parfait : une aire sous la courbe de un, contre zéro virgule soixante-deux pour SpliceAI. Faut-il changer d'outil ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Non. Le test porte sur trente et un variants, tous dans des gènes d'infertilité masculine. Avec si peu de cas, un score parfait est fragile."
+  },
+  {
+   "speaker": "B",
+   "text": "Et la comparaison est inégale. Le nouvel outil a été ajusté à ce domaine, alors que SpliceAI est utilisé tel quel."
+  },
+  {
+   "speaker": "A",
+   "text": "D'ailleurs, sur un autre gène, BRCA1, il tombe à zéro virgule quatre-vingt-quatre, et encore, après un nouvel ajustement. Trois questions à poser, donc : combien de variants, vus ou non à l'entraînement, et testés sur quels gènes ?"
+  },
+  {
+   "rubrique": "En bref"
+  },
+  {
+   "speaker": "A",
+   "text": "Un rattrapage d'abord, paru le vingt-deux décembre. Dans le registre britannique, mille trente-deux patients avec un variant du collagène de type quatre : plus la protéinurie est élevée, plus l'insuffisance rénale est proche, et l'effet du génotype s'efface aux stades tardifs."
+  },
+  {
+   "speaker": "B",
+   "text": "Deuxième rattrapage : après un variant apparemment de novo, une mosaïque parentale est trouvée dans quatre pour cent des familles, parfois seulement dans le sperme."
+  },
+  {
+   "speaker": "A",
+   "text": "Un greffon rénal perdu par récidive de hyalinose segmentaire et focale a repris sa fonction chez un second receveur."
+  },
+  {
+   "speaker": "B",
+   "text": "Dans la cystinose, une revue propose de classer les variants de CTNS selon leur mécanisme, en vue des thérapies géniques."
+  },
+  {
+   "rubrique": "Partie actualités"
+  },
+  {
+   "speaker": "A",
+   "text": "Peu de nouvelles pendant les fêtes. Science consacre un article à une société américaine qui veut corriger le gène de la drépanocytose directement chez le patient. Nous n'avons pas pu le lire."
+  },
+  {
+   "speaker": "B",
+   "text": "En France, un retard à combler : le Comité consultatif national d'éthique a publié le sept décembre son avis cent cinquante-trois. Il soutient un dépistage préconceptionnel volontaire, après une phase pilote, et un dépistage néonatal génomique progressif, sans rendre ni variants incertains ni données incidentes."
+  },
+  {
+   "speaker": "A",
+   "text": "Et depuis un arrêté du vingt-six octobre, le consentement écrit aux examens génétiques passe par des modèles nationaux. Vérifiez vos formulaires."
+  },
+  {
+   "rubrique": "À retenir"
+  },
+  {
+   "speaker": "B",
+   "text": "Un : un catalogue de variants, même tiré de deux cent mille génomes, ne suffit pas à fonder un dépistage. Il faut une réplication et une pénétrance."
+  },
+  {
+   "speaker": "A",
+   "text": "Deux : après un exome négatif, le gain est d'environ dix pour cent. On réanalyse d'abord, et on pense à l'ARN, y compris dans les urines."
+  },
+  {
+   "speaker": "B",
+   "text": "Trois : une bicuspidie aortique avec des doigts courts doit faire regarder FBN2."
+  },
+  {
+   "speaker": "A",
+   "text": "Les références et les liens sont dans l'e-mail de la semaine. Merci de votre écoute, et à mercredi prochain."
+  }
+ ]
+}
