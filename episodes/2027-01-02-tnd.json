@@ -1,0 +1,1294 @@
+{
+ "title": "Numéro spécial – Troubles du neurodéveloppement et génétique : ce qui arrive",
+ "date": "2027-01-02",
+ "description": "Numéro spécial d'environ une heure dix, tourné vers l'avenir : variants rares et fréquents, sous-groupes de l'autisme, tests neuropsychologiques (Wechsler, Vineland, ADOS), gènes des petits ARN nucléaires (RNU4-2, RNU2-2), génome en première ligne (DEFIDIAG), lectures longues, épisignatures et IA, liens entre rein et cerveau (CAKUT, HNF1B), dépistage génomique néonatal (PERIGENOMED 2), traitements de la cause dans les syndromes de Rett, d'Angelman, de l'X fragile et de Dravet, leçons des essais négatifs de 2026, édition du génome, éthique et calendrier 2027.",
+ "lines": [
+  {
+   "speaker": "A",
+   "text": "Bonjour et bienvenue dans ce troisième numéro spécial de la veille de néphrogénétique. Après Alport et Bardet-Biedl, on s'éloigne un peu du rein, sans l'oublier, pour consacrer un peu plus d'une heure aux troubles du neurodéveloppement et à leur génétique."
+  },
+  {
+   "speaker": "B",
+   "text": "Avec une consigne un peu particulière : regarder devant. Pas seulement ce que l'on sait, mais ce qui arrive. Ce qui va changer dans le diagnostic, dans le dépistage, dans les traitements, et ce que l'on peut préparer dès maintenant dans un service de génétique."
+  },
+  {
+   "speaker": "A",
+   "text": "Le moment s'y prête. En trois ans, des gènes minuscules, qui ne codent aucune protéine, sont entrés parmi les causes les plus fréquentes de trouble du neurodéveloppement. Le génome a été comparé à la stratégie classique dans une grande étude française. Et les premiers traitements visant la cause génétique sont arrivés en essai de phase trois. Certains ont échoué, d'ailleurs, et on en parlera longuement."
+  },
+  {
+   "speaker": "B",
+   "text": "Parce que c'est peut-être la leçon principale de l'année deux mille vingt-six."
+  },
+  {
+   "speaker": "A",
+   "text": "Je le crois. Le plan. D'abord, de quoi on parle, et ce que l'on sait de l'architecture génétique : variants rares, variants fréquents, et les sous-groupes de l'autisme. Ensuite, les tests neuropsychologiques : ce qu'ils mesurent, et ce qu'ils ne disent pas. Puis la révolution des petits ARN nucléaires. Le diagnostic génétique : aujourd'hui avec le génome, demain avec les lectures longues, la méthylation, l'ARN et l'intelligence artificielle. Un détour par le rein, qui a beaucoup plus à voir avec le cerveau qu'on ne le pense."
+  },
+  {
+   "speaker": "B",
+   "text": "Puis le dépistage néonatal. Puis les traitements, maladie par maladie : Rett, Angelman, X fragile, Dravet, les canaux sodiques. Les leçons des essais négatifs. L'édition du génome et les traitements individualisés. L'éthique, avec la neurodiversité et les scores polygéniques chez l'embryon. Et pour finir, le calendrier de deux mille vingt-sept et dix messages pour le staff."
+  },
+  {
+   "speaker": "A",
+   "text": "Comme d'habitude, on signalera les articles dont je n'ai lu que le résumé, et les données qui viennent de communiqués d'entreprise ou de la presse. Et il y en aura, parce que parler de l'avenir, c'est parler de résultats qui ne sont pas encore publiés."
+  },
+  {
+   "rubrique": "De quoi parle-t-on ?"
+  },
+  {
+   "speaker": "B",
+   "text": "Commençons par les mots. Trouble du neurodéveloppement, c'est une catégorie large."
+  },
+  {
+   "speaker": "A",
+   "text": "Très large. Elle regroupe le trouble du développement intellectuel, les troubles de la communication, le trouble du spectre de l'autisme, le trouble déficit de l'attention avec ou sans hyperactivité, les troubles spécifiques des apprentissages et les troubles moteurs. Ce sont des définitions cliniques, fondées sur le comportement et les compétences. Aucune n'est une définition génétique."
+  },
+  {
+   "speaker": "B",
+   "text": "Et un même enfant en cumule souvent plusieurs."
+  },
+  {
+   "speaker": "A",
+   "text": "Très souvent. Et c'est là le premier malentendu à lever avec les familles. L'autisme n'est pas une maladie dont on chercherait le gène. C'est une description. Derrière cette description, il y a parfois une maladie monogénique, que l'on peut nommer. Il y a souvent une contribution de milliers de variants fréquents. Et il y a des situations où l'on ne sait pas."
+  },
+  {
+   "speaker": "B",
+   "text": "Donc la question que pose le généticien n'est pas « pourquoi cet enfant est-il autiste ? »."
+  },
+  {
+   "speaker": "A",
+   "text": "C'est plutôt : « y a-t-il, chez cet enfant, une cause génétique identifiable qui change quelque chose ? ». Qui change le suivi, le conseil génétique, l'accès à une association, à un essai, et parfois, rarement encore, à un traitement."
+  },
+  {
+   "speaker": "B",
+   "text": "Et qui faut-il adresser ? Il y a du nouveau côté français."
+  },
+  {
+   "speaker": "A",
+   "text": "La Haute Autorité de santé a publié en février deux mille vingt-six sa nouvelle recommandation sur l'autisme de l'enfant et de l'adolescent. Elle porte surtout sur les interventions et le parcours, mais elle rappelle qu'il faut proposer systématiquement une consultation de génétique dans le cadre du bilan étiologique. Systématiquement."
+  },
+  {
+   "speaker": "B",
+   "text": "Combien de gènes sont en cause ?"
+  },
+  {
+   "speaker": "A",
+   "text": "La base sysse N D D, qui fait référence, recense environ mille sept cents gènes pour mille huit cents maladies. C'est le chiffre cité dans l'étude française défidiague, dont on va parler. Aucun de ces gènes n'explique à lui seul plus d'un pour cent environ des cas, le syndrome de l'X fragile mis à part. C'est une longue traîne de maladies ultra-rares, dont la somme est fréquente."
+  },
+  {
+   "rubrique": "Variants rares, variants fréquents"
+  },
+  {
+   "speaker": "B",
+   "text": "Cette longue traîne de gènes, ce sont surtout des variants de novo."
+  },
+  {
+   "speaker": "A",
+   "text": "Dans nos populations, oui, principalement des variants dominants, apparus de novo, à fort effet. Mais ce n'est qu'une partie de l'histoire. Un article de Nature, fin deux mille vingt-quatre, signé par Huang et ses collègues, a regardé l'autre partie : les variants fréquents."
+  },
+  {
+   "speaker": "B",
+   "text": "Chez quels patients ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Un peu plus de onze mille cinq cents patients avec un trouble du neurodéveloppement rare et sévère, surtout les cohortes britanniques Deciphering Developmental Disorders et Cent mille génomes, avec leurs parents et près de vingt-sept mille témoins. Premier résultat : les variants fréquents expliquent environ dix à onze pour cent de la variance du risque. Même dans ces formes sévères, que l'on croyait purement monogéniques."
+  },
+  {
+   "speaker": "B",
+   "text": "Et chez ceux qui ont un diagnostic monogénique ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Ils portent, en moyenne, moins de charge polygénique que ceux qui n'en ont pas. C'est cohérent avec un modèle de seuil. Si un variant rare à fort effet suffit, pas besoin d'un fond défavorable. Si l'on ne trouve rien, le fond polygénique pèse davantage."
+  },
+  {
+   "speaker": "B",
+   "text": "Il y a un point plus subtil dans cet article, sur les scores polygéniques des parents."
+  },
+  {
+   "speaker": "A",
+   "text": "Oui, et il est important. Les auteurs ont regardé si les allèles étaient réellement transmis à l'enfant. Pour le score lié au niveau d'études, ils ne trouvent pas d'effet génétique direct : les enfants atteints n'héritent pas de plus d'allèles défavorables que ce qu'on attend du hasard. L'association passe donc par les allèles non transmis. C'est-à-dire par l'environnement familial, par l'histoire sociale, par les unions non aléatoires, ou par la prématurité, qu'ils discutent."
+  },
+  {
+   "speaker": "B",
+   "text": "Autrement dit, un score polygénique corrélé à un trouble n'est pas forcément une cause biologique chez l'enfant."
+  },
+  {
+   "speaker": "A",
+   "text": "Exactement. Et il faut garder cela en tête quand quelqu'un propose un score polygénique pour prédire, ou pour choisir un embryon. On en reparlera dans la partie éthique."
+  },
+  {
+   "speaker": "B",
+   "text": "Une conséquence pratique pour la consultation ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Une. Plusieurs apparentés atteints dans une fratrie, cela n'oriente pas forcément vers une forme monogénique récessive ou liée à l'X. Le fond polygénique partagé peut suffire. On cherche, bien sûr, mais un génome négatif dans une famille avec deux enfants atteints n'est pas une anomalie. Et rappelons la limite de tout ce travail : les analyses polygéniques portent sur des personnes d'ascendance européenne."
+  },
+  {
+   "rubrique": "L'autisme en quatre classes ?"
+  },
+  {
+   "speaker": "B",
+   "text": "Parlons de l'autisme, avec un article qui a fait beaucoup de bruit à l'été deux mille vingt-cinq."
+  },
+  {
+   "speaker": "A",
+   "text": "Litman et ses collègues, dans Nature Genetics. Ils partent d'un constat que tous les cliniciens font : l'hétérogénéité de l'autisme est telle que chercher « la génétique de l'autisme » en bloc n'a pas beaucoup de sens. D'habitude, on étudie un trait à la fois. Eux prennent la personne entière : deux cent trente-neuf caractéristiques, chez cinq mille trois cent quatre-vingt-douze enfants de la cohorte américaine Spark. Et ils laissent un modèle statistique former des groupes."
+  },
+  {
+   "speaker": "B",
+   "text": "Il en ressort quatre."
+  },
+  {
+   "speaker": "A",
+   "text": "Un groupe avec surtout des difficultés sociales et comportementales, sans retard de développement, mais avec souvent un trouble de l'attention, une anxiété. C'est le plus nombreux, près de deux mille enfants. Un groupe dit modéré, avec des difficultés moindres sur tous les axes, un peu plus de mille huit cents. Un groupe mixte avec retard de développement, environ mille. Et un groupe largement atteint, sur tous les axes, environ cinq cent cinquante enfants."
+  },
+  {
+   "speaker": "B",
+   "text": "Et la génétique diffère entre ces groupes ?"
+  },
+  {
+   "speaker": "A",
+   "text": "C'est tout l'intérêt. Le groupe largement atteint porte le plus de variants de novo délétères. Le groupe mixte avec retard porte à la fois des variants de novo et des variants rares hérités. Et le groupe social et comportemental a un signal polygénique de trouble de l'attention et de dépression plus marqué. Plus fin encore : le moment où les gènes touchés s'expriment dans le cerveau diffère. Plutôt prénatal dans le groupe mixte avec retard, plutôt postnatal dans le groupe social et comportemental, qui est aussi celui où le diagnostic est posé plus tard."
+  },
+  {
+   "speaker": "B",
+   "text": "Les groupes ont été retrouvés ailleurs ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Oui, dans une seconde cohorte, la Simons Simplex Collection, avec des profils très proches. Mais il faut dire ce que ce n'est pas. Ce n'est pas un outil clinique. Ce sont des questionnaires remplis par les parents, le nombre de classes est un choix de modélisation, et personne ne propose aujourd'hui de ranger un enfant dans une case en consultation."
+  },
+  {
+   "speaker": "B",
+   "text": "Il y a eu un deuxième travail, la même année, sur l'âge au diagnostic."
+  },
+  {
+   "speaker": "A",
+   "text": "Zhang et ses collègues, dans Nature. Leur idée : l'âge au diagnostic n'est pas seulement une affaire d'accès aux soins. Il a lui-même une composante génétique. Les variants fréquents expliquent environ onze pour cent de sa variance. Et l'architecture polygénique de l'autisme se décompose en deux facteurs, qui ne sont que modérément corrélés entre eux, autour de zéro virgule trente-huit. L'un est lié à un diagnostic précoce. L'autre à un diagnostic plus tardif, et il est davantage corrélé au trouble de l'attention et aux troubles psychiatriques."
+  },
+  {
+   "speaker": "B",
+   "text": "Ce serait donc deux autismes ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Non, et les auteurs insistent. C'est un gradient, pas deux boîtes. Mais pris ensemble, ces deux articles disent la même chose pour l'avenir : les futures études génétiques, et sans doute les futurs essais, ne recruteront plus sur le seul mot « autisme »."
+  },
+  {
+   "speaker": "B",
+   "text": "Et pour le généticien, aujourd'hui ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Cela conforte une intuition. La probabilité de trouver une cause monogénique n'est pas la même chez un enfant autiste avec retard de développement, épilepsie ou malformation, et chez un adolescent sans déficience intellectuelle diagnostiqué au collège. La consultation se propose aux deux. L'examen que l'on prescrit ensuite, et surtout ce que l'on annonce de son rendement, n'est pas le même."
+  },
+  {
+   "rubrique": "Mesurer : les tests neuropsychologiques"
+  },
+  {
+   "speaker": "B",
+   "text": "Avant de parler de séquençage, il faut parler de l'autre bilan, celui que les familles connaissent souvent mieux que nous. Les tests neuropsychologiques."
+  },
+  {
+   "speaker": "A",
+   "text": "Et c'est juste de les mettre avant. Le génome cherche une cause. Mais le diagnostic de trouble du neurodéveloppement, lui, se pose avec l'examen clinique et avec ces tests. Je propose de les ranger par question posée. Un : quel est le niveau cognitif ? Deux : que fait l'enfant dans sa vie quotidienne ? Trois : y a-t-il un autisme ? Quatre : y a-t-il un trouble de l'attention ?"
+  },
+  {
+   "speaker": "B",
+   "text": "Le niveau cognitif, d'abord."
+  },
+  {
+   "speaker": "A",
+   "text": "Chez le tout-petit, jusqu'à trois ans et demi, on parle d'échelles de développement, comme la Bayley. Ensuite viennent les échelles de Wechsler : la wippsi à l'âge préscolaire, puis le wisk de six à seize ans. Et quand l'enfant ne parle pas, des épreuves non verbales, comme la Leiter. Le choix compte : un test très verbal, chez un enfant sans langage, mesure surtout l'absence de langage."
+  },
+  {
+   "speaker": "B",
+   "text": "Et le fameux chiffre de quotient intellectuel ?"
+  },
+  {
+   "speaker": "A",
+   "text": "L'expertise collective de l'Inserm sur la déficience intellectuelle le dit clairement. Le chiffre ne se donne jamais seul. Il s'accompagne d'un intervalle de confiance, des conditions de passation, et d'une interprétation clinique. Un enfant fatigué, mal appareillé, ou qui fait des absences pendant l'épreuve, n'a pas montré ce qu'il sait faire."
+  },
+  {
+   "speaker": "B",
+   "text": "Et il ne suffit pas pour parler de trouble du développement intellectuel."
+  },
+  {
+   "speaker": "A",
+   "text": "Non, et c'est la deuxième question. Il faut aussi une atteinte du fonctionnement adaptatif : communiquer, s'habiller, se déplacer, vivre avec les autres. L'outil de référence est la Vineland, un entretien avec les parents. Dans la classification actuelle, c'est d'ailleurs l'adaptation, et non le quotient intellectuel, qui définit la sévérité. Le guide de la Haute Autorité de santé de deux mille vingt-deux rappelle aussi le calendrier. Avant cinq ans, on parle de retard global du développement. Une forme moyenne se confirme vers cinq ans. Une forme légère, souvent à l'école primaire ou au collège."
+  },
+  {
+   "speaker": "B",
+   "text": "Troisième question, l'autisme. Tout le monde a entendu parler de l'adosse."
+  },
+  {
+   "speaker": "A",
+   "text": "L'adosse est une observation semi-structurée : on crée des situations de jeu et d'échange, et l'on cote. L'A D I est un entretien avec les parents. La carse est une échelle plus courte. Une revue Cochrane, en deux mille dix-huit, a mesuré leur fiabilité chez l'enfant d'âge préscolaire. Je n'ai lu que le résumé. L'adosse a une sensibilité de quatre-vingt-quatorze pour cent et une spécificité de quatre-vingts. La carse, quatre-vingts et quatre-vingt-huit. L'A D I, cinquante-deux et quatre-vingt-quatre."
+  },
+  {
+   "speaker": "B",
+   "text": "Quatre-vingts pour cent de spécificité, c'est moins qu'on ne l'imagine."
+  },
+  {
+   "speaker": "A",
+   "text": "Et il y a pire : dans ces études, les trois quarts des enfants étaient autistes. Prenons une consultation où ils seraient un sur cinq. C'est mon calcul, avec les mêmes chiffres : un adosse positif ne serait confirmé qu'une fois sur deux, à peu près. La Haute Autorité de santé le disait dès deux mille dix-huit : le diagnostic est clinique, et il ne se résume pas à ces outils."
+  },
+  {
+   "speaker": "B",
+   "text": "Et chez un enfant qui a déjà un diagnostic génétique ?"
+  },
+  {
+   "speaker": "A",
+   "text": "C'est là que le généticien doit être prudent. Ces outils n'ont pas été conçus pour un enfant avec une déficience intellectuelle profonde, une cécité ou un handicap moteur. Dans l'X fragile, une petite étude de quarante-trois personnes, lue en résumé, montre que les classifications de l'adosse et de la carse ne s'accordent que moyennement, et propose un seuil différent. Un score au-dessus du seuil, dans un syndrome rare, c'est un argument. Ce n'est pas un second diagnostic automatique."
+  },
+  {
+   "speaker": "B",
+   "text": "Quatrième question, l'attention."
+  },
+  {
+   "speaker": "A",
+   "text": "La réponse surprend souvent. Selon la recommandation de deux mille vingt-quatre, le diagnostic de trouble de l'attention chez l'enfant est clinique. Le bilan neuropsychologique n'est pas nécessaire pour le poser, et un bilan normal ne l'exclut pas. Il devient utile quand on suspecte une déficience intellectuelle, quand plusieurs troubles s'associent ou quand la forme est sévère."
+  },
+  {
+   "speaker": "B",
+   "text": "Qu'est-ce que le généticien fait, concrètement, d'un compte rendu de neuropsychologue ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Trois choses. Il précise la demande de génome : « déficience intellectuelle moyenne, langage plus touché que le non-verbal », cela vaut mieux que « retard ». Il suit la trajectoire : une vraie perte de compétences change complètement la liste des diagnostics. Mais attention, un score standard peut baisser alors que l'enfant progresse, simplement parce qu'il progresse moins vite que ceux de son âge. Il faut regarder les scores bruts."
+  },
+  {
+   "speaker": "B",
+   "text": "Et la troisième chose ?"
+  },
+  {
+   "speaker": "A",
+   "text": "La plus intéressante. Comparer l'enfant à sa famille, pas seulement à la moyenne. Une étude américaine, en deux mille quinze, a testé cinquante-six personnes avec une délétion seize p onze deux de novo, ainsi que leurs parents. Je n'ai lu que le résumé. La délétion coûte en moyenne un virgule sept écart-type de quotient intellectuel par rapport aux parents, soit environ vingt-cinq points. Mais le score de l'enfant reste corrélé à celui de ses parents."
+  },
+  {
+   "speaker": "B",
+   "text": "Donc la même délétion peut passer inaperçue dans une famille, et donner une déficience dans une autre."
+  },
+  {
+   "speaker": "A",
+   "text": "Exactement. C'est le fond polygénique et l'environnement dont on parlait. Et c'est une façon honnête d'expliquer une pénétrance variable."
+  },
+  {
+   "speaker": "B",
+   "text": "Et l'avenir de ces tests ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Deux pistes. La première, des mesures plus objectives. Une équipe d'Atlanta suit le regard de l'enfant devant des vidéos de scènes sociales. Dans le jama, en deux mille vingt-trois, chez quatre cent soixante-quinze enfants de seize à trente mois, la sensibilité est de soixante et onze pour cent et la spécificité de quatre-vingt-un. Je n'ai lu que le résumé. C'est une aide possible. Cela ne remplace pas un clinicien."
+  },
+  {
+   "speaker": "B",
+   "text": "Et la seconde ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Changer de score. Les scores standard comparent l'enfant à ceux de son âge, et ils ont un plancher : chez un enfant très atteint, tout vaut un, et plus rien ne bouge. D'autres scores, dits de capacité, mesurent ses progrès par rapport à lui-même. Farmer et ses collègues ont simulé des essais cliniques avec la Vineland. Chez de jeunes enfants très sévèrement atteints, un essai qui détecterait un vrai effet quatre-vingt-cinq fois sur cent avec le score de capacité ne le détecterait plus que vingt-quatre fois sur cent avec le score standard."
+  },
+  {
+   "speaker": "B",
+   "text": "Autrement dit, on peut rater un traitement efficace parce qu'on a choisi le mauvais chiffre."
+  },
+  {
+   "speaker": "A",
+   "text": "Gardez cette phrase en tête quand on parlera des essais. Et il y a un dernier point, le plus terre à terre : l'accès. Ces bilans sont longs, les délais aussi. Un génome ne doit pas attendre le bilan neuropsychologique, et le bilan ne doit pas attendre le génome."
+  },
+  {
+   "rubrique": "Les petits ARN nucléaires : des gènes qu'on ne regardait pas"
+  },
+  {
+   "speaker": "B",
+   "text": "Venons-en à ce qui est peut-être la plus belle histoire génétique de ces trois dernières années. Les petits ARN nucléaires."
+  },
+  {
+   "speaker": "A",
+   "text": "Un rappel. Pour épisser un ARN messager, la cellule utilise une énorme machine, le spliceosome. Elle contient des protéines, mais aussi des petits ARN, U un, U deux, U quatre, U cinq et U six, qui reconnaissent les sites d'épissage et qui forment le cœur catalytique. Ces ARN sont codés par de tout petits gènes, d'une centaine à deux cents nucléotides, sans protéine au bout."
+  },
+  {
+   "speaker": "B",
+   "text": "Et ces gènes, on ne les voyait pas."
+  },
+  {
+   "speaker": "A",
+   "text": "Pour une raison très simple : les kits d'exome capturent les exons codants. Ces gènes n'y sont pas. En deux mille vingt-quatre, deux équipes, celle de Nicola Whiffin à Oxford, premier auteur Chen, dans Nature, et celle de Greene et Turro dans Nature Medicine, dont je n'ai lu que le résumé, montrent que des variants de novo de R N U quatre deux, le gène de l'ARN U quatre, sont une cause majeure de trouble du neurodéveloppement. On l'appelle maintenant le syndrome Renou."
+  },
+  {
+   "speaker": "B",
+   "text": "Majeure, c'est-à-dire ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Environ zéro virgule quatre pour cent de tous les troubles du neurodéveloppement dans la cohorte britannique. Cela paraît peu. Mais c'est du même ordre qu'A N K R D onze, le gène du syndrome KBG, qui fait partie des plus fréquents. Un seul gène, de cent quarante-cinq nucléotides."
+  },
+  {
+   "speaker": "B",
+   "text": "Et avec un variant très récurrent."
+  },
+  {
+   "speaker": "A",
+   "text": "Une insertion d'un seul T, notée n point soixante-quatre, soixante-cinq, insertion T. Plus des trois quarts des patients de la série initiale. Les variants se concentrent dans une région de dix-huit nucléotides. Et chaque fois que l'on a pu déterminer l'origine, cinquante-quatre fois sur cinquante-quatre, le variant était sur l'allèle maternel. On ne sait pas encore vraiment pourquoi."
+  },
+  {
+   "speaker": "B",
+   "text": "Cliniquement ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Un retard global important, souvent sans langage ou presque, une hypotonie, une microcéphalie, des difficultés de croissance, une épilepsie fréquente. À l'I R M, de grands ventricules et un corps calleux anormal. Et une précision utile : dans les cohortes d'autisme, c'est beaucoup plus rare, trois cas sur un peu plus de sept mille. C'est un syndrome avec déficience intellectuelle, pas une cause d'autisme isolé."
+  },
+  {
+   "speaker": "B",
+   "text": "Et la France a beaucoup contribué à la suite."
+  },
+  {
+   "speaker": "A",
+   "text": "Beaucoup. L'étude de Nava, Cogné et leurs collègues, dans Nature Genetics en deux mille vingt-cinq, part des données du Plan France Médecine Génomique : plus de vingt-trois mille personnes avec une maladie rare. Ils rassemblent cent quarante-cinq nouveaux cas index avec un variant de R N U quatre deux, et décrivent vingt et un autres patients avec des variants dans des gènes de l'ARN U cinq, surtout R N U cinq B un. Dans la cohorte française, R N U quatre deux représente un demi pour cent des troubles du neurodéveloppement."
+  },
+  {
+   "speaker": "B",
+   "text": "Il y a une corrélation entre le variant et la sévérité ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Oui, et elle est nette. Les variants de la boucle dite T, dont la fameuse insertion, donnent les formes sévères. Ceux de la tige trois donnent des formes plus modérées. Autre résultat très utile : on peut voir une signature dans le sang. Une signature d'épissage, avec un mauvais choix des sites donneurs, et une signature de méthylation. Et aux formes les plus sévères correspondent des signes prénatals dans environ soixante pour cent des cas."
+  },
+  {
+   "rubrique": "Un deuxième gène, et cette fois récessif"
+  },
+  {
+   "speaker": "B",
+   "text": "Et l'histoire ne s'arrête pas à U quatre."
+  },
+  {
+   "speaker": "A",
+   "text": "Non, et la suite est plus surprenante encore. En deux mille vingt-cinq, on découvre que des variants de novo de R N U deux deux, un gène de l'ARN U deux, donnent un trouble sévère avec une épilepsie marquée. Ce gène était annoté comme un pseudogène. Il n'était pas censé fonctionner."
+  },
+  {
+   "speaker": "B",
+   "text": "Et puis, en deux mille vingt-six, trois articles dans la même revue."
+  },
+  {
+   "speaker": "A",
+   "text": "Trois articles dans Nature Genetics. L'équipe de Greene, celle de Jackson et ses collègues, et une équipe française, avec Leitão et Cogné parmi les auteurs, toujours sur les données du Plan France Médecine Génomique. Ils montrent tous que des variants bialléliques du même gène, R N U deux deux, donnent une forme récessive. Et cette forme récessive paraît plus fréquente que la dominante : au moins deux fois plus, d'après l'étude française."
+  },
+  {
+   "speaker": "B",
+   "text": "Fréquente à quel point ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Dans la cohorte des Cent mille génomes, c'est, de loin, la maladie récessive la plus fréquente parmi les troubles du neurodéveloppement. Trente et un cas, contre neuf pour la deuxième, le syndrome de Cohen. Dans l'étude de Greene, elle expliquerait à elle seule de l'ordre de dix pour cent des familles où un diagnostic récessif est possible par séquençage."
+  },
+  {
+   "speaker": "B",
+   "text": "Et dans les données françaises ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Sur un peu plus de trente-quatre mille personnes analysées, puis avec des collaborations, ils rassemblent cent quarante et une personnes avec un variant de R N U deux deux. Trente-cinq avec la forme dominante, et quatre-vingt-onze, de soixante-treize familles, avec la forme récessive. L'épilepsie est au premier plan : quatre-vingt-cinq pour cent. Si l'on additionne les deux formes, on dépasse zéro virgule trois pour cent des troubles du neurodéveloppement."
+  },
+  {
+   "speaker": "B",
+   "text": "Comment distingue-t-on un vrai variant récessif d'un polymorphisme, dans un gène aussi variable ?"
+  },
+  {
+   "speaker": "A",
+   "text": "C'est le vrai problème pour le laboratoire. Ces gènes sont très polymorphes, et chacun de nous porte des variants rares. Il faut donc un test fonctionnel. Et il y en a un, élégant : dans le sang, les allèles pathogènes récessifs sont très peu exprimés. Chez Greene, la baisse dépasse quatre-vingt-dix pour cent. Jackson propose de mesurer le rapport entre les ARN U deux deux et U deux un. C'est un biomarqueur qui pourrait arriver vite en routine."
+  },
+  {
+   "speaker": "B",
+   "text": "Il y a un piège que je trouve instructif. Le variant de novo qui en cache un autre."
+  },
+  {
+   "speaker": "A",
+   "text": "Oui. Dans la forme récessive, l'un des deux variants peut être de novo, et l'autre hérité. Si l'on s'arrête au variant de novo, on conclut à une forme dominante, avec un risque de récurrence faible, et l'on se trompe. Les auteurs français le disent clairement : devant un variant de novo dans un de ces gènes, il faut toujours chercher un second variant sur l'autre allèle. Et les deux mécanismes ne s'opposent pas complètement : ils proposent un gradient d'impact."
+  },
+  {
+   "speaker": "B",
+   "text": "Et R N U quatre deux a maintenant, lui aussi, une forme récessive."
+  },
+  {
+   "speaker": "A",
+   "text": "C'est l'article de Nature, signé De Jonghe et ses collègues, en deux mille vingt-six. Et la méthode mérite qu'on s'y arrête, parce que c'est l'avenir de l'interprétation. L'édition du génome à saturation. Ils ont introduit toutes les substitutions possibles, une par une, dans le gène, dans des cellules en culture, et mesuré l'effet de chacune sur la survie de la cellule."
+  },
+  {
+   "speaker": "B",
+   "text": "On obtient donc une carte complète, avant même de voir les patients."
+  },
+  {
+   "speaker": "A",
+   "text": "Exactement. Trois résultats. Un, le score sépare les variants du syndrome Renou des variants de la population, bien mieux que les prédicteurs informatiques. Deux, il prédit la sévérité. Dans le groupe au score le plus bas, trois quarts des patients ont une déficience intellectuelle sévère ; dans le groupe intermédiaire, moins d'un sur dix. Trois, il révèle des régions sensibles en dehors de la zone connue, et c'est là que se trouvent les patients récessifs. Leur maladie est différente, avec une atteinte de la substance blanche et une atrophie du cervelet."
+  },
+  {
+   "speaker": "B",
+   "text": "Et un même gène de cent quarante-cinq nucléotides donne aussi une rétinite pigmentaire."
+  },
+  {
+   "speaker": "A",
+   "text": "Oui. Trois maladies pour un gène minuscule. Les auteurs sont prudents : le score peut servir d'argument fort dans la région critique, mais seulement d'argument d'appoint en dehors, parce que l'étalonnage n'est pas encore possible."
+  },
+  {
+   "speaker": "B",
+   "text": "Alors, concrètement, pour un laboratoire, lundi matin ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Quatre questions. Un : est-ce que R N U quatre deux, R N U deux deux et R N U cinq B un sont dans la liste de gènes interprétés du pipeline, et pas seulement séquencés ? Deux : qu'est-ce qu'on fait des anciens exomes négatifs ? Ils ne contiennent pas ces gènes, donc les relire ne servira à rien ; il faut un test ciblé, ou un génome. Trois : quel génome de référence ? Dans l'ancienne version, la trente-sept, le locus de U deux un est absent, et les lectures peuvent se placer au mauvais endroit, sur U deux deux. Il faut réaligner. Quatre : est-ce qu'on regarde les deux allèles ?"
+  },
+  {
+   "speaker": "B",
+   "text": "Et pour les familles qui ont eu un exome négatif avant deux mille vingt-quatre ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Elles ont une raison simple et concrète d'être recontactées. Surtout si l'enfant a une déficience intellectuelle sévère, une épilepsie, peu ou pas de langage. C'est sans doute, de tout cet épisode, l'action la plus rentable."
+  },
+  {
+   "rubrique": "Le diagnostic aujourd'hui : le génome en première ligne"
+  },
+  {
+   "speaker": "B",
+   "text": "Passons au diagnostic. On a dit que le génome avait été comparé à la stratégie classique. Racontez-nous défidiague."
+  },
+  {
+   "speaker": "A",
+   "text": "C'est l'étude pilote du Plan France Médecine Génomique sur la déficience intellectuelle. Publiée en deux mille vingt-cinq dans Genome Medicine, première auteure Salima El Chehadeh. Mille deux cent trente-neuf cas index, avec leurs parents pour la plupart. Et une comparaison dans les conditions de la vraie vie : chez chaque patient, on fait la stratégie de référence, c'est-à-dire la recherche de l'X fragile, l'analyse chromosomique sur puce et un panel de quarante-quatre gènes, et l'on fait aussi le génome."
+  },
+  {
+   "speaker": "B",
+   "text": "Et chez les enfants jamais testés ?"
+  },
+  {
+   "speaker": "A",
+   "text": "La stratégie de référence trouve un diagnostic chez dix-sept pour cent des patients. Le génome en trio, chez quarante-deux pour cent. Plus du double."
+  },
+  {
+   "speaker": "B",
+   "text": "Et chez ceux qui avaient déjà eu des examens ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Six pour cent contre quarante-deux pour cent, encore. Et même après un exome négatif, le génome apporte une réponse dans environ un cas sur cinq."
+  },
+  {
+   "speaker": "B",
+   "text": "Le trio est-il vraiment nécessaire ? C'est une question de coût, et d'organisation quand un parent est absent."
+  },
+  {
+   "speaker": "A",
+   "text": "Une partie de l'étude était randomisée pour y répondre. Génome de l'enfant seul : trente pour cent. Génome en trio : quarante-deux pour cent. L'écart est réel, et il s'explique surtout par l'identification immédiate des variants de novo. Mais sur cette partie-là les effectifs sont petits, moins de deux cents patients. Donc le trio si possible, sans renoncer quand il ne l'est pas."
+  },
+  {
+   "speaker": "B",
+   "text": "Il y a aussi ce que le génome a manqué."
+  },
+  {
+   "speaker": "A",
+   "text": "Oui, et c'est un point à retenir. Trois pour cent des patients n'étaient positifs qu'avec la stratégie de référence. Essentiellement des X fragiles. Le génome en lectures courtes détecte mal les grandes expansions de triplets dans FMR1. Les auteurs recommandent donc de garder le test ciblé de l'X fragile à côté du génome."
+  },
+  {
+   "speaker": "B",
+   "text": "Qu'est-ce qu'on trouve, quand on trouve ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Deux cent trente et un gènes différents, et pour près de deux tiers d'entre eux, un seul patient. C'est la longue traîne dont on parlait. Les plus fréquents : DDX3X, dix patients. mec P deux, neuf. Et R N U quatre deux, sept, alors que ce gène n'était pas connu quand l'étude a commencé."
+  },
+  {
+   "speaker": "B",
+   "text": "Donc un génome négatif n'est jamais définitif."
+  },
+  {
+   "speaker": "A",
+   "text": "Jamais. Il reste environ la moitié des patients sans diagnostic, et les auteurs rappellent que la réanalyse périodique peut ajouter jusqu'à vingt pour cent de diagnostics. C'est un avantage propre au génome sur l'exome : les données sont là, y compris pour des gènes qui n'ont pas encore de nom."
+  },
+  {
+   "speaker": "B",
+   "text": "Un mot des doubles diagnostics ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Près de quatre pour cent des patients diagnostiqués ont au moins deux maladies génétiques. C'est assez pour que, devant un tableau mal expliqué par le premier diagnostic, on continue à chercher. Et douze des gènes trouvés ouvrent sur une prise en charge spécifique. Un déficit du transporteur de la créatine, une galactosémie, une acidurie isovalérique, un déficit en coenzyme Q dix, ou des anomalies des récepteurs du glutamate. La plupart n'ont pas de tableau clinique reconnaissable."
+  },
+  {
+   "speaker": "B",
+   "text": "D'autres équipes confirment-elles ce surcroît du génome sur l'exome ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Oui, avec une nuance. Une équipe française, Bensabath et ses collègues, dans Genetics in Medicine en deux mille vingt-six, a séquencé le génome de trois cent vingt-quatre patients après un exome non concluant. Je n'en ai lu que le résumé. Seize pour cent de diagnostics en plus, dont dix patients porteurs d'un variant dans un gène d'ARN nucléaire. Mais quand on retire ce qu'une relecture de l'exome aurait trouvé, la part vraiment propre au génome tombe autour de six pour cent."
+  },
+  {
+   "speaker": "B",
+   "text": "Ce n'est pas rien, mais c'est une autre histoire que seize."
+  },
+  {
+   "speaker": "A",
+   "text": "C'est toute la différence entre la technique et le temps qui passe. Une partie du bénéfice d'un nouvel examen vient du simple fait qu'on regarde à nouveau, avec des connaissances à jour."
+  },
+  {
+   "speaker": "B",
+   "text": "Et en France, l'accès ?"
+  },
+  {
+   "speaker": "A",
+   "text": "La déficience intellectuelle est une préindication du Plan, comme les troubles du spectre de l'autisme et les troubles du neurodéveloppement précoces et sévères sans déficience intellectuelle quand on suspecte une forme monogénique, les épilepsies précoces résistantes et les malformations cérébrales. Dans la filière déficience intellectuelle, l'article donne un délai médian de cent trente-quatre jours. C'est mieux qu'avant. Cela reste plus de quatre mois pour des parents qui attendent."
+  },
+  {
+   "rubrique": "Ce que le résultat change vraiment"
+  },
+  {
+   "speaker": "B",
+   "text": "Une question que l'on entend souvent, y compris chez des collègues : à quoi bon ? Il n'y a pas de traitement."
+  },
+  {
+   "speaker": "A",
+   "text": "Il y a une petite étude américaine, parue en deux mille vingt-six, dont je n'ai lu que le résumé. Cent deux enfants avec un trouble du neurodéveloppement, un exome. Vingt-trois ont eu un diagnostic. Et chez vingt et un de ces vingt-trois, la prise en charge a changé d'une manière ou d'une autre : une surveillance, une consultation spécialisée, un dépistage familial."
+  },
+  {
+   "speaker": "B",
+   "text": "C'est petit, et « changer la prise en charge », cela peut vouloir dire beaucoup de choses."
+  },
+  {
+   "speaker": "A",
+   "text": "C'est vrai. Je le prends comme un ordre de grandeur. Mais pensez à ce que vous connaissez bien. Une délétion dix-sept q douze chez un enfant autiste : vous allez regarder ses reins, sa glycémie, son magnésium. Un variant de TSC2 : vous allez organiser la surveillance des angiomyolipomes. Le diagnostic ne traite pas le trouble du neurodéveloppement. Il évite de passer à côté du reste."
+  },
+  {
+   "speaker": "B",
+   "text": "Et puis il y a le résultat négatif."
+  },
+  {
+   "speaker": "A",
+   "text": "Une autre étude américaine, qualitative, avec douze aidants seulement, a montré que le résultat négatif est souvent mal compris. Certains parents entendent « il n'y a pas de cause génétique ». Alors qu'il faut entendre « nous n'avons pas trouvé, avec ce que l'on sait aujourd'hui ». La phrase vaut la peine d'être écrite dans le compte rendu, et pas seulement dite. Avec une date de relecture proposée."
+  },
+  {
+   "rubrique": "Le diagnostic demain"
+  },
+  {
+   "speaker": "B",
+   "text": "Qu'est-ce qui vient après le génome en lectures courtes ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Quatre choses. Les lectures longues, la méthylation, l'ARN, et l'aide automatisée à l'interprétation. On a déjà parlé de plusieurs d'entre elles dans les numéros hebdomadaires, alors on ira à ce qui concerne le neurodéveloppement."
+  },
+  {
+   "speaker": "B",
+   "text": "Les lectures longues, d'abord."
+  },
+  {
+   "speaker": "A",
+   "text": "Un résultat de référence vient de l'équipe de Hudson Alpha, en Alabama. Hiatt et ses collègues, dans Genome Research, en deux mille vingt-quatre. Je n'ai lu que le résumé. Quatre-vingt-seize patients, tous négatifs en lectures courtes. Les lectures longues, avec une relecture complète, apportent un résultat pertinent chez près de dix-sept pour cent. Mais seulement sept pour cent environ n'étaient visibles qu'en lectures longues. Le reste, encore une fois, c'est la relecture."
+  },
+  {
+   "speaker": "B",
+   "text": "Ces sept pour cent, c'est quoi ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Des variants de structure complexes, des expansions de répétitions, des variants dans des régions dupliquées, et la mise en phase. Et pour le neurodéveloppement, il y a un avantage très concret : une lecture longue traverse l'expansion de l'X fragile et lit sa méthylation en même temps. On n'y est pas encore, mais cela permet d'imaginer, à terme, un seul examen : variants ponctuels, structure, répétitions, et méthylation. Le test de l'X fragile, la puce, le génome et la recherche d'Angelman dans un même tube."
+  },
+  {
+   "speaker": "B",
+   "text": "La méthylation, justement. Les épisignatures."
+  },
+  {
+   "speaker": "A",
+   "text": "Le principe : beaucoup de gènes du neurodéveloppement codent des régulateurs de la chromatine. Quand ils sont mutés, le profil de méthylation de l'ADN du sang est modifié de façon reconnaissable. Cela sert surtout à trancher un variant de signification incertaine. Mais on peut aussi l'utiliser à l'aveugle. LaFlamme et ses collègues l'ont fait chez cinq cent quatre-vingt-deux patients avec une encéphalopathie épileptique non résolue. Je n'ai lu que le résumé, paru dans Nature Communications. Le rendement est modeste : deux pour cent, douze patients. Mais ce sont des patients chez qui tout le reste avait échoué. Et un profil normal n'exclut pas grand-chose."
+  },
+  {
+   "speaker": "B",
+   "text": "L'ARN ?"
+  },
+  {
+   "speaker": "A",
+   "text": "On a parlé de Solve-RD dans un numéro récent. Ce qui est propre au neurodéveloppement, c'est une difficulté et une bonne surprise. La difficulté : beaucoup de gènes du cerveau ne s'expriment pas dans le sang. La bonne surprise, ce sont justement les ARN nucléaires : comme le spliceosome est partout, le défaut se voit dans le sang. Le tissu accessible devient informatif."
+  },
+  {
+   "speaker": "B",
+   "text": "Et l'intelligence artificielle ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Un article de Nature, en deux mille vingt-six, décrit un système appelé Deep Rare. C'est un agent, c'est-à-dire un modèle de langage qui va consulter des bases, des articles, des outils, et qui propose une liste de diagnostics avec ses sources. Je n'ai lu que le résumé. À partir des seuls signes cliniques, le bon diagnostic arrive en première position dans cinquante-sept pour cent des cas, nettement mieux que les autres méthodes testées."
+  },
+  {
+   "speaker": "B",
+   "text": "Vous y croyez ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Je crois à un usage précis : la relecture automatique des dossiers négatifs. Un laboratoire ne peut pas relire à la main des milliers de génomes chaque année. Un système qui signale « ce gène vient d'être décrit, et trois de vos patients ont un variant », cela, c'est réaliste. Le jugement final, la discussion clinique et biologique, restent humains. Et il faut des évaluations prospectives, dans de vrais laboratoires, avec le compte des fausses alertes. Je n'en ai pas trouvé pour le neurodéveloppement."
+  },
+  {
+   "speaker": "B",
+   "text": "Et il y a la dernière brique, que l'on a vue avec R N U quatre deux : les cartes fonctionnelles."
+  },
+  {
+   "speaker": "A",
+   "text": "C'est pour moi le changement le plus profond. Aujourd'hui, on classe un variant après l'avoir vu. Demain, pour les gènes importants, on aura mesuré à l'avance l'effet de tous les variants possibles. Le variant de signification incertaine ne disparaîtra pas, mais il reculera. À condition de se souvenir qu'un test dans une cellule en culture mesure la survie d'une cellule, pas le développement d'un cerveau."
+  },
+  {
+   "rubrique": "Le rein et le cerveau"
+  },
+  {
+   "speaker": "B",
+   "text": "On arrive à la rubrique que nos auditeurs attendent. Quel rapport entre le rein et le neurodéveloppement ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Un rapport bien plus étroit qu'on ne l'imagine en consultation. Et on a maintenant des chiffres. Milo Rasouly et ses collègues, à Columbia, dans Nature Communications en deux mille vingt-cinq. L'exome de mille neuf cent quatre-vingt-dix patients avec une malformation du rein ou des voies urinaires."
+  },
+  {
+   "speaker": "B",
+   "text": "Quel rendement ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Dix pour cent de diagnostics, et quatorze pour cent si l'on ajoute les variants candidats. Ce qui nous intéresse, c'est la suite. Les patients qui ont aussi un trouble du neurodéveloppement ou une cardiopathie sont plus souvent porteurs d'un syndrome génétique connu. Et surtout, à l'échelle de toute la cohorte, il y a un excès de variants délétères dans les gènes de la déficience intellectuelle et de l'autisme. Même chez des patients suivis pour leurs seuls reins."
+  },
+  {
+   "speaker": "B",
+   "text": "Les mêmes gènes construisent le rein et le cerveau."
+  },
+  {
+   "speaker": "A",
+   "text": "Le rein, le cœur et le cerveau se construisent avec les mêmes régulateurs, à des moments proches. Les auteurs en tirent deux recommandations symétriques. Chez un enfant avec une malformation rénale, chercher activement un trouble du développement, qui peut n'apparaître qu'après quelques années. Et inversement, devant un trouble du développement, penser aux gènes des malformations rénales."
+  },
+  {
+   "speaker": "B",
+   "text": "Précisons qu'une correction de cet article a été publiée, et que nous n'avons pas pu en lire le contenu."
+  },
+  {
+   "speaker": "A",
+   "text": "Oui, c'est à vérifier avant de réutiliser un chiffre précis. Le résultat général rejoint toutefois d'autres travaux. Dès deux mille dix-huit, la même équipe, avec Miguel Verbitsky, avait montré sur plus de deux mille huit cents patients que les malformations rénales étaient enrichies en microdélétions et microduplications connues. Six régions expliquaient les deux tiers de ces cas. Une q vingt et un, quatre p seize, seize p onze deux, seize p treize onze, dix-sept q douze et vingt-deux q onze deux. Je n'ai lu que le résumé."
+  },
+  {
+   "speaker": "B",
+   "text": "Et cette liste, le généticien du neurodéveloppement la connaît par cœur. Ce sont aussi ses régions."
+  },
+  {
+   "speaker": "A",
+   "text": "Ce sont les mêmes. La plus parlante pour nous, c'est la délétion dix-sept q douze, qui emporte HNF1B. Dans la cohorte de Columbia, elle représente à elle seule vingt-neuf des soixante-douze diagnostics de variants de structure."
+  },
+  {
+   "speaker": "B",
+   "text": "Et là, il y a un vrai paradoxe pour le conseil génétique."
+  },
+  {
+   "speaker": "A",
+   "text": "Oui. C'est une étude française, menée par Buffin-Meyer et ses collègues, dans Kidney International Reports en deux mille vingt-quatre. Cinq cent vingt et un patients, certains avec un variant ponctuel de HNF1B, d'autres avec la délétion complète. Pour le rein, la délétion est plutôt favorable. Le risque d'atteindre le stade trois de la maladie rénale chronique est réduit d'environ soixante-dix pour cent par rapport aux variants de HNF1B. En revanche, l'hypomagnésémie est deux fois plus fréquente. Et la délétion, elle, expose aux troubles du neurodéveloppement, ce qui n'est pas le cas, ou bien moins, des variants ponctuels."
+  },
+  {
+   "speaker": "B",
+   "text": "Donc en anténatal, devant de gros reins hyperéchogènes avec une anomalie de HNF1B..."
+  },
+  {
+   "speaker": "A",
+   "text": "Le type d'anomalie change complètement le discours. Un variant ponctuel : on parle surtout du rein et du diabète. Une délétion : le rein a plus de chances d'aller bien, mais il faut aborder le neurodéveloppement, avec toute l'incertitude qui va avec. Parce que beaucoup de porteurs vont bien. Et annoncer un risque d'autisme pendant une grossesse, ce n'est pas annoncer un autisme."
+  },
+  {
+   "speaker": "B",
+   "text": "Quelles sont les autres maladies où les deux mondes se croisent ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Je cite de mémoire les grands classiques, sans étude particulière derrière. La sclérose tubéreuse de Bourneville, avec les angiomyolipomes et les kystes d'un côté, et l'épilepsie et l'autisme de l'autre. Le syndrome de Joubert, avec la néphronophtise et la signature au niveau du tronc cérébral. Bardet-Biedl, auquel on a consacré une heure. Le syndrome de Lowe. Les syndromes Kabuki et Charge. La microdélétion onze p treize, qui associe tumeur de Wilms, aniridie et déficience intellectuelle. Et beaucoup de maladies métaboliques et mitochondriales."
+  },
+  {
+   "speaker": "B",
+   "text": "En pratique, pour une consultation de néphrogénétique ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Trois réflexes. Devant toute malformation rénale ou toute néphropathie de l'enfant, poser quatre questions : la marche, le langage, l'école, les crises. Regarder les variations du nombre de copies, et pas seulement les variants ponctuels du panel rein. Et quand on prescrit un génome pour une néphropathie avec un trouble du développement, l'écrire dans la demande. L'interprétation dépend de ce que le clinicien a écrit."
+  },
+  {
+   "speaker": "B",
+   "text": "Et dans l'autre sens, les troubles du neurodéveloppement dans la maladie rénale chronique elle-même ?"
+  },
+  {
+   "speaker": "A",
+   "text": "C'est le facteur confondant. Une insuffisance rénale précoce, la dialyse chez le nourrisson, la prématurité, les hospitalisations pèsent aussi sur le développement. Il ne faut donc pas attribuer trop vite les difficultés scolaires d'un enfant à l'urée. Ni, à l'inverse, à un variant découvert par hasard."
+  },
+  {
+   "rubrique": "Dépister dès la naissance ?"
+  },
+  {
+   "speaker": "B",
+   "text": "Si l'on regarde vraiment devant, il y a une question que tout le monde se pose. Pourquoi attendre que l'enfant ait des difficultés ? Pourquoi ne pas séquencer à la naissance ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Parce que dépister n'est pas diagnostiquer. On dépiste quand agir tôt change l'histoire. Et pour la grande majorité des troubles du neurodéveloppement, aujourd'hui, ce n'est pas démontré. Mais cela bouge, et la France est dans la course."
+  },
+  {
+   "speaker": "B",
+   "text": "Où en est-on dans le monde ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Deux programmes à connaître. En Australie, Baby Screen Plus, publié dans Nature Medicine. Mille nouveau-nés, six cent cinq gènes, tous choisis parce qu'il existe une action possible. Seize enfants à risque élevé, soit un virgule six pour cent. Un seul de ces seize avait été repéré par le dépistage habituel. Résultat rendu en treize jours en médiane. Et l'analyse automatisée ne suffit pas : plus de la moitié des dossiers ont demandé une relecture humaine."
+  },
+  {
+   "speaker": "B",
+   "text": "Et aux États-Unis ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Guardian, à New York. Il a une particularité qui nous intéresse directement. Les parents reçoivent les résultats d'un premier groupe de gènes, trois cent quatorze, pour des maladies traitables. Et ils peuvent demander, en option, les résultats de cent trente-deux gènes supplémentaires, liés à des épilepsies et à des troubles du neurodéveloppement précoces. Pour lesquels il n'y a pas toujours de traitement."
+  },
+  {
+   "speaker": "B",
+   "text": "Donc le choix est laissé aux parents."
+  },
+  {
+   "speaker": "A",
+   "text": "Oui. Et cela pose bien la question. Que fait-on d'un résultat qui annonce une maladie du développement, chez un bébé de trois semaines qui va bien ? On peut gagner des années d'errance, et donner accès à un essai. On peut aussi changer le regard des parents, pour un variant dont on connaît mal la pénétrance."
+  },
+  {
+   "speaker": "B",
+   "text": "Et la France ?"
+  },
+  {
+   "speaker": "A",
+   "text": "périgénomède, porté par le CHU de Dijon. La première phase a inclus deux mille cinq cents nouveau-nés dans cinq maternités. Près de trois quarts des parents ont accepté, et il y a eu environ deux pour cent de résultats positifs. Ce sont des chiffres de presse, la publication est en cours. La deuxième phase est d'une autre échelle : dix-neuf mille nouveau-nés, dans toute la Bourgogne-Franche-Comté, sur dix-huit mois, avec cinq ans de suivi."
+  },
+  {
+   "speaker": "B",
+   "text": "Elle a commencé ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Le lancement officiel a eu lieu en juillet deux mille vingt-six, et les premiers dépistages étaient annoncés pour la fin septembre. Je n'ai pas trouvé de confirmation publique du début réel des inclusions. C'est, en tout cas, l'étude qui dira si un dépistage génomique tient la route à l'échelle d'une région française, avec nos maternités et nos laboratoires."
+  },
+  {
+   "speaker": "B",
+   "text": "Et quel rapport avec les troubles du neurodéveloppement, si l'on ne dépiste que les maladies traitables ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Un rapport direct. La liste des maladies traitables n'est pas fixe. Le jour où un traitement de la maladie de Dravet ou du syndrome de Rett démontre qu'il faut agir avant les symptômes, ces gènes entrent dans la discussion. Le dépistage et les traitements avancent ensemble. Pas l'un sans l'autre."
+  },
+  {
+   "rubrique": "Traiter la cause : où en est-on ?"
+  },
+  {
+   "speaker": "B",
+   "text": "Passons aux traitements. Commençons par une idée à corriger, celle qui dit que le cerveau est figé une fois construit."
+  },
+  {
+   "speaker": "A",
+   "text": "C'est une idée qui vient du bon sens, et que la souris a ébranlée. Dans un modèle de syndrome de Rett, il y a près de vingt ans, l'équipe d'Adrian Bird a réactivé le gène mec P deux chez l'animal adulte, déjà malade, et une partie des signes a régressé. Depuis, on sait qu'au moins certains troubles du neurodéveloppement sont aussi des troubles du fonctionnement, et pas seulement de la construction."
+  },
+  {
+   "speaker": "B",
+   "text": "Chez la souris."
+  },
+  {
+   "speaker": "A",
+   "text": "Chez la souris. Gardez ce « chez la souris » en mémoire, il va resservir. Quelles sont les stratégies ? Il y en a quatre grandes. Un, apporter une copie du gène, par un virus adéno-associé. Deux, moduler l'ARN avec un oligonucléotide antisens, injecté par ponction lombaire tous les trois ou quatre mois : pour augmenter une protéine, ou pour la diminuer. Trois, stimuler la copie normale qui reste. Quatre, corriger l'ADN."
+  },
+  {
+   "speaker": "B",
+   "text": "Et une difficulté commune à toutes : la dose."
+  },
+  {
+   "speaker": "A",
+   "text": "Oui. Le neurodéveloppement, c'est le royaume du dosage. Trop peu de mec P deux, c'est le syndrome de Rett. Trop, c'est le syndrome de duplication de mec P deux. Un gène apporté sans contrôle peut donc être toxique. C'est tout l'enjeu des constructions actuelles, qui intègrent un système de régulation. Une équipe écossaise, avec Ross comme premier auteur, a publié une version autorégulée, très bien tolérée chez la souris. Je n'ai lu que le résumé."
+  },
+  {
+   "speaker": "B",
+   "text": "Et y a-t-il un précédent, une thérapie génique du cerveau déjà autorisée ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Une, en Europe, depuis juillet deux mille vingt-deux. L'éladocagène exuparvovec, pour le déficit en décarboxylase des acides aminés aromatiques. Une maladie rarissime, avec un retard moteur majeur. Elle est injectée directement dans le cerveau. Selon l'Agence européenne des médicaments, deux ans après le traitement, environ deux tiers des enfants évaluables tenaient assis sans aide, ce que les enfants non traités n'atteignent pas. L'autorisation est sous circonstances exceptionnelles, sur vingt-huit enfants. C'est la preuve de principe."
+  },
+  {
+   "rubrique": "Le syndrome de Rett"
+  },
+  {
+   "speaker": "B",
+   "text": "Justement, Rett. Il y a déjà un médicament ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Le trofinétide. C'est un traitement symptomatique, pas un traitement de la cause. Il est autorisé aux États-Unis depuis deux mille vingt-trois. En Europe, l'histoire a été mouvementée : un avis défavorable d'abord, puis un réexamen, un avis favorable en juin deux mille vingt-six, et l'autorisation de la Commission européenne à la fin du mois d'août, à partir de cinq ans. L'effet moyen est modeste, avec des diarrhées fréquentes. Et l'accès en France dépend encore de l'évaluation et du prix."
+  },
+  {
+   "speaker": "B",
+   "text": "Et les thérapies géniques ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Deux candidates, au coude à coude. La première s'appelle T S H A cent deux, de la société Taysha. Un virus adéno-associé de type neuf, une seule injection par ponction lombaire, avec un système qui règle l'expression de mec P deux. Dans la première partie de l'étude, dix patientes ; toutes ont gagné ou regagné au moins une étape du développement. Or, d'après les données d'histoire naturelle que cite l'entreprise, après six ans, c'est un événement très rare, moins de sept pour cent."
+  },
+  {
+   "speaker": "B",
+   "text": "Ce sont des données d'entreprise."
+  },
+  {
+   "speaker": "A",
+   "text": "Oui, des communiqués, sans groupe contrôle. L'étude pivot est terminée côté traitement, avec dix-sept patientes. Le critère principal, c'est le gain d'une étape, jugé sur vidéo par des évaluateurs indépendants. Première analyse à six mois attendue au premier semestre deux mille vingt-sept."
+  },
+  {
+   "speaker": "B",
+   "text": "Et la seconde ?"
+  },
+  {
+   "speaker": "A",
+   "text": "N G N quatre cent un, de la société Neurogene. Cette fois, l'injection se fait dans les ventricules cérébraux. Vingt-cinq participantes traitées dans l'étude d'enregistrement, et une règle fixée d'avance : il faut au moins neuf répondeuses pour que l'étude soit positive. Résultats attendus au second semestre deux mille vingt-sept. Là aussi, c'est un communiqué. Et il faut rappeler qu'à une dose plus forte, abandonnée depuis, une patiente était décédée en deux mille vingt-quatre, d'une réaction inflammatoire grave au vecteur."
+  },
+  {
+   "speaker": "B",
+   "text": "Ce qui nous ramène au risque des fortes doses de virus."
+  },
+  {
+   "speaker": "A",
+   "text": "Et à une question que l'on posera aux deux entreprises. Un essai sans groupe contrôle peut-il suffire ? Pour Rett, l'argument est défendable : l'histoire naturelle est très bien documentée, et le critère est dur, une étape que l'on voit ou que l'on ne voit pas. Mais retenez bien cet argument, parce qu'on va voir, avec Angelman, à quel point l'absence de contrôle peut tromper."
+  },
+  {
+   "rubrique": "Le syndrome d'Angelman : la grande leçon"
+  },
+  {
+   "speaker": "B",
+   "text": "Angelman, donc. Rappelez-nous la logique."
+  },
+  {
+   "speaker": "A",
+   "text": "Elle est magnifique. Dans les neurones, seule la copie maternelle du gène UBE3A est active. La copie paternelle est intacte, mais elle est réduite au silence par un long ARN antisens. Chez les patients, la copie maternelle manque ou ne marche pas. Donc, si l'on détruit cet ARN antisens avec un oligonucléotide, on réveille la copie paternelle."
+  },
+  {
+   "speaker": "B",
+   "text": "Et trois équipes s'y sont lancées."
+  },
+  {
+   "speaker": "A",
+   "text": "Trois au moins. La première, avec le rugonersen, du laboratoire Roche. La phase un est publiée dans Nature Medicine, par Hipp et ses collègues. Soixante et un enfants, sans groupe contrôle. On voit un effet biologique clair : les ondes delta, excessives à l'électroencéphalogramme, baissent. Et les scores de développement progressent davantage que dans l'histoire naturelle. Pourtant, l'entreprise a arrêté le développement."
+  },
+  {
+   "speaker": "B",
+   "text": "La deuxième équipe est allée jusqu'à la phase trois."
+  },
+  {
+   "speaker": "A",
+   "text": "L'apazunersen, de la société Ultragenyx. L'étude précédente, en ouvert, avec soixante-quatorze patients, était très encourageante. Les progrès dépassaient nettement ceux de l'histoire naturelle. Alors la phase trois, appelée Aspire, a été construite comme il faut : environ cent trente enfants de quatre à dix-sept ans, avec une délétion complète, tirés au sort entre le traitement et une procédure simulée. Quarante-huit semaines."
+  },
+  {
+   "speaker": "B",
+   "text": "Et le résultat est tombé le deux septembre deux mille vingt-six."
+  },
+  {
+   "speaker": "A",
+   "text": "Négatif. Pas de différence sur la cognition, qui était le critère principal. Pas de différence sur l'index global de réponse non plus. C'est un communiqué, pas encore une publication. Mais la formule de l'entreprise est sans appel : aucune différence entre les enfants traités et les enfants témoins qui puisse plaider pour une efficacité."
+  },
+  {
+   "speaker": "B",
+   "text": "Comment l'expliquer ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Ce sont mes hypothèses, et aucune n'est tranchée. Un : les enfants qui entrent dans un essai ne sont pas les enfants des registres. Ils sont mieux suivis, plus stimulés, les parents espèrent, et l'évaluateur aussi. La comparaison à l'histoire naturelle surestime l'effet. Deux : la dose ou la distribution dans le cerveau sont insuffisantes. Trois : l'âge. Peut-être que quatre ans, c'est déjà tard. Quatre : l'échelle de mesure n'est pas assez sensible pour des enfants très atteints."
+  },
+  {
+   "speaker": "B",
+   "text": "Et la troisième équipe ?"
+  },
+  {
+   "speaker": "A",
+   "text": "L'obudanersen, d'Ionis. Sa phase trois, Reveal, est en cours, avec un placebo et environ cent trente-six enfants dans la cohorte principale. Son critère principal est différent : la communication expressive, et non la cognition. Résultats attendus au second semestre deux mille vingt-sept. Après l'échec d'Aspire, c'est l'un des résultats les plus attendus du domaine. S'il est négatif lui aussi, c'est toute la stratégie, chez l'enfant déjà grand, qu'il faudra repenser."
+  },
+  {
+   "rubrique": "L'X fragile, et les leçons d'un critère manqué"
+  },
+  {
+   "speaker": "B",
+   "text": "Et l'X fragile, la plus fréquente des causes héréditaires ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Même année, même type de déception. Le zatolmilast est un inhibiteur de la phosphodiestérase quatre D. Ce n'est pas un traitement du gène, mais d'une voie en aval. Une première petite étude, chez l'adulte, avait montré un gain cognitif. Deux études de phase trois, trois cent trente-quatre participants au total, ont manqué leur critère principal de cognition, en mai deux mille vingt-six. Des signaux sont rapportés par les aidants chez les adultes, mais ils ne sauvent pas l'essai. C'est une information de l'entreprise."
+  },
+  {
+   "speaker": "B",
+   "text": "On a l'impression que la cognition résiste à tout."
+  },
+  {
+   "speaker": "A",
+   "text": "Il y a un précédent que les néphrologues connaissent mal, et qui est pourtant chez eux. L'évérolimus, dans la sclérose tubéreuse de Bourneville. Il agit sur la cause, la voie emme-tor. Il réduit les angiomyolipomes du rein. Il réduit certaines tumeurs cérébrales, et des crises d'épilepsie. Alors on a voulu savoir s'il améliorait l'intelligence et l'autisme. Un essai néerlandais, Overwater, dans Neurology en deux mille dix-neuf, en double aveugle, pendant un an, chez trente-deux enfants de quatre à dix-sept ans. Je n'ai lu que le résumé."
+  },
+  {
+   "speaker": "B",
+   "text": "Et ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Rien. Aucun bénéfice sur le quotient intellectuel, aucun sur l'autisme. Les auteurs concluent qu'il ne faut pas le prescrire dans ce but. Le même médicament, la bonne cible, le bon gène. Le rein répond, la cognition non. Du moins à cet âge, et sur un an. La bonne cible ne suffit pas."
+  },
+  {
+   "rubrique": "Dravet et les canaux sodiques"
+  },
+  {
+   "speaker": "B",
+   "text": "Il y a pourtant des domaines où les résultats sont plus solides. Les épilepsies."
+  },
+  {
+   "speaker": "A",
+   "text": "Oui, et pour une raison simple : une crise, cela se compte. Le syndrome de Dravet est dû, le plus souvent, à la perte d'une copie de SCN1A. Le zorevunersen est un oligonucléotide qui augmente la production de protéine à partir de la copie normale. Il corrige un épissage non productif. L'étude de phase un et deux est publiée dans le New England Journal of Medicine, en deux mille vingt-six, par Laux et ses collègues."
+  },
+  {
+   "speaker": "B",
+   "text": "Avec quels résultats ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Quatre-vingt-un enfants et adolescents traités, en ouvert. Aux doses de soixante-dix milligrammes répétées, les crises convulsives baissent de quatre-vingt-cinq pour cent en médiane à trois mois, et de près de soixante-quatorze pour cent à six mois. Et cela s'ajoute à des traitements déjà lourds. Les échelles de comportement adaptatif progressent, mais c'est exploratoire."
+  },
+  {
+   "speaker": "B",
+   "text": "La tolérance ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Une augmentation des protéines dans le liquide céphalorachidien chez près de la moitié des patients au cours des extensions. Et trois décès dans l'ensemble du programme, dont deux morts subites liées à l'épilepsie, un risque connu de la maladie. Les auteurs écrivent eux-mêmes que l'étude ne permet pas de conclure à l'efficacité. C'est honnête. La réponse viendra de la phase trois, Emperor, cent soixante-deux patients, avec une procédure simulée. Résultat annoncé au troisième trimestre deux mille vingt-sept."
+  },
+  {
+   "speaker": "B",
+   "text": "Et une thérapie génique pour Dravet."
+  },
+  {
+   "speaker": "A",
+   "text": "E T X cent un. Le gène SCN1A est trop long pour entrer dans un virus. Alors on apporte un facteur de transcription qui stimule la copie normale, et seulement dans les neurones inhibiteurs. Résultats à un an présentés en décembre, chez vingt et un enfants de moins de sept ans. À la dose la plus forte, les crises baissent de quatre-vingt-dix pour cent. Pas de groupe contrôle, pas de publication encore. Mais l'ampleur est remarquable."
+  },
+  {
+   "speaker": "B",
+   "text": "Les autres canaux ? SCN2A ?"
+  },
+  {
+   "speaker": "A",
+   "text": "SCN2A est le meilleur exemple de ce que la génétique apporte au traitement. Certains variants augmentent la fonction du canal : ils donnent des épilepsies du tout premier âge. D'autres la diminuent : ils donnent plutôt un autisme et une déficience intellectuelle. Même gène, et traitements opposés. Il faut connaître le sens de l'effet avant de traiter."
+  },
+  {
+   "speaker": "B",
+   "text": "Et dans le gain de fonction ?"
+  },
+  {
+   "speaker": "A",
+   "text": "L'elsunersen, un oligonucléotide qui réduit l'expression. Un premier cas a été publié dans Nature Medicine, chez un nourrisson prématuré. Je n'ai lu que le résumé. Puis un petit essai contrôlé, neuf enfants, avec procédure simulée : soixante-dix-sept pour cent de crises en moins. Mais l'intervalle de confiance va de trente-trois à quatre-vingt-douze pour cent. C'est un communiqué. Encourageant, et minuscule."
+  },
+  {
+   "speaker": "B",
+   "text": "Et dans la perte de fonction ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Une approche très élégante, chez la souris. Tamura et ses collègues, dans Nature, en deux mille vingt-cinq. L'activation par crispeur : on ne coupe pas l'ADN, on vient stimuler la copie normale. Chez des souris adolescentes, pas seulement chez des nouveau-nées, la fonction des neurones est restaurée, et la sensibilité aux crises diminue. Et les auteurs comptent plus de deux cents gènes d'haplo-insuffisance où l'idée pourrait s'appliquer. Une correction de l'article a été publiée, dont je n'ai pas pu lire le contenu."
+  },
+  {
+   "speaker": "B",
+   "text": "Et pour KCNT1, il y a eu une alerte."
+  },
+  {
+   "speaker": "A",
+   "text": "Un article qu'il faut lire, parce qu'on publie trop rarement ces histoires. Nakayama et ses collègues, dans Nature Medicine, en deux mille vingt-six. Deux enfants de deux ans, avec une épilepsie gravissime, et un oligonucléotide fabriqué pour eux. Les crises diminuent. Mais les deux enfants développent une hydrocéphalie. L'une des familles choisit d'arrêter, et l'enfant décède en soins palliatifs. L'autre reprend à dose plus faible, avec environ deux tiers de crises en moins."
+  },
+  {
+   "speaker": "B",
+   "text": "C'est toute la balance bénéfice-risque, en deux patients."
+  },
+  {
+   "speaker": "A",
+   "text": "Et c'est ce qu'il faut raconter aux familles qui nous demandent un traitement sur mesure. Le traitement existe, parfois. Il n'est jamais anodin."
+  },
+  {
+   "rubrique": "Ce que les essais ratés nous apprennent"
+  },
+  {
+   "speaker": "B",
+   "text": "Arrêtons-nous un instant. Quelle leçon tirer de tout cela ?"
+  },
+  {
+   "speaker": "A",
+   "text": "J'en vois quatre. La première : dans le neurodéveloppement, un essai ouvert comparé à l'histoire naturelle ne suffit pas, sauf effet énorme. Aspire l'a montré."
+  },
+  {
+   "speaker": "B",
+   "text": "La deuxième ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Le critère de jugement compte autant que la molécule. Les crises se comptent. La cognition, chez un enfant qui ne parle pas, se mesure très mal, avec des outils qui n'ont pas été faits pour lui. On l'a vu avec l'effet plancher. Or c'est à nous, généticiens et pédiatres, de documenter l'histoire naturelle avec des échelles communes. Sans cela, il n'y aura pas de bon essai."
+  },
+  {
+   "speaker": "B",
+   "text": "La troisième, c'est une histoire du quinze décembre."
+  },
+  {
+   "speaker": "A",
+   "text": "Oui, une histoire toute fraîche. Le relutrigine est un bloqueur des canaux sodiques, pour les encéphalopathies liées à SCN2A et SCN8A. L'entreprise, Praxis, annonçait une réduction des crises de quarante-six pour cent par rapport au placebo. Essai randomisé, en double aveugle. Sur le papier, tout y était. Et l'agence américaine du médicament a refusé l'autorisation."
+  },
+  {
+   "speaker": "B",
+   "text": "Pourquoi ?"
+  },
+  {
+   "speaker": "A",
+   "text": "La lettre de refus est publique, et c'est une leçon de méthodologie. L'analyse principale mélangeait des patients des deux bras, et les comparait à une courte période sous placebo de quatre semaines. Ce qui, écrit l'agence, rompt les principes de l'essai randomisé. Le modèle statistique avait été changé une semaine avant la réunion du comité de surveillance. Et quand l'agence a refait l'analyse simplement, les deux bras tels que tirés au sort, sur toute la durée, la différence n'était plus significative."
+  },
+  {
+   "speaker": "B",
+   "text": "Donc « randomisé, en double aveugle » dans un titre ne suffit pas."
+  },
+  {
+   "speaker": "A",
+   "text": "Il faut toujours demander : quels patients sont comparés à quels patients, et pendant combien de temps ? Ce n'est pas la fin du produit : une autre étude est en cours."
+  },
+  {
+   "speaker": "B",
+   "text": "Et la quatrième leçon ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Le moment. Dans plusieurs de ces essais, les enfants avaient au moins quatre ans, pour des raisons de sécurité compréhensibles. Si la fenêtre est plus précoce, on teste trop tard. Mais traiter plus tôt suppose un diagnostic plus tôt. Et l'on retombe sur le génome rapide et le dépistage néonatal."
+  },
+  {
+   "speaker": "B",
+   "text": "Il faut aussi parler de l'acide folinique. Les familles nous posent la question."
+  },
+  {
+   "speaker": "A",
+   "text": "Oui, et la réponse est claire. À l'automne deux mille vingt-cinq, les autorités américaines ont promu la leucovorine, c'est-à-dire l'acide folinique, pour l'autisme. En mars deux mille vingt-six, l'agence américaine l'a autorisée, mais seulement pour le déficit cérébral en folates lié au gène FOLR1. Une maladie génétique récessive, rarissime. Pas pour l'autisme, faute de données suffisantes."
+  },
+  {
+   "speaker": "B",
+   "text": "C'est presque un cas d'école."
+  },
+  {
+   "speaker": "A",
+   "text": "C'est le contre-exemple parfait. Un traitement qui marche dans une maladie génétique précise, et que l'on voudrait étendre à une catégorie comportementale entière. Si un enfant a un tableau évocateur, avec une régression, des mouvements anormaux, une épilepsie, on regarde FOLR1 dans son génome. Sinon, il n'y a pas d'indication en dehors d'un essai."
+  },
+  {
+   "rubrique": "Éditer, individualiser"
+  },
+  {
+   "speaker": "B",
+   "text": "Continuons vers l'avenir plus lointain. Corriger l'ADN lui-même."
+  },
+  {
+   "speaker": "A",
+   "text": "Deux résultats chez la souris, tous les deux en collaboration avec l'équipe de David Liu. Le premier concerne l'hémiplégie alternante de l'enfant, due à des variants d'ATP1A3. Sousa et ses collègues, dans Cell, en deux mille vingt-cinq. Une édition dite « prime », apportée par un virus. Près de la moitié de l'ADN du cortex corrigée, près des trois quarts de l'ARN, et des souris qui vivent plus longtemps, avec moins de crises."
+  },
+  {
+   "speaker": "B",
+   "text": "Et le second ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Le syndrome de Dravet, dans Science Translational Medicine, en mai deux mille vingt-six. Nelson et ses collègues. Je n'ai lu que le résumé. Une édition de base, sur un variant non-sens récurrent de SCN1A. Cinquante-neuf pour cent de l'ADN corrigé dans le cortex. À quarante-cinq jours, quatre-vingt-dix pour cent de survie, contre vingt-sept sans traitement. Et le point qui compte pour nous : le bénéfice persiste quand on traite à douze jours, et pas seulement à la naissance."
+  },
+  {
+   "speaker": "B",
+   "text": "Douze jours de souris, c'est quoi chez l'enfant ?"
+  },
+  {
+   "speaker": "A",
+   "text": "La correspondance est approximative, mais ce n'est plus un nouveau-né. C'est encourageant. Maintenant, les obstacles. L'éditeur est gros, il faut deux virus. Il reste exprimé longtemps dans un neurone qui ne se renouvelle pas. Et l'on ne sait pas encore le livrer à tout un cerveau humain. L'enfant traité sur mesure en deux mille vingt-cinq pour un déficit du cycle de l'urée l'a été dans le foie. Pas dans le cerveau."
+  },
+  {
+   "speaker": "B",
+   "text": "L'agence américaine a pourtant ouvert une porte réglementaire."
+  },
+  {
+   "speaker": "A",
+   "text": "En février deux mille vingt-six, un projet de recommandation sur ce qu'elle appelle le mécanisme plausible. L'idée : pour une maladie ultra-rare, on peut envisager une autorisation à partir de quelques patients, à cinq conditions. Une cause moléculaire précise. Un traitement qui vise cette cause. Une histoire naturelle bien décrite. La preuve que la cible a été atteinte. Et une amélioration clinique."
+  },
+  {
+   "speaker": "B",
+   "text": "Et une même plateforme pourrait servir à plusieurs gènes."
+  },
+  {
+   "speaker": "A",
+   "text": "C'est ce que décrit l'équipe de Philadelphie, Feierman et ses collègues, dans l'American Journal of Human Genetics. Un seul essai « parapluie » pour sept maladies du cycle de l'urée, avec le même vecteur, et seul le guide change. Pour le cerveau, deux conditions sur cinq sont difficiles. L'histoire naturelle, qui manque pour la plupart des gènes. Et la preuve que la cible est atteinte : on ne biopsie pas un cerveau."
+  },
+  {
+   "speaker": "B",
+   "text": "Et en attendant l'édition, les oligonucléotides individualisés."
+  },
+  {
+   "speaker": "A",
+   "text": "Ils existent déjà, pour un petit nombre de patients dans le monde. Un réseau international, N égale un Collaborative, organise le partage des méthodes et des données. Et un groupe a publié des lignes directrices pour dire quels variants sont éligibles à un oligonucléotide, par exemple un variant intronique profond qui crée un exon anormal. Ce sont deux résumés. Mais imaginez la ligne en bas du compte rendu de génétique : « variant potentiellement éligible ». C'est un métier nouveau pour le laboratoire."
+  },
+  {
+   "speaker": "B",
+   "text": "D'autres maladies arrivent ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Beaucoup, citons-en deux. fox G un : le premier enfant a reçu une thérapie génique en septembre deux mille vingt-six, dans un essai porté par une fondation de parents. Et synne-gap un, l'une des causes fréquentes de déficience intellectuelle avec épilepsie : un oligonucléotide qui stimule la copie normale devait entrer en essai à la fin de deux mille vingt-six, avec des données en deux mille vingt-huit. Annonces de promoteurs, à suivre."
+  },
+  {
+   "rubrique": "Éthique : que veut-on traiter, que veut-on choisir ?"
+  },
+  {
+   "speaker": "B",
+   "text": "On arrive à l'éthique. Et je voudrais poser une question inconfortable. Est-ce que tout le monde veut qu'on traite ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Non. Et il faut l'entendre. Une partie des personnes autistes dit ceci : l'autisme est une manière d'être, pas une maladie. Et la crainte, c'est que la génétique serve à prévenir leur existence plutôt qu'à améliorer leur vie. C'est le courant de la neurodiversité."
+  },
+  {
+   "speaker": "B",
+   "text": "Et en face, il y a des parents d'enfants avec quarante crises par jour."
+  },
+  {
+   "speaker": "A",
+   "text": "Et ils ont raison tous les deux, parce qu'ils ne parlent pas de la même chose. C'est pour cela que l'exercice du début n'était pas qu'une question de vocabulaire. Un essai dans le syndrome de Dravet ne traite pas l'autisme. Il traite une maladie monogénique mortelle. À nous de ne pas entretenir la confusion. Dans nos titres, dans nos courriers, dans nos podcasts."
+  },
+  {
+   "speaker": "B",
+   "text": "Et de demander aux personnes concernées ce qu'elles attendent."
+  },
+  {
+   "speaker": "A",
+   "text": "Le sommeil, la douleur, les crises, la communication comptent peut-être davantage, au quotidien, que le quotient intellectuel. Il faudrait que les critères des essais soient choisis avec les familles et les personnes concernées. C'est un avis, pas une donnée."
+  },
+  {
+   "speaker": "B",
+   "text": "Deuxième question d'éthique, les scores polygéniques chez l'embryon."
+  },
+  {
+   "speaker": "A",
+   "text": "Des entreprises, surtout américaines, proposent aux couples en fécondation in vitro de classer leurs embryons selon des scores de risque. Certaines incluent des maladies psychiatriques. La société américaine de médecine de la reproduction a rendu un avis en deux mille vingt-six : cela ne doit pas être proposé en pratique clinique. Les scores expliquent une faible part du risque. Ils se transfèrent mal d'une population à l'autre. Et le bénéfice réel, en choisissant parmi quelques embryons d'un même couple, n'est pas démontré."
+  },
+  {
+   "speaker": "B",
+   "text": "Et rappelez-vous l'article de Huang."
+  },
+  {
+   "speaker": "A",
+   "text": "Oui. Une partie de ce que mesurent ces scores n'est pas transmis par les gènes, mais par l'environnement. Entre deux embryons d'un même couple, cette partie-là ne joue pas. Une revue publiée la même année, Cohn et ses collègues, recense cinquante-quatre articles sur le sujet. On y trouve aussi la pléiotropie : en sélectionnant contre un risque, on peut sélectionner sans le savoir pour autre chose. Et la crainte de l'eugénisme, et d'une médecine pour ceux qui peuvent payer."
+  },
+  {
+   "speaker": "B",
+   "text": "En France ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Ce n'est pas autorisé. Le diagnostic préimplantatoire est réservé à une maladie d'une particulière gravité, identifiée au préalable dans la famille. Mais des couples partiront à l'étranger et reviendront nous poser des questions. Il faut avoir une réponse prête, et qui ne soit pas du mépris."
+  },
+  {
+   "speaker": "B",
+   "text": "Un mot sur le prénatal ?"
+  },
+  {
+   "speaker": "A",
+   "text": "C'est peut-être là que l'incertitude fait le plus mal. Le génome chez le fœtus va trouver de plus en plus de variants du neurodéveloppement. Or un fœtus ne parle pas, ne marche pas. Son phénotype est invisible. Une microdélétion à pénétrance variable, comme la seize p onze deux, est trouvée chez des personnes sans difficulté. Plus nos outils sont puissants, plus le conseil doit être prudent. Et il doit être donné par des gens qui ont vu les enfants grandir, pas seulement par ceux qui ont lu la base de données."
+  },
+  {
+   "rubrique": "Le calendrier, et ce que l'on peut préparer"
+  },
+  {
+   "speaker": "B",
+   "text": "Revenons au concret. Deux mille vingt-sept, que faut-il surveiller ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Au premier semestre, l'analyse à six mois de la thérapie génique de Taysha dans le syndrome de Rett. Au troisième trimestre, la phase trois du zorevunersen dans le syndrome de Dravet. C'est peut-être le plus important, parce que c'est un essai contrôlé, avec un critère dur. S'il est positif, ce sera l'un des premiers traitements d'une cause génétique du neurodéveloppement validés contre un groupe témoin."
+  },
+  {
+   "speaker": "B",
+   "text": "Et au second semestre ?"
+  },
+  {
+   "speaker": "A",
+   "text": "L'obudanersen dans Angelman, et l'autre thérapie génique du syndrome de Rett, celle de Neurogene. Ce sont les calendriers des entreprises, ils glissent souvent. En France, les résultats de la première phase de périgénomède, et l'accès au trofinétide."
+  },
+  {
+   "speaker": "B",
+   "text": "Et à cinq ans ? Je vous demande de prendre un risque."
+  },
+  {
+   "speaker": "A",
+   "text": "Alors voici mes paris, et ce ne sont que des paris. Un : le génome, avec la méthylation et les répétitions dans le même examen, aura remplacé la puce et l'exome dans les grands centres. Deux : au moins un traitement ciblé sera autorisé dans une encéphalopathie épileptique monogénique. Trois : pour la cognition seule, on attendra encore. Quatre : le goulot ne sera plus le séquençage. Ce sera le temps humain pour expliquer, relire et suivre."
+  },
+  {
+   "speaker": "B",
+   "text": "Et pour l'organisation ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Un bilan somatique et génétique systématique, cela ne peut pas passer entièrement par une consultation de génétique d'une heure avec un délai d'un an. Il faudra que les neuropédiatres et les pédopsychiatres prescrivent, avec une formation et un laboratoire en appui. Que l'on garde le généticien pour les situations difficiles et pour l'annonce. Et que les conseillers en génétique aient une vraie place."
+  },
+  {
+   "speaker": "B",
+   "text": "Que peut-on faire dès ce trimestre ?"
+  },
+  {
+   "speaker": "A",
+   "text": "Cinq choses, et aucune ne demande de budget important. Un : sortir la liste des patients avec une déficience intellectuelle sévère et un exome négatif d'avant deux mille vingt-quatre, et prévoir un test des gènes d'ARN nucléaires ou un génome. Deux : vérifier que l'X fragile a bien été cherché par un test ciblé. Trois : inscrire une date de relecture dans chaque compte rendu négatif. Quatre : inscrire les patients dans les registres et les bases de la filière, parce que les essais recrutent là. Cinq : pour les variants des canaux ioniques, écrire dans le compte rendu le sens de l'effet, gain ou perte de fonction, quand il est connu."
+  },
+  {
+   "rubrique": "Ce qu'il faut retenir pour le staff"
+  },
+  {
+   "speaker": "B",
+   "text": "Pour finir, les messages à retenir. Comme d'habitude, on en a choisi dix."
+  },
+  {
+   "speaker": "A",
+   "text": "Un. « Trouble du neurodéveloppement » est une description, pas un diagnostic. Il est clinique, appuyé par des tests que l'on ne lit jamais seuls. Le travail du généticien est de chercher une cause identifiable qui change quelque chose. En France, la consultation de génétique est recommandée systématiquement dans le bilan étiologique de l'autisme de l'enfant."
+  },
+  {
+   "speaker": "B",
+   "text": "Deux. Les variants rares et les variants fréquents s'additionnent. Même dans les formes sévères, les variants fréquents expliquent environ dix pour cent de la variance du risque, et un génome négatif dans une famille avec plusieurs enfants atteints n'est pas une anomalie."
+  },
+  {
+   "speaker": "A",
+   "text": "Trois. Les gènes des petits ARN nucléaires, R N U quatre deux et R N U deux deux en tête, sont parmi les causes les plus fréquentes, et l'exome ne les voit pas. Recontactez les familles avec un exome négatif."
+  },
+  {
+   "speaker": "B",
+   "text": "Quatre. Devant un variant de novo dans un de ces gènes, cherchez un second variant sur l'autre allèle. La forme récessive de R N U deux deux est plus fréquente que la dominante, et le conseil génétique n'est pas le même."
+  },
+  {
+   "speaker": "A",
+   "text": "Cinq. Dans l'étude française défidiague, le génome en trio trouve un diagnostic chez quarante-deux pour cent des patients, contre dix-sept pour la stratégie classique chez les enfants jamais testés. Mais on garde le test ciblé de l'X fragile."
+  },
+  {
+   "speaker": "B",
+   "text": "Six. Une bonne part du gain des nouveaux examens vient de la relecture. Un résultat négatif se date, s'explique et se relit."
+  },
+  {
+   "speaker": "A",
+   "text": "Sept. Le rein et le cerveau partagent leurs gènes. Une malformation rénale doit faire chercher un trouble du développement. Et pour HNF1B, la délétion est plus clémente pour le rein, mais pas pour le neurodéveloppement."
+  },
+  {
+   "speaker": "B",
+   "text": "Huit. En deux mille vingt-six, deux traitements prometteurs ont échoué en phase trois, dans Angelman et dans l'X fragile. Un progrès observé en ouvert n'est pas une preuve."
+  },
+  {
+   "speaker": "A",
+   "text": "Neuf. Les épilepsies monogéniques sont en avance. Pour les canaux ioniques, le sens de l'effet du variant décide du traitement. Le rendez-vous de l'année, c'est l'essai contrôlé du zorevunersen dans le syndrome de Dravet."
+  },
+  {
+   "speaker": "B",
+   "text": "Dix. Les scores polygéniques n'ont pas leur place dans le choix d'un embryon. Et les personnes concernées ont leur mot à dire sur ce que l'on cherche à traiter."
+  },
+  {
+   "speaker": "A",
+   "text": "Voilà pour ce troisième numéro spécial. Les références et les liens sont dans le récapitulatif écrit. On a signalé au fil de l'épisode les articles dont seul le résumé a été lu, et les informations venant de la presse ou de communiqués."
+  },
+  {
+   "speaker": "B",
+   "text": "Merci de nous avoir écoutés, et à mercredi prochain pour la veille habituelle."
+  }
+ ]
+}
